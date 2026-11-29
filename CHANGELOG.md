@@ -971,3 +971,16 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-endless-ocean-with-buoyancy-godot-forum-demo -> agent-tools
 - added tool-waterbox-godot-waterbox -> agent-tools
 - added tool-godotoceanwaves-fft-ocean -> agent-tools
+
+## 2026-11-29 — research 2026-11-29: build your own Jarvis-like voice agent
+- added tool-pipecat -> agent-tools
+- added tool-livekit-agents -> agent-tools
+- added tool-openclaw-formerly-clawdbot-moltbot -> agent-tools
+- added tool-xiaozhi-esp32-server -> agent-tools
+- added tool-screenpipe -> agent-tools
+- added tool-openwakeword -> agent-tools
+- added tool-letta-formerly-memgpt -> agent-tools
+- added content-nvidia-nemotronlabs-voicechat -> content-tools
+- added content-moshi-kyutai -> content-tools
+- added tool-speaches -> agent-tools
+- added tool-home-assistant-assist-wyoming -> agent-tools

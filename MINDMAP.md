@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 335]
+    content-tools[AI content-creation tools · 337]
       godot-addons · 50
         Phantom Camera
         LimboAI
@@ -126,14 +126,19 @@ mindmap
       deep-assessment · 1
       claude-skill · 1
         anthropics/skills
-    agent-tools[Agent tools & frameworks · 205]
+    agent-tools[Agent tools & frameworks · 214]
       tools · 11
         firecrawl
         context7
         github-mcp
         playwright-mcp
         serena
-      agent-framework · 9
+      agent-framework · 10
+      context · 9
+        planning-with-files
+        graphify
+        repomix
+        beads
       animation · 9
       build-workflow · 8
         karpathy-skills
@@ -144,11 +149,6 @@ mindmap
         mattpocock skills
         wshobson agents
         claude-plugins
-      context · 8
-        planning-with-files
-        graphify
-        repomix
-        beads
       education · 8
       prompts-usage · 7
         best-practice
@@ -158,6 +158,7 @@ mindmap
       orchestrate · 7
         dspy
       security · 7
+      speech · 7
       memory-eval-ship · 6
         agentops
         elevenlabs + deepgram
@@ -166,9 +167,6 @@ mindmap
         Tweakpane
       run-build · 5
         ollama
-      act-execute · 5
-        vercel-ai-sdk
-        e2b
     directories[Directories & registries · 26]
       programming · 5
         awesome-python

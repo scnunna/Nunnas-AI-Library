@@ -8767,6 +8767,54 @@
    "verified": true,
    "asOf": "2026-11-24",
    "source": "research 2026-11-24: local voice design"
+  },
+  {
+   "id": "content-nvidia-nemotronlabs-voicechat",
+   "name": "NVIDIA NemotronLabs VoiceChat",
+   "kind": "model",
+   "category": "speech",
+   "url": "https://arxiv.org/pdf/2609.21967",
+   "description": "End-to-end 11B speech model that listens and speaks at the same time, yields to interruptions in about 480 ms (reported) and supports tool calling; open weights on Hugging Face per secondary coverage.",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Open full-duplex speech-to-speech model with tool calling (11B, Aug 2026); interesting for natural conversation but too heavy for an 8 GB laptop alongside other models. Figures unconfirmed from the primary source.",
+   "tags": [
+    "full-duplex",
+    "speech-to-speech"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-29",
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+  },
+  {
+   "id": "content-moshi-kyutai",
+   "name": "Moshi (Kyutai)",
+   "kind": "model",
+   "category": "speech",
+   "url": "https://github.com/kyutai-labs/moshi",
+   "description": "Full-duplex speech-text foundation model and real-time dialogue framework from Kyutai, with the Mimi streaming audio codec.",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "The original open full-duplex spoken dialogue model; now trails newer duplex models on reasoning benchmarks, useful as a reference and for fine-tunes.",
+   "tags": [
+    "full-duplex",
+    "speech-to-speech"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-29",
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
   }
  ]
 }

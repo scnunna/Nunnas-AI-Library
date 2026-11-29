@@ -4924,6 +4924,232 @@
    "verified": false,
    "asOf": "2026-11-27",
    "source": "research 2026-11-27: Godot water/buoyancy for web boat racing"
+  },
+  {
+   "id": "tool-pipecat",
+   "name": "Pipecat",
+   "kind": "framework",
+   "category": "speech",
+   "url": "https://github.com/pipecat-ai/pipecat",
+   "description": "Python framework for real-time voice and multimodal agents: you assemble a pipeline of speech-to-text, LLM and text-to-speech services with interruption handling and many transports.",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Best fit for a fully local voice loop (VAD + faster-whisper + LLM + local TTS, barge-in) that runs on localhost with no media server.",
+   "tags": [
+    "voice-agent",
+    "self-host",
+    "streaming"
+   ],
+   "license": "BSD-2-Clause",
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-29",
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+  },
+  {
+   "id": "tool-livekit-agents",
+   "name": "LiveKit Agents",
+   "kind": "framework",
+   "category": "speech",
+   "url": "https://github.com/livekit/agents",
+   "description": "Framework for real-time voice/video AI agents built on LiveKit WebRTC rooms; event-driven turn handling, telephony and multi-participant support.",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Strong production WebRTC voice-agent framework, but it needs a LiveKit server; heavier than Pipecat for a one-person local assistant.",
+   "tags": [
+    "voice-agent",
+    "webrtc"
+   ],
+   "license": "Apache-2.0",
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-29",
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+  },
+  {
+   "id": "tool-openclaw-formerly-clawdbot-moltbot",
+   "name": "OpenClaw (formerly Clawdbot/Moltbot)",
+   "kind": "repo",
+   "category": "agent-framework",
+   "url": "https://github.com/openclaw/openclaw",
+   "description": "Self-hosted personal AI assistant that runs on your machine and talks to you through WhatsApp, Telegram, Discord or iMessage, with voice mode and file-based long-term memory. License reported as MIT or Apache-2.0 depending on source.",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Widely copied personal-agent pattern: self-hosted gateway to chat apps with plain-markdown memory files (MEMORY.md/USER.md); borrow the pattern rather than adopt.",
+   "tags": [
+    "personal-assistant",
+    "self-host",
+    "memory"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-29",
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+  },
+  {
+   "id": "tool-xiaozhi-esp32-server",
+   "name": "xiaozhi-esp32-server",
+   "kind": "repo",
+   "category": "wearables",
+   "url": "https://github.com/xinnan-tech/xiaozhi-esp32-server",
+   "description": "Self-hostable server for xiaozhi-esp32 voice hardware: ASR/LLM/TTS plug-ins, MCP client/server, IoT commands over MQTT, short-term and long-term memory options, Docker image. Java and Go ports exist.",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Reference backend for ESP32 voice devices: self-hosted, MCP tools over MQTT, memory modes (local summary, mem0, PowerMem); good design notes for wearable assistants.",
+   "tags": [
+    "esp32",
+    "voice-agent",
+    "mcp",
+    "self-host"
+   ],
+   "license": "MIT",
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-29",
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+  },
+  {
+   "id": "tool-screenpipe",
+   "name": "screenpipe",
+   "kind": "repo",
+   "category": "context",
+   "url": "https://github.com/screenpipe/screenpipe",
+   "description": "Local-first desktop app that records screen and microphone, OCRs and transcribes into a local SQLite database, and exposes it to AI agents via API and MCP; works with Ollama. Use cases include daily recaps and a personal CRM.",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Local 24/7 screen+audio capture into SQLite with an MCP server: strong 'what did I do today' memory source, but license is reported inconsistently (MIT vs commercial source-available).",
+   "tags": [
+    "memory",
+    "capture",
+    "mcp",
+    "local-first"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-29",
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+  },
+  {
+   "id": "tool-openwakeword",
+   "name": "openWakeWord",
+   "kind": "repo",
+   "category": "speech",
+   "url": "https://github.com/dscripka/openWakeWord",
+   "description": "Open-source wake word detection with pre-trained and custom-trainable models; runs on CPU; available as a Wyoming service for Home Assistant.",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Standard open wake-word engine for laptop/phone/desk mics (used by Home Assistant); keep always-on listening off battery wearables.",
+   "tags": [
+    "wake-word",
+    "voice",
+    "offline"
+   ],
+   "license": "Apache-2.0",
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-29",
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+  },
+  {
+   "id": "tool-letta-formerly-memgpt",
+   "name": "Letta (formerly MemGPT)",
+   "kind": "framework",
+   "category": "agent-memory",
+   "url": "https://github.com/letta-ai/letta",
+   "description": "Platform for stateful agents with self-editing memory blocks, tool use and persistent state; self-host free, hosted tier available.",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Full stateful agent runtime where the agent manages its own memory; powerful but replaces your agent loop rather than plugging into it.",
+   "tags": [
+    "memory",
+    "agents",
+    "self-host"
+   ],
+   "license": "Apache-2.0",
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-29",
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+  },
+  {
+   "id": "tool-speaches",
+   "name": "Speaches",
+   "kind": "repo",
+   "category": "speech",
+   "url": "https://github.com/speaches-ai/speaches",
+   "description": "Self-hosted OpenAI-API-compatible speech server built on faster-whisper for transcription, with streaming and TTS backends.",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "OpenAI-compatible local server for faster-whisper speech-to-text (and TTS), a drop-in STT service for Pipecat-style voice loops.",
+   "tags": [
+    "stt",
+    "self-host",
+    "openai-compatible"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-29",
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+  },
+  {
+   "id": "tool-home-assistant-assist-wyoming",
+   "name": "Home Assistant Assist + Wyoming",
+   "kind": "framework",
+   "category": "speech",
+   "url": "https://www.home-assistant.io/integrations/wyoming/",
+   "description": "Home Assistant's voice assistant with the Wyoming protocol connecting local speech-to-text, text-to-speech and wake-word services, and Ollama as a conversation agent.",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Reference fully local voice pipeline (Whisper + Piper + openWakeWord + Ollama) for smart-home control; adopt only if home control is a goal.",
+   "tags": [
+    "voice",
+    "smart-home",
+    "self-host"
+   ],
+   "license": "Apache-2.0",
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-29",
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
   }
  ]
 }
