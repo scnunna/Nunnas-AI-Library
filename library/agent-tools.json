@@ -1422,7 +1422,7 @@
     "cli"
    ],
    "license": null,
-   "stars": 156764,
+   "stars": 157638,
    "cost": "freemium",
    "relevance": [
     "general"
@@ -1431,8 +1431,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1450,7 +1450,7 @@
     "official"
    ],
    "license": "Apache-2.0/MIT",
-   "stars": 92178,
+   "stars": 92381,
    "cost": "free",
    "relevance": [
     "general"
@@ -1459,8 +1459,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-19",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1478,7 +1478,7 @@
     "sdk"
    ],
    "license": "Apache-2.0/MIT",
-   "stars": 13811,
+   "stars": 13851,
    "cost": "free",
    "relevance": [
     "content-studio",
@@ -1488,8 +1488,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-19",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1507,7 +1507,7 @@
     "debug"
    ],
    "license": "Apache-2.0/MIT",
-   "stars": 11348,
+   "stars": 11392,
    "cost": "free",
    "relevance": [
     "general"
@@ -1516,8 +1516,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-18",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1535,7 +1535,7 @@
     "agent"
    ],
    "license": "MIT",
-   "stars": 121807,
+   "stars": 122414,
    "cost": "freemium",
    "relevance": [
     "general"
@@ -1544,8 +1544,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1563,7 +1563,7 @@
     "crawl"
    ],
    "license": "AGPL-3.0",
-   "stars": 207383,
+   "stars": 213689,
    "cost": "freemium",
    "relevance": [
     "content-studio",
@@ -1573,8 +1573,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1591,7 +1591,7 @@
     "memory"
    ],
    "license": "Apache-2.0",
-   "stars": 69364,
+   "stars": 69738,
    "cost": "freemium",
    "relevance": [
     "content-studio"
@@ -1600,8 +1600,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-27",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1619,7 +1619,7 @@
     "memory"
    ],
    "license": "Apache-2.0",
-   "stars": 33020,
+   "stars": 33203,
    "cost": "free",
    "relevance": [
     "general"
@@ -1628,8 +1628,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1646,7 +1646,7 @@
     "orchestration"
    ],
    "license": "MIT",
-   "stars": 45298,
+   "stars": 45624,
    "cost": "free",
    "relevance": [
     "general"
@@ -1655,8 +1655,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1673,7 +1673,7 @@
     "multi-agent"
    ],
    "license": "MIT",
-   "stars": 61191,
+   "stars": 61387,
    "cost": "free",
    "relevance": [
     "content-studio"
@@ -1682,8 +1682,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1700,7 +1700,7 @@
     "typescript"
    ],
    "license": "Apache-2.0 (ee/ enterprise)",
-   "stars": 29754,
+   "stars": 29924,
    "cost": "free",
    "relevance": [
     "content-studio"
@@ -1709,8 +1709,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1727,7 +1727,7 @@
     "multi-agent"
    ],
    "license": "MIT",
-   "stars": 30829,
+   "stars": 30951,
    "cost": "free",
    "relevance": [
     "general"
@@ -1736,8 +1736,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1755,7 +1755,7 @@
     "typed"
    ],
    "license": "MIT",
-   "stars": 21348,
+   "stars": 21473,
    "cost": "free",
    "relevance": [
     "finance-content"
@@ -1764,8 +1764,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1783,7 +1783,7 @@
     "archived"
    ],
    "license": "MIT",
-   "stars": 61965,
+   "stars": 61962,
    "cost": "free",
    "relevance": [
     "general"
@@ -1793,7 +1793,7 @@
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
     "pushedAt": "2026-11-12",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1810,7 +1810,7 @@
     "agents"
    ],
    "license": "Polyform Shield / MIT",
-   "stars": 188151,
+   "stars": 188233,
    "cost": "self-host",
    "relevance": [
     "general"
@@ -1819,8 +1819,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1838,7 +1838,7 @@
     "workflows"
    ],
    "license": "Dify Open Source License",
-   "stars": 161725,
+   "stars": 162173,
    "cost": "self-host",
    "relevance": [
     "content-studio"
@@ -1847,8 +1847,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1865,7 +1865,7 @@
     "cli"
    ],
    "license": "Apache-2.0",
-   "stars": 50225,
+   "stars": 50324,
    "cost": "free",
    "relevance": [
     "general"
@@ -1875,7 +1875,7 @@
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
     "pushedAt": "2026-05-22",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1893,7 +1893,7 @@
     "evals"
    ],
    "license": "MIT (ee excluded)",
-   "stars": 37747,
+   "stars": 38020,
    "cost": "self-host",
    "relevance": [
     "content-studio"
@@ -1902,8 +1902,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1920,7 +1920,7 @@
     "tracing"
    ],
    "license": "Elastic-2.0",
-   "stars": 12380,
+   "stars": 12492,
    "cost": "self-host",
    "relevance": [
     "content-studio"
@@ -1929,8 +1929,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1948,7 +1948,7 @@
     "cost"
    ],
    "license": null,
-   "stars": 63749,
+   "stars": 64195,
    "cost": "self-host",
    "relevance": [
     "content-studio"
@@ -1957,8 +1957,8 @@
    "asOf": "2026-10-19",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -1975,7 +1975,7 @@
     "local"
    ],
    "license": "MIT",
-   "stars": 187911,
+   "stars": 188642,
    "cost": "free",
    "relevance": [
     "general"
@@ -1984,8 +1984,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2002,7 +2002,7 @@
     "local"
    ],
    "license": "MIT",
-   "stars": 136168,
+   "stars": 136782,
    "cost": "free",
    "relevance": [
     "general"
@@ -2011,8 +2011,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2029,7 +2029,7 @@
     "serving"
    ],
    "license": "Apache-2.0",
-   "stars": 97390,
+   "stars": 97916,
    "cost": "free",
    "relevance": [
     "general"
@@ -2038,8 +2038,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2196,7 +2196,7 @@
     "mcp"
    ],
    "license": "MIT",
-   "stars": 9622,
+   "stars": 9697,
    "cost": "self-host",
    "relevance": [
     "content-studio",
@@ -2207,8 +2207,8 @@
    "asOf": "2026-10-16",
    "source": "research 2026-10-16: content-factory list",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2227,7 +2227,7 @@
     "wasm"
    ],
    "license": "MIT",
-   "stars": 1734,
+   "stars": 1826,
    "cost": "free",
    "relevance": [
     "games"
@@ -2237,7 +2237,7 @@
    "source": "research 2026-10-19: 3D web game stack",
    "extra": {
     "pushedAt": "2026-10-12",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2258,7 +2258,7 @@
     "engine-agnostic"
    ],
    "license": "MIT",
-   "stars": 1467,
+   "stars": 1468,
    "cost": "free",
    "relevance": [
     "games"
@@ -2268,7 +2268,7 @@
    "source": "research 2026-10-19: 3D web game stack",
    "extra": {
     "pushedAt": "2026-10-20",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2287,7 +2287,7 @@
     "threejs"
    ],
    "license": "MIT",
-   "stars": 1284,
+   "stars": 1377,
    "cost": "free",
    "relevance": [
     "games"
@@ -2297,7 +2297,7 @@
    "source": "research 2026-10-19: 3D web game stack",
    "extra": {
     "pushedAt": "2026-11-18",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2317,7 +2317,7 @@
     "nodejs"
    ],
    "license": "MIT",
-   "stars": 7575,
+   "stars": 7605,
    "cost": "self-host",
    "relevance": [
     "games"
@@ -2326,8 +2326,8 @@
    "asOf": "2026-10-19",
    "source": "research 2026-10-19: 3D web game stack",
    "extra": {
-    "pushedAt": "2026-11-18",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-28",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2346,7 +2346,7 @@
     "fits-8gb"
    ],
    "license": "MIT",
-   "stars": 4040,
+   "stars": 4056,
    "cost": "free",
    "relevance": [
     "general"
@@ -2355,8 +2355,8 @@
    "asOf": "2026-10-20",
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-27",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2373,7 +2373,7 @@
     "stale"
    ],
    "license": "Apache-2.0",
-   "stars": 5726,
+   "stars": 5743,
    "cost": "free",
    "relevance": [
     "general"
@@ -2383,7 +2383,7 @@
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
     "pushedAt": "2024-08-10",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2400,7 +2400,7 @@
     "semantic-cache"
    ],
    "license": "MIT",
-   "stars": 8235,
+   "stars": 8234,
    "cost": "free",
    "relevance": [
     "general"
@@ -2410,7 +2410,7 @@
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
     "pushedAt": "2026-09-22",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2437,8 +2437,8 @@
    "asOf": "2026-10-20",
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
-    "pushedAt": "2026-11-21",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-28",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2456,7 +2456,7 @@
     "httpx"
    ],
    "license": "BSD",
-   "stars": 424,
+   "stars": 423,
    "cost": "free",
    "relevance": [
     "general"
@@ -2466,7 +2466,7 @@
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
     "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2484,7 +2484,7 @@
     "python"
    ],
    "license": "MIT",
-   "stars": 4854,
+   "stars": 4857,
    "cost": "free",
    "relevance": [
     "general"
@@ -2493,8 +2493,8 @@
    "asOf": "2026-10-20",
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
-    "pushedAt": "2026-11-19",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-24",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2513,7 +2513,7 @@
     "local"
    ],
    "license": "MIT",
-   "stars": 12356,
+   "stars": 12374,
    "cost": "self-host",
    "relevance": [
     "general"
@@ -2523,7 +2523,7 @@
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
     "pushedAt": "2026-10-27",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2540,7 +2540,7 @@
     "compression"
    ],
    "license": "MIT",
-   "stars": 6854,
+   "stars": 6901,
    "cost": "self-host",
    "relevance": [
     "general"
@@ -2549,8 +2549,8 @@
    "asOf": "2026-10-20",
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
-    "pushedAt": "2026-11-09",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2569,7 +2569,7 @@
     "caching"
    ],
    "license": "Apache-2.0",
-   "stars": 24211,
+   "stars": 24262,
    "cost": "freemium",
    "relevance": [
     "general"
@@ -2578,8 +2578,8 @@
    "asOf": "2026-10-20",
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2597,7 +2597,7 @@
     "task-queue"
    ],
    "license": "BSD-3-Clause",
-   "stars": 29262,
+   "stars": 29295,
    "cost": "self-host",
    "relevance": [
     "general"
@@ -2606,8 +2606,8 @@
    "asOf": "2026-10-20",
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2625,7 +2625,7 @@
     "scheduling"
    ],
    "license": "MIT",
-   "stars": 7719,
+   "stars": 7726,
    "cost": "free",
    "relevance": [
     "general"
@@ -2635,7 +2635,7 @@
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
     "pushedAt": "2026-11-21",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2653,7 +2653,7 @@
     "circuit-breaker"
    ],
    "license": "BSD",
-   "stars": 706,
+   "stars": 708,
    "cost": "free",
    "relevance": [
     "general"
@@ -2663,7 +2663,7 @@
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
     "pushedAt": "2026-09-25",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2682,7 +2682,7 @@
     "fallbacks"
    ],
    "license": "MIT",
-   "stars": 13432,
+   "stars": 13466,
    "cost": "freemium",
    "relevance": [
     "general"
@@ -2692,7 +2692,7 @@
    "source": "research 2026-10-19: cost-reduction stack",
    "extra": {
     "pushedAt": "2026-11-20",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2729,7 +2729,7 @@
    "why": "Open-source short-video assembler (Kokoro TTS, Whisper captions, Remotion) that matches our local stack; check how actively it is maintained and Remotion's licence terms.",
    "tags": [],
    "license": "MIT",
-   "stars": 1518,
+   "stars": 1532,
    "cost": null,
    "relevance": [],
    "verified": false,
@@ -2737,7 +2737,7 @@
    "source": "research 2026-10-23: marketing automation + infra",
    "extra": {
     "pushedAt": "2025-06-21",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2773,15 +2773,15 @@
    "why": "Huge surface and many claims (routing accuracy, security hardening) with no evidence on the page; the README itself says plugins run unsandboxed with your permissions. Hundreds of MCP tools also bloat every session's context. Claude Code's own sub-agents cover most needs for less.",
    "tags": [],
    "license": "MIT",
-   "stars": 82303,
+   "stars": 82699,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-24",
    "source": "research 2026-10-24",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2796,7 +2796,7 @@
    "why": "Lets an agent drive creative apps without screen clicking, which is cheaper and more reliable than computer use. Harness quality varies by contributor (research-lab project), so test each one on a throwaway file first.",
    "tags": [],
    "license": "Apache-2.0",
-   "stars": 63117,
+   "stars": 68762,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -2804,7 +2804,7 @@
    "source": "research 2026-10-24",
    "extra": {
     "pushedAt": "2026-11-20",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2819,15 +2819,15 @@
    "why": "Sound design: readable markdown in git, so nothing is locked in a database. Adds a service to run, and native Windows is experimental. If you mostly use one agent, its built-in memory or a CLAUDE.md is simpler.",
    "tags": [],
    "license": "MIT",
-   "stars": 16277,
+   "stars": 16637,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-24",
    "source": "research 2026-10-24",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-28",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2842,15 +2842,15 @@
    "why": "Targets the real cost driver in long agent sessions: bulky tool output. Everything stays local. Elastic License 2.0 is fine for your own use but forbids offering it to others as a hosted service.",
    "tags": [],
    "license": "Elastic-2.0",
-   "stars": 34412,
+   "stars": 34629,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-24",
    "source": "research 2026-10-24",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2873,7 +2873,7 @@
    "source": "research 2026-10-24",
    "extra": {
     "pushedAt": "2026-11-04",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2888,7 +2888,7 @@
    "why": "Only the reviewer-agent idea is worth keeping (one agent checks the others before delivery); there's nothing here to install.",
    "tags": [],
    "license": "MIT",
-   "stars": 3,
+   "stars": 4,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -2896,7 +2896,7 @@
    "source": "research 2026-10-24",
    "extra": {
     "pushedAt": "2026-01-09",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2919,7 +2919,7 @@
    "source": "research 2026-10-24",
    "extra": {
     "pushedAt": "2026-05-23",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2934,15 +2934,15 @@
    "why": "Free, local-first, and built around human approval before anything posts, which is the right control for automated content. But it's alpha (schemas may change), needs Node and pnpm to run, and you'd have to change the seeded login before exposing it anywhere.",
    "tags": [],
    "license": "MIT",
-   "stars": 492,
+   "stars": 493,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-24",
    "source": "research 2026-10-24",
    "extra": {
-    "pushedAt": "2026-11-17",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-28",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2957,7 +2957,7 @@
    "why": "Small enough to run on an 8 GB laptop GPU, and its fan of sampled price paths makes a great 'range of outcomes' visual. The README itself says it is not a production trading system: signals still need risk controls, costs and slippage, and the README shows no live performance.",
    "tags": [],
    "license": "MIT",
-   "stars": 48102,
+   "stars": 48322,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -2965,7 +2965,7 @@
    "source": "research 2026-10-24",
    "extra": {
     "pushedAt": "2026-04-13",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -2980,15 +2980,15 @@
    "why": "The analyst, debate and risk-manager structure is a strong pattern for any research workflow. But it is research-only by its own disclaimer, each run costs many LLM calls, and backtests on past dates are contaminated because the LLM already 'knows' what happened after its training data.",
    "tags": [],
    "license": "Apache-2.0",
-   "stars": 123545,
+   "stars": 124223,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-24",
    "source": "research 2026-10-24",
    "extra": {
-    "pushedAt": "2026-11-17",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-25",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3003,15 +3003,15 @@
    "why": "The loop (generate, check, slice, fix) is a smart design. But it is brand new (5 stars), supports only one Bambu printer, and makes meshes rather than editable CAD; text-to-cad is more mature and also hands off to Bambu printers.",
    "tags": [],
    "license": "MIT",
-   "stars": 570,
+   "stars": 577,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-24",
    "source": "research 2026-10-24",
    "extra": {
-    "pushedAt": "2026-11-19",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-27",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3026,15 +3026,15 @@
    "why": "Receive-only and offline, which is the safe design. Matches are guesses, not identification. Logs keep exact locations, so guard the files, and don't use it to track people; that can be illegal. Sideloading means you trust the author's APK.",
    "tags": [],
    "license": "MIT",
-   "stars": 4847,
+   "stars": 4950,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-24",
    "source": "research 2026-10-24",
    "extra": {
-    "pushedAt": "2026-11-20",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-29",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3049,15 +3049,15 @@
    "why": "An offensive tool aimed at live targets; it adds risk without adding much for a solo builder. The Cloudflare skill audits your own code defensively and is already adopted.",
    "tags": [],
    "license": "AGPL-3.0 plus usage restrictions",
-   "stars": 16793,
+   "stars": 26882,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-28",
    "source": "research 2026-10-28",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3072,15 +3072,15 @@
    "why": "Practical legitimate uses: see where your own brand handles are taken before launching a brand, and audit your own digital footprint. Never use it to profile private people; that can breach privacy law and platform terms.",
    "tags": [],
    "license": "MIT",
-   "stars": 41193,
+   "stars": 41472,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-28",
    "source": "research 2026-10-28",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3095,7 +3095,7 @@
    "why": "Overlaps Maigret with fewer sites; the email search and AI profiling raise privacy risk. Keep as a reference only.",
    "tags": [],
    "license": null,
-   "stars": 10252,
+   "stars": 10361,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -3103,7 +3103,7 @@
    "source": "research 2026-10-28",
    "extra": {
     "pushedAt": "2026-11-03",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3118,7 +3118,7 @@
    "why": "Run it against your own domains to find leaked emails, forgotten subdomains and exposed services before attackers do. Only scan assets you own or are authorised to assess.",
    "tags": [],
    "license": "MIT",
-   "stars": 24867,
+   "stars": 25134,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -3126,7 +3126,7 @@
    "source": "research 2026-10-28",
    "extra": {
     "pushedAt": "2026-04-13",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3141,15 +3141,15 @@
    "why": "Classic recon tool; for a solo owner auditing their own domains, SpiderFoot does this plus more with a UI.",
    "tags": [],
    "license": "GPL-2.0",
-   "stars": 18391,
+   "stars": 18496,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-28",
    "source": "research 2026-10-28",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3164,7 +3164,7 @@
    "why": "Handy to check whether your own VPS or devices show open ports publicly. Free tier is limited; the API entry already covers the service.",
    "tags": [],
    "license": null,
-   "stars": 3498,
+   "stars": 3530,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -3172,7 +3172,7 @@
    "source": "research 2026-10-28",
    "extra": {
     "pushedAt": "2024-08-05",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3284,7 +3284,7 @@
     "archived"
    ],
    "license": "ESM: MIT (repo archived 2024-08-01); OpenFold: Apache-2.0 code, CC BY 4.0 weights; others: check each",
-   "stars": 4175,
+   "stars": 4174,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -3292,7 +3292,7 @@
    "source": "research 2026-10-28",
    "extra": {
     "pushedAt": "2024-02-07",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3307,15 +3307,15 @@
    "why": "The only repo in this set that is infrastructure rather than a demo: Claude can pull quotes, fundamentals and macro data through its MCP for research and education content. AGPL is fine for personal use but matters if you ship it inside a product.",
    "tags": [],
    "license": "AGPL-3.0",
-   "stars": 75654,
+   "stars": 75941,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-28",
    "source": "research 2026-10-28",
    "extra": {
-    "pushedAt": "2026-11-18",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-29",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3330,7 +3330,7 @@
    "why": "Fun for content ('what would Buffett's agent say'), but LLM opinions are not a trading edge and backtests suffer from look-ahead bias because the models already know what happened. Needs a paid-style data key.",
    "tags": [],
    "license": "MIT",
-   "stars": 64825,
+   "stars": 64924,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -3338,7 +3338,7 @@
    "source": "research 2026-10-28",
    "extra": {
     "pushedAt": "2026-11-09",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3353,15 +3353,15 @@
    "why": "Mature and well documented, but it only trades crypto exchanges, and live bots can lose money fast. Its dry-run and backtest discipline is worth copying for any automated strategy.",
    "tags": [],
    "license": "GPL-3.0",
-   "stars": 57181,
+   "stars": 57420,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-28",
    "source": "research 2026-10-28",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3376,7 +3376,7 @@
    "why": "Powerful but code-heavy, equity-focused and not built for intraday futures. Learn its research workflow; don't adopt it as a tool.",
    "tags": [],
    "license": "MIT",
-   "stars": 50511,
+   "stars": 50722,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -3384,7 +3384,7 @@
    "source": "research 2026-10-28",
    "extra": {
     "pushedAt": "2026-11-04",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3399,15 +3399,15 @@
    "why": "Professional-grade and supports futures through Interactive Brokers, unlike the rest of this list. But it is a developer framework with a steep learning curve; Sierra Chart already covers charting and execution.",
    "tags": [],
    "license": "LGPL-3.0",
-   "stars": 31755,
+   "stars": 31949,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-28",
    "source": "research 2026-10-28",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3422,7 +3422,7 @@
    "why": "A good model of an agent that proposes, tests and keeps only what improves results. Too heavy to run for a non-coder, and it inherits Qlib's equity focus.",
    "tags": [],
    "license": "MIT",
-   "stars": 15461,
+   "stars": 15556,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -3430,7 +3430,7 @@
    "source": "research 2026-10-28",
    "extra": {
     "pushedAt": "2026-10-21",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3521,7 +3521,7 @@
     "test-scene"
    ],
    "license": "MIT",
-   "stars": 9827,
+   "stars": 9864,
    "cost": null,
    "relevance": [
     "games"
@@ -3530,8 +3530,8 @@
    "asOf": "2026-10-30",
    "source": "research 2026-10-30: tech-art / lookdev test scenes",
    "extra": {
-    "pushedAt": "2026-10-08",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-25",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3561,7 +3561,7 @@
    "source": "research 2026-10-30: tech-art / lookdev test scenes",
    "extra": {
     "pushedAt": "2026-11-16",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3581,7 +3581,7 @@
     "tone-mapping"
    ],
    "license": "Zlib",
-   "stars": 2990,
+   "stars": 3009,
    "cost": null,
    "relevance": [
     "games"
@@ -3591,7 +3591,7 @@
    "source": "research 2026-10-30: tech-art / lookdev test scenes",
    "extra": {
     "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3611,7 +3611,7 @@
     "debug"
    ],
    "license": "MIT",
-   "stars": 4757,
+   "stars": 4819,
    "cost": null,
    "relevance": [
     "games"
@@ -3621,7 +3621,7 @@
    "source": "research 2026-10-30: tech-art / lookdev test scenes",
    "extra": {
     "pushedAt": "2026-03-15",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3641,7 +3641,7 @@
     "debug"
    ],
    "license": "MIT",
-   "stars": 1660,
+   "stars": 1661,
    "cost": null,
    "relevance": [
     "games"
@@ -3651,7 +3651,7 @@
    "source": "research 2026-10-30: tech-art / lookdev test scenes",
    "extra": {
     "pushedAt": "2025-10-12",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3785,15 +3785,15 @@
    "why": "The idea (map prerequisites, then trace a mistake back to the real gap) is worth borrowing for courses, the language coach or onboarding flows. Data is Chinese-curriculum and non-commercial, so don't build a paid product on it.",
    "tags": [],
    "license": "CC BY-NC 4.0",
-   "stars": 9062,
+   "stars": 9664,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-31",
    "source": "research 2026-10-31: education",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3808,15 +3808,15 @@
    "why": "Practical homework helper for parents, and a solid reference for photo-to-question-to-practice loops. Its 'free account' option logs into a MiniMax Code account and auto-claims daily credits, which may break that provider's terms; use your own API key instead.",
    "tags": [],
    "license": "MIT",
-   "stars": 677,
+   "stars": 704,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-31",
    "source": "research 2026-10-31: education",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-29",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3850,15 +3850,15 @@
    "why": "A clean pattern (picture + audio + FSRS) to copy for the French coach or any vocabulary product, and the word dataset is CC BY 4.0, so it can be reused commercially with credit. Chinese-first UI.",
    "tags": [],
    "license": "Code MIT; dataset CC BY 4.0",
-   "stars": 5230,
+   "stars": 5503,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-31",
    "source": "research 2026-10-31: education",
    "extra": {
-    "pushedAt": "2026-11-13",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-28",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3873,7 +3873,7 @@
    "why": "Matches your electronics and robotics building and the actuator-supplier idea: real motors, sensors and control on one robot, end to end, for free. Pair with ROB 501 when you need the maths.",
    "tags": [],
    "license": "GPL-3.0",
-   "stars": 1327,
+   "stars": 1339,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -3881,7 +3881,7 @@
    "source": "research 2026-10-31: Michigan robotics",
    "extra": {
     "pushedAt": "2024-05-22",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3896,7 +3896,7 @@
    "why": "The Kalman filter and least-squares parts carry over directly to sensor fusion in robots and to signal smoothing in trading indicators. Dense graduate material; start with ROB 101 if linear algebra is rusty.",
    "tags": [],
    "license": "GPL-3.0",
-   "stars": 3072,
+   "stars": 3074,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -3904,7 +3904,7 @@
    "source": "research 2026-10-31: Michigan robotics",
    "extra": {
     "pushedAt": "2022-03-21",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3919,7 +3919,7 @@
    "why": "Beginner-friendly start that teaches the maths through code, the prerequisite for the rest of the robotics material.",
    "tags": [],
    "license": "GPL-3.0",
-   "stars": 1621,
+   "stars": 1622,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -3927,7 +3927,7 @@
    "source": "research 2026-10-31: Michigan robotics",
    "extra": {
     "pushedAt": "2023-06-30",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3961,15 +3961,15 @@
    "why": "Pick a style here, then hand its prompt and source to huashu-motion, video-shotcraft or Remotion so short-form videos don't all look the same. Same author as video-shotcraft.",
    "tags": [],
    "license": "MIT",
-   "stars": 3843,
+   "stars": 4245,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-11-01",
    "source": "research 2026-11-01: motion video skills + CraftPix",
    "extra": {
-    "pushedAt": "2026-11-21",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-29",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -3984,15 +3984,15 @@
    "why": "Knowing the right name for an effect (a dolly zoom, a stagger, a parallax reveal) is the cheapest way to get it from Claude first time. Install the skill or keep the gallery open while prompting.",
    "tags": [],
    "license": "MIT",
-   "stars": 2430,
+   "stars": 2606,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-11-01",
    "source": "research 2026-11-01: motion video skills + CraftPix",
    "extra": {
-    "pushedAt": "2026-11-16",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-25",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4007,7 +4007,7 @@
    "why": "Quick way to turn real props into rough game or product-demo models, but each model is a Tripo API charge and the repo is a one-commit demo. Use Tailscale Serve instead of ngrok for the phone, or skip it and use StableGen with TRELLIS.2 locally once the 24 GB GPU arrives.",
    "tags": [],
    "license": "MIT",
-   "stars": 1481,
+   "stars": 1496,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -4015,7 +4015,7 @@
    "source": "research 2026-11-03: camera-to-blender",
    "extra": {
     "pushedAt": "2026-09-05",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4296,7 +4296,7 @@
    "why": "Easiest CPU route to Kokoro: 92 MB int8 model plus voices, batch-rendered long multi-speaker British and American dialogue reliably.",
    "tags": [],
    "license": "MIT",
-   "stars": 2923,
+   "stars": 2937,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -4304,7 +4304,7 @@
    "source": "research 2026-11-08: English exam prep build",
    "extra": {
     "pushedAt": "2026-09-01",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4343,15 +4343,15 @@
    "why": "Claude writes Manim scripts well, and it is the best free tool for animated formulas, charts and step-by-step concepts (indicator maths, position sizing, ROB 101-style lessons). Needs Python, FFmpeg and LaTeX installed.",
    "tags": [],
    "license": "MIT",
-   "stars": 42832,
+   "stars": 43162,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-11-14",
    "source": "research 2026-11-14: animation libraries",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4366,15 +4366,15 @@
    "why": "Good for editors and interactive boards inside your apps (thumbnail editor, diagram tools). Not a video tool.",
    "tags": [],
    "license": "MIT",
-   "stars": 15008,
+   "stars": 15077,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-11-14",
    "source": "research 2026-11-14: animation libraries",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4389,15 +4389,15 @@
    "why": "Handy for generative 2D vector art in the browser; Anime.js and Motion (already adopted) cover most animation needs.",
    "tags": [],
    "license": "MIT",
-   "stars": 8758,
+   "stars": 8830,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-11-14",
    "source": "research 2026-11-14: animation libraries",
    "extra": {
-    "pushedAt": "2026-11-17",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-25",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4412,7 +4412,7 @@
    "why": "Quick sparks, confetti and smoke on web pages and HTML games. For three.js scenes, three.quarks (already in the library) is the stronger option.",
    "tags": [],
    "license": "MIT",
-   "stars": 2528,
+   "stars": 2589,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -4420,7 +4420,7 @@
    "source": "research 2026-11-14: animation libraries",
    "extra": {
     "pushedAt": "2026-03-06",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4435,7 +4435,7 @@
    "why": "A building block for people writing their own animation libraries; Anime.js and Motion already do this and more.",
    "tags": [],
    "license": "MIT",
-   "stars": 1593,
+   "stars": 1664,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -4443,7 +4443,7 @@
    "source": "research 2026-11-14: animation libraries",
    "extra": {
     "pushedAt": "2026-11-14",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4458,7 +4458,7 @@
    "why": "Nice for animating a changing number on a dashboard, but Motion handles this already.",
    "tags": [],
    "license": "MIT",
-   "stars": 1864,
+   "stars": 1949,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -4466,7 +4466,7 @@
    "source": "research 2026-11-14: animation libraries",
    "extra": {
     "pushedAt": "2026-10-24",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4481,7 +4481,7 @@
    "why": "Not updated in over five years; use Anime.js or Motion.",
    "tags": [],
    "license": "MIT",
-   "stars": 3575,
+   "stars": 3630,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -4489,7 +4489,7 @@
    "source": "research 2026-11-14: animation libraries",
    "extra": {
     "pushedAt": "2023-12-18",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4504,7 +4504,7 @@
    "why": "Interesting idea (3D in plain HTML tags) but small and slowing; three.js plus the three.js skills already in the library are the better path.",
    "tags": [],
    "license": "MIT",
-   "stars": 1570,
+   "stars": 1630,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -4512,7 +4512,7 @@
    "source": "research 2026-11-14: animation libraries",
    "extra": {
     "pushedAt": "2026-09-08",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4527,7 +4527,7 @@
    "why": "Useful if a Studio tool needs a 'download as GIF' button; FFmpeg covers this in video pipelines.",
    "tags": [],
    "license": "MIT",
-   "stars": 379,
+   "stars": 432,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -4535,7 +4535,7 @@
    "source": "research 2026-11-14: animation libraries",
    "extra": {
     "pushedAt": "2024-09-19",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4569,15 +4569,15 @@
    "why": "Lets Claude make trailer shots, cinematic cutscene clips and VFX on real footage entirely from code, which suits Moonlit Ronin trailers and channel b-roll. It does not run inside Godot, it is a very early preview with no release, and the free terms cover this version only, so test it on one trailer shot before relying on it.",
    "tags": [],
    "license": "vork Preview License: source-available, free during research preview incl. commercial work; you own outputs; no reselling, redistributing modified versions or offering it as a hosted render service; later versions may be paid. Blender bridge GPL-3.0",
-   "stars": 1697,
+   "stars": 1799,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-11-14",
    "source": "research 2026-11-14: vork",
    "extra": {
-    "pushedAt": "2026-11-18",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-27",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4597,15 +4597,15 @@
     "no-key"
    ],
    "license": "Apache-2.0",
-   "stars": 16151,
+   "stars": 16339,
    "cost": null,
    "relevance": [],
    "verified": false,
    "asOf": "2026-11-14",
    "source": "research 2026-11-14: DIY smartwatch companion stack",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4625,15 +4625,15 @@
     "mit"
    ],
    "license": "MIT",
-   "stars": 14011,
+   "stars": 14062,
    "cost": null,
    "relevance": [],
    "verified": false,
    "asOf": "2026-11-14",
    "source": "research 2026-11-14: DIY smartwatch companion stack",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4721,15 +4721,15 @@
     "tailscale"
    ],
    "license": null,
-   "stars": 469,
+   "stars": 483,
    "cost": null,
    "relevance": [],
    "verified": false,
    "asOf": "2026-11-15",
    "source": "research 2026-11-14: private device networking",
    "extra": {
-    "pushedAt": "2026-11-18",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-26",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4795,15 +4795,15 @@
     "shopify-alternative"
    ],
    "license": "MIT (RBAC enterprise part commercial)",
-   "stars": 37378,
+   "stars": 37528,
    "cost": "Self-host $0 + VPS; Medusa Cloud from $29/mo",
    "relevance": [],
    "verified": false,
    "asOf": "2026-11-15",
    "source": "research 2026-11-15: self-hosted Shopify alternatives",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4822,15 +4822,15 @@
     "shopify-alternative"
    ],
    "license": "GPLv3 (plugin exception) or commercial",
-   "stars": 8612,
+   "stars": 8628,
    "cost": "Framework $0; paid plans EUR 199/599/2,499 per month",
    "relevance": [],
    "verified": false,
    "asOf": "2026-11-15",
    "source": "research 2026-11-15: self-hosted Shopify alternatives",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -4894,12 +4894,16 @@
     "physics"
    ],
    "license": "MIT",
-   "stars": null,
+   "stars": 6,
    "cost": null,
    "relevance": [],
    "verified": false,
    "asOf": "2026-11-27",
-   "source": "research 2026-11-27: Godot water/buoyancy for web boat racing"
+   "source": "research 2026-11-27: Godot water/buoyancy for web boat racing",
+   "extra": {
+    "pushedAt": "2026-07-11",
+    "checkedAt": "2026-11-30"
+   }
   },
   {
    "id": "tool-godotoceanwaves-fft-ocean",
@@ -4918,12 +4922,16 @@
     "desktop-only"
    ],
    "license": "MIT",
-   "stars": null,
+   "stars": 3370,
    "cost": null,
    "relevance": [],
    "verified": false,
    "asOf": "2026-11-27",
-   "source": "research 2026-11-27: Godot water/buoyancy for web boat racing"
+   "source": "research 2026-11-27: Godot water/buoyancy for web boat racing",
+   "extra": {
+    "pushedAt": "2025-04-29",
+    "checkedAt": "2026-11-30"
+   }
   },
   {
    "id": "tool-pipecat",
@@ -4941,14 +4949,18 @@
     "streaming"
    ],
    "license": "BSD-2-Clause",
-   "stars": null,
+   "stars": 17535,
    "cost": null,
    "relevance": [
     "general"
    ],
    "verified": false,
    "asOf": "2026-11-29",
-   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent",
+   "extra": {
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
+   }
   },
   {
    "id": "tool-livekit-agents",
@@ -4965,14 +4977,18 @@
     "webrtc"
    ],
    "license": "Apache-2.0",
-   "stars": null,
+   "stars": 15415,
    "cost": null,
    "relevance": [
     "general"
    ],
    "verified": false,
    "asOf": "2026-11-29",
-   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent",
+   "extra": {
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
+   }
   },
   {
    "id": "tool-openclaw-formerly-clawdbot-moltbot",
@@ -4989,15 +5005,19 @@
     "self-host",
     "memory"
    ],
-   "license": null,
-   "stars": null,
+   "license": "MIT",
+   "stars": 395483,
    "cost": null,
    "relevance": [
     "general"
    ],
    "verified": false,
    "asOf": "2026-11-29",
-   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent",
+   "extra": {
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
+   }
   },
   {
    "id": "tool-xiaozhi-esp32-server",
@@ -5016,14 +5036,18 @@
     "self-host"
    ],
    "license": "MIT",
-   "stars": null,
+   "stars": 11465,
    "cost": null,
    "relevance": [
     "general"
    ],
    "verified": false,
    "asOf": "2026-11-29",
-   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent",
+   "extra": {
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
+   }
   },
   {
    "id": "tool-screenpipe",
@@ -5042,14 +5066,18 @@
     "local-first"
    ],
    "license": null,
-   "stars": null,
+   "stars": 22609,
    "cost": null,
    "relevance": [
     "general"
    ],
    "verified": false,
    "asOf": "2026-11-29",
-   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent",
+   "extra": {
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
+   }
   },
   {
    "id": "tool-openwakeword",
@@ -5067,14 +5095,18 @@
     "offline"
    ],
    "license": "Apache-2.0",
-   "stars": null,
+   "stars": 2982,
    "cost": null,
    "relevance": [
     "general"
    ],
    "verified": false,
    "asOf": "2026-11-29",
-   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent",
+   "extra": {
+    "pushedAt": "2025-12-30",
+    "checkedAt": "2026-11-30"
+   }
   },
   {
    "id": "tool-letta-formerly-memgpt",
@@ -5092,14 +5124,18 @@
     "self-host"
    ],
    "license": "Apache-2.0",
-   "stars": null,
+   "stars": 25600,
    "cost": null,
    "relevance": [
     "general"
    ],
    "verified": false,
    "asOf": "2026-11-29",
-   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent",
+   "extra": {
+    "pushedAt": "2026-10-18",
+    "checkedAt": "2026-11-30"
+   }
   },
   {
    "id": "tool-speaches",
@@ -5116,15 +5152,19 @@
     "self-host",
     "openai-compatible"
    ],
-   "license": null,
-   "stars": null,
+   "license": "MIT",
+   "stars": 3793,
    "cost": null,
    "relevance": [
     "general"
    ],
    "verified": false,
    "asOf": "2026-11-29",
-   "source": "research 2026-11-29: build your own Jarvis-like voice agent"
+   "source": "research 2026-11-29: build your own Jarvis-like voice agent",
+   "extra": {
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
+   }
   },
   {
    "id": "tool-home-assistant-assist-wyoming",
@@ -5276,13 +5316,17 @@
    "verdictNote": "use",
    "why": "MIT speech-to-text for 22 Indian languages (per-language 120M + 600M multilingual); community sherpa-onnx INT8 exports run offline on Android (Telugu-only CTC ~138 MB, 23.4% WER on 100 FLEURS te sentences) where Whisper tiny/base are poor on Telugu.",
    "tags": [],
-   "license": null,
-   "stars": null,
+   "license": "MIT",
+   "stars": 108,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-11-30",
-   "source": "claude session"
+   "source": "claude session",
+   "extra": {
+    "pushedAt": "2025-06-20",
+    "checkedAt": "2026-11-30"
+   }
   }
  ]
 }
