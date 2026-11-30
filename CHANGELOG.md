@@ -992,3 +992,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added hw-raspberry-pi-ai-hat-plus-2 -> agent-tools
 - added hw-rk3588-rkllm -> agent-tools
 - added hw-ntag-424-dna -> agent-tools
+
+## 2026-11-30 — claude session
+- added tool-ai4bharat-indicconformer -> agent-tools

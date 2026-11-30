@@ -5264,6 +5264,25 @@
    "verified": false,
    "asOf": "2026-11-30",
    "source": "research 2026-11-30: talking collectible figures (voice boards, home LLM hubs, NFC)"
+  },
+  {
+   "id": "tool-ai4bharat-indicconformer",
+   "name": "AI4Bharat IndicConformer",
+   "kind": "tool",
+   "category": "Speech / ASR",
+   "url": "https://github.com/AI4Bharat/IndicConformerASR",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": "use",
+   "why": "MIT speech-to-text for 22 Indian languages (per-language 120M + 600M multilingual); community sherpa-onnx INT8 exports run offline on Android (Telugu-only CTC ~138 MB, 23.4% WER on 100 FLEURS te sentences) where Whisper tiny/base are poor on Telugu.",
+   "tags": [],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-11-30",
+   "source": "claude session"
   }
  ]
 }
