@@ -1,6 +1,6 @@
 # Nunna's AI Library
 
-> Curated catalog of public APIs, MCP servers, Claude skills, agent frameworks and AI content tools. Every curated entry has a verdict (adopt | have | trial | assess | reference | skip) and a one-line why. Version 2026.11.30+699c18a25e6b, 2879 items, updated 2026-11-30.
+> Curated catalog of public APIs, MCP servers, Claude skills, agent frameworks and AI content tools. Every curated entry has a verdict (adopt | have | trial | assess | reference | skip) and a one-line why. Version 2026.11.30+46a90029a346, 2880 items, updated 2026-11-30.
 
 How to use this repo as an AI assistant:
 - Before recommending or researching a tool, look it up here first (MCP tool `why`, or search dist/library.json).
@@ -19,7 +19,7 @@ How to use this repo as an AI assistant:
 
 ## Collections
 
-- content-tools: AI content-creation tools (337) — Video/image/voice/music/caption/publishing tools for Content Studio AI.
+- content-tools: AI content-creation tools (338) — Video/image/voice/music/caption/publishing tools for Content Studio AI.
 - mcp-servers: MCP servers (39) — Model Context Protocol servers worth connecting to Claude.
 - skills: Agent skills & plugins (69) — Claude/agent skills, plugins and marketplaces, with verdicts.
 - agent-tools: Agent tools & frameworks (221) — Agent frameworks, coding-agent tooling, memory layers, observability, local LLM runners.
@@ -122,6 +122,7 @@ How to use this repo as an AI assistant:
 - MakeHuman asset packs (CC0 vs CC-BY) [content-tools/asset-rigging-animation] http://files2.makehumancommunity.org/asset_packs/
 - CLAP (laion/clap-htsat-unfused) [content-tools/audio-embedding] https://huggingface.co/laion/clap-htsat-unfused
 - Qwen3-TTS (VoiceDesign + Base 1.7B) [content-tools/audio-tts] https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign
+- NeMo FastConformer en-de-es-fr (sherpa-onnx int8) [content-tools/speech-asr] https://github.com/k2-fsa/sherpa-onnx/releases/tag/asr-models
 - microsoft/playwright-mcp [mcp-servers/mcp-browser] https://github.com/microsoft/playwright-mcp
 - ChromeDevTools/chrome-devtools-mcp [mcp-servers/mcp-browser] https://github.com/ChromeDevTools/chrome-devtools-mcp
 - Claude in Chrome [mcp-servers/Browser agent]
@@ -201,6 +202,7 @@ How to use this repo as an AI assistant:
 - Motion Prompt (names for motions and camera moves) [agent-tools/video] https://github.com/showheyohtaki/motion-prompt
 - kokoro-onnx [agent-tools/tts-voice] https://github.com/thewh1teagle/kokoro-onnx
 - Bing Webmaster Tools (AI Performance report + IndexNow) [agent-tools/seo] https://www.bing.com/webmasters
+- AI4Bharat IndicConformer [agent-tools/speech-asr] https://github.com/AI4Bharat/IndicConformerASR
 - awesome-claude-code [directories/claude-skill] https://github.com/hesreallyhim/awesome-claude-code
 - MCP Registry [directories/registry] https://github.com/modelcontextprotocol/registry
 - punkpeye/awesome-mcp-servers [directories/mcp-list] https://github.com/punkpeye/awesome-mcp-servers

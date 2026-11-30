@@ -995,3 +995,7 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-11-30 — claude session
 - added tool-ai4bharat-indicconformer -> agent-tools
+
+## 2026-11-30 — research 2026-11-30: offline multilingual ASR test
+- added content-nemo-fastconformer-en-de-es-fr-sherpa-onnx-int8 -> content-tools
+- updated tool-ai4bharat-indicconformer
