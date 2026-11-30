@@ -984,3 +984,11 @@ Every library change is logged here by `scripts/add.mjs`.
 - added content-moshi-kyutai -> content-tools
 - added tool-speaches -> agent-tools
 - added tool-home-assistant-assist-wyoming -> agent-tools
+
+## 2026-11-30 — research 2026-11-30: talking collectible figures (voice boards, home LLM hubs, NFC)
+- added hw-waveshare-esp32-s3-audio-board -> agent-tools
+- added hw-m5stack-atoms3r-ai-chatbot-kit -> agent-tools
+- added hw-seeed-respeaker-lite-xiao-esp32s3 -> agent-tools
+- added hw-raspberry-pi-ai-hat-plus-2 -> agent-tools
+- added hw-rk3588-rkllm -> agent-tools
+- added hw-ntag-424-dna -> agent-tools

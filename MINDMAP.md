@@ -126,7 +126,7 @@ mindmap
       deep-assessment · 1
       claude-skill · 1
         anthropics/skills
-    agent-tools[Agent tools & frameworks · 214]
+    agent-tools[Agent tools & frameworks · 220]
       tools · 11
         firecrawl
         context7
@@ -159,14 +159,13 @@ mindmap
         dspy
       security · 7
       speech · 7
+      uncategorized · 7
       memory-eval-ship · 6
         agentops
         elevenlabs + deepgram
       web-3d · 6
         pmndrs/postprocessing
         Tweakpane
-      run-build · 5
-        ollama
     directories[Directories & registries · 26]
       programming · 5
         awesome-python
