@@ -276,23 +276,27 @@
   },
   {
    "id": "assess-rea",
-   "name": "REA",
-   "kind": "repo",
+   "name": "REA: Reverse Engineer Anything",
+   "kind": "mcp",
    "category": "reverse-engineering",
    "url": "https://github.com/morluto/rea",
-   "description": "MIT MCP server and CLI that connects agents to Ghidra, IDA, Hopper, JEB, JADX, Apktool, Binwalk/Unblob, GDB, TShark, mitmdump, adb and a browser: one entry point for binaries, Electron,.NET, Android and websites. 2,633 commits, 40.8k forks. Install: npx rea-agents setup (changes your agent config, keeps backups).",
-   "verdict": "trial",
+   "description": "One MCP for reverse engineering across binaries, applications and runtime behavior; setup via npx rea-agents setup; native analysis via Hopper/Ghidra/IDA.",
+   "verdict": "assess",
    "verdictNote": "CONDITIONAL ADOPT: the one entry point if you do RE at all, installed only inside an isolated VM.",
-   "why": "One MCP instead of five separate bridges Commercial tools (IDA, Hopper, JEB) are optional and must be bought separately",
-   "tags": [],
+   "why": "MCP + skill for Claude Code/Codex to inspect apps, websites, JS/Electron, .NET and native binaries with evidence-graded findings; does not analyze video files. Install only from the official repo, rea.tools or the rea-agents npm package (trojan copies circulated).",
+   "tags": [
+    "reverse-engineering",
+    "mcp",
+    "claude-code"
+   ],
    "license": "MIT",
-   "stars": 484684,
+   "stars": 486131,
    "cost": null,
    "relevance": [
     "general"
    ],
    "verified": true,
-   "asOf": "2026-10-13",
+   "asOf": "2026-12-02",
    "source": "research 2026-10: deep assessments",
    "extra": {
     "warnings": [

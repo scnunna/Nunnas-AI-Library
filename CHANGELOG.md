@@ -999,3 +999,7 @@ Every library change is logged here by `scripts/add.mjs`.
 ## 2026-11-30 — research 2026-11-30: offline multilingual ASR test
 - added content-nemo-fastconformer-en-de-es-fr-sherpa-onnx-int8 -> content-tools
 - updated tool-ai4bharat-indicconformer
+
+## 2026-12-02 — research 2026-12-01: guitar tutorial plan
+- updated assess-rea
+- added tool-soundslice -> agent-tools

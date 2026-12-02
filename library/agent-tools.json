@@ -5336,6 +5336,29 @@
     "pushedAt": "2025-06-20",
     "checkedAt": "2026-11-30"
    }
+  },
+  {
+   "id": "tool-soundslice",
+   "name": "Soundslice",
+   "kind": "web-tool",
+   "category": "music-education",
+   "url": "https://www.soundslice.com/help/en/player/advanced/21/visual-fretboard/",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Web player syncing real video with tab and a lit-up fretboard; closest reference for a guitar play-along player.",
+   "tags": [
+    "guitar",
+    "tab",
+    "player"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-01: guitar tutorial plan"
   }
  ]
 }
