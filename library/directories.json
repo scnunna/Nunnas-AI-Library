@@ -18,7 +18,7 @@
     "awesome-list"
    ],
    "license": "Apache-2.0",
-   "stars": 80103,
+   "stars": 80713,
    "cost": "free",
    "relevance": [
     "general"
@@ -28,7 +28,7 @@
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
     "pushedAt": "2026-09-18",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -46,7 +46,7 @@
     "awesome-list"
    ],
    "license": "CC BY-NC-ND 4.0",
-   "stars": 58638,
+   "stars": 59114,
    "cost": "free",
    "relevance": [
     "general"
@@ -55,8 +55,8 @@
    "asOf": "2026-10-24",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -121,7 +121,7 @@
     "registry"
    ],
    "license": null,
-   "stars": 7493,
+   "stars": 7516,
    "cost": "free",
    "relevance": [
     "general"
@@ -130,8 +130,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -149,7 +149,7 @@
     "awesome-list"
    ],
    "license": "MIT",
-   "stars": 98403,
+   "stars": 98669,
    "cost": "free",
    "relevance": [
     "general",
@@ -159,8 +159,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-23",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -222,7 +222,7 @@
    "why": "2 stars; counts are 'discovery signals, not rankings'",
    "tags": [],
    "license": "CC0-1.0",
-   "stars": 129,
+   "stars": 315,
    "cost": null,
    "relevance": [
     "content-studio",
@@ -232,8 +232,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10: content, motion, 3D and game tools",
    "extra": {
-    "pushedAt": "2026-11-20",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -252,7 +252,7 @@
     "directory"
    ],
    "license": "CC-BY-SA-3.0",
-   "stars": 339685,
+   "stars": 342004,
    "cost": "free",
    "relevance": [
     "general"
@@ -261,8 +261,8 @@
    "asOf": "2026-10-24",
    "source": "research 2026-10-24: awesome lists",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-28",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -281,7 +281,7 @@
     "directory"
    ],
    "license": "CC-BY-4.0",
-   "stars": 336567,
+   "stars": 338178,
    "cost": "free",
    "relevance": [
     "general"
@@ -290,8 +290,8 @@
    "asOf": "2026-10-24",
    "source": "research 2026-10-24: awesome lists",
    "extra": {
-    "pushedAt": "2026-11-17",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-28",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -311,7 +311,7 @@
     "cheatsheets"
    ],
    "license": "MIT",
-   "stars": 260664,
+   "stars": 262616,
    "cost": "free",
    "relevance": [
     "general"
@@ -321,7 +321,7 @@
    "source": "research 2026-10-24: awesome lists",
    "extra": {
     "pushedAt": "2024-11-19",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -340,7 +340,7 @@
     "directory"
    ],
    "license": "MIT",
-   "stars": 195500,
+   "stars": 196918,
    "cost": "free",
    "relevance": [
     "general"
@@ -349,8 +349,8 @@
    "asOf": "2026-10-24",
    "source": "research 2026-10-24: awesome lists",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -369,7 +369,7 @@
     "directory"
    ],
    "license": "CC0-1.0",
-   "stars": 67613,
+   "stars": 67678,
    "cost": "free",
    "relevance": [
     "general"
@@ -379,7 +379,7 @@
    "source": "research 2026-10-24: awesome lists batch 2",
    "extra": {
     "pushedAt": "2026-09-02",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -398,7 +398,7 @@
     "directory"
    ],
    "license": "MIT",
-   "stars": 74578,
+   "stars": 74705,
    "cost": "free",
    "relevance": [
     "general"
@@ -407,8 +407,8 @@
    "asOf": "2026-10-24",
    "source": "research 2026-10-24: awesome lists batch 2",
    "extra": {
-    "pushedAt": "2026-11-20",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -426,7 +426,7 @@
     "directory"
    ],
    "license": "unclear (badge says CC0, links CC BY 4.0; no LICENSE file)",
-   "stars": 75386,
+   "stars": 75448,
    "cost": "free",
    "relevance": [
     "general"
@@ -436,7 +436,7 @@
    "source": "research 2026-10-24: awesome lists batch 2",
    "extra": {
     "pushedAt": "2026-09-04",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -455,7 +455,7 @@
     "directory"
    ],
    "license": "CC0-1.0",
-   "stars": 48950,
+   "stars": 48999,
    "cost": "free",
    "relevance": [
     "general"
@@ -465,7 +465,7 @@
    "source": "research 2026-10-24: awesome lists batch 2",
    "extra": {
     "pushedAt": "2026-01-26",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -484,7 +484,7 @@
     "list-of-lists"
    ],
    "license": "CC0-1.0",
-   "stars": 126322,
+   "stars": 127014,
    "cost": "free",
    "relevance": [
     "general"
@@ -494,7 +494,7 @@
    "source": "research 2026-10-24: awesome lists batch 2",
    "extra": {
     "pushedAt": "2026-10-27",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -512,7 +512,7 @@
     "papers"
    ],
    "license": "none stated",
-   "stars": 111762,
+   "stars": 111996,
    "cost": "free",
    "relevance": [
     "general"
@@ -522,7 +522,7 @@
    "source": "research 2026-10-24: awesome lists batch 2",
    "extra": {
     "pushedAt": "2026-10-28",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -540,7 +540,7 @@
     "design-patterns"
    ],
    "license": "CC0-1.0",
-   "stars": 49866,
+   "stars": 49954,
    "cost": "free",
    "relevance": [
     "general"
@@ -550,7 +550,7 @@
    "source": "research 2026-10-24: awesome lists batch 2",
    "extra": {
     "pushedAt": "2024-10-25",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -567,7 +567,7 @@
     "archived"
    ],
    "license": null,
-   "stars": 7218,
+   "stars": 7232,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -575,7 +575,7 @@
    "source": "research 2026-10-24",
    "extra": {
     "pushedAt": "2026-04-10",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -590,7 +590,7 @@
    "why": "Good map of research-grade AI tools by category, but mostly papers and repos with no quality or licence review, many needing big GPUs. Not updated since July.",
    "tags": [],
    "license": "MIT",
-   "stars": 1397,
+   "stars": 1403,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -598,7 +598,7 @@
    "source": "research 2026-10-24",
    "extra": {
     "pushedAt": "2026-07-21",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -613,7 +613,7 @@
    "why": "Mostly links to other lists, in Chinese, with no descriptions or licence notes. Kavex/GameDev-Resources covers the English side better.",
    "tags": [],
    "license": null,
-   "stars": 2034,
+   "stars": 2045,
    "cost": null,
    "relevance": [],
    "verified": true,
@@ -621,7 +621,7 @@
    "source": "research 2026-10-24",
    "extra": {
     "pushedAt": "2026-05-25",
-    "checkedAt": "2026-11-23"
+    "checkedAt": "2026-11-30"
    }
   },
   {
@@ -636,15 +636,15 @@
    "why": "Unusually deep on running a studio and live operations, not just code. Written in Chinese, so read it through translation or ask Claude to summarise a topic.",
    "tags": [],
    "license": "MIT",
-   "stars": 6704,
+   "stars": 6722,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-10-24",
    "source": "research 2026-10-24",
    "extra": {
-    "pushedAt": "2026-11-22",
-    "checkedAt": "2026-11-23"
+    "pushedAt": "2026-11-30",
+    "checkedAt": "2026-11-30"
    }
   },
   {

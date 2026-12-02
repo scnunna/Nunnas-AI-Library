@@ -963,6 +963,46 @@ Every library change is logged here by `scripts/add.mjs`.
 - updated content-ace-step-1-5
 - added content-clap-laion-clap-htsat-unfused -> content-tools
 - updated content-chatterbox-tts
+
+## 2026-11-24 — research 2026-11-24: local voice design
+- added content-qwen3-tts-voicedesign-base-1-7b -> content-tools
+
+## 2026-11-27 — research 2026-11-27: Godot water/buoyancy for web boat racing
+- added tool-endless-ocean-with-buoyancy-godot-forum-demo -> agent-tools
+- added tool-waterbox-godot-waterbox -> agent-tools
+- added tool-godotoceanwaves-fft-ocean -> agent-tools
+
+## 2026-11-29 — research 2026-11-29: build your own Jarvis-like voice agent
+- added tool-pipecat -> agent-tools
+- added tool-livekit-agents -> agent-tools
+- added tool-openclaw-formerly-clawdbot-moltbot -> agent-tools
+- added tool-xiaozhi-esp32-server -> agent-tools
+- added tool-screenpipe -> agent-tools
+- added tool-openwakeword -> agent-tools
+- added tool-letta-formerly-memgpt -> agent-tools
+- added content-nvidia-nemotronlabs-voicechat -> content-tools
+- added content-moshi-kyutai -> content-tools
+- added tool-speaches -> agent-tools
+- added tool-home-assistant-assist-wyoming -> agent-tools
+
+## 2026-11-30 — research 2026-11-30: talking collectible figures (voice boards, home LLM hubs, NFC)
+- added hw-waveshare-esp32-s3-audio-board -> agent-tools
+- added hw-m5stack-atoms3r-ai-chatbot-kit -> agent-tools
+- added hw-seeed-respeaker-lite-xiao-esp32s3 -> agent-tools
+- added hw-raspberry-pi-ai-hat-plus-2 -> agent-tools
+- added hw-rk3588-rkllm -> agent-tools
+- added hw-ntag-424-dna -> agent-tools
+
+## 2026-11-30 — claude session
+- added tool-ai4bharat-indicconformer -> agent-tools
+
+## 2026-11-30 — research 2026-11-30: offline multilingual ASR test
+- added content-nemo-fastconformer-en-de-es-fr-sherpa-onnx-int8 -> content-tools
+- updated tool-ai4bharat-indicconformer
+
+## 2026-12-02 — research 2026-12-01: guitar tutorial plan
+- updated assess-rea
+- added tool-soundslice -> agent-tools
 ## 2026-11-15 — research 2026-11-15: stacks behind NAIC projects
 - added tool-obtainium -> agent-tools
 - added tool-lvgl -> agent-tools
