@@ -55,8 +55,9 @@ function matchFilters(i, f) {
   return true;
 }
 
+const VBOOST = { adopt: 12, have: 12, trial: 8, assess: 4, reference: 2, skip: 0 };
 /** Ranked AND-search over every token. Empty query = filter-only browse. */
-export function search(ix, f = {}) {
+function search(ix, f = {}) {
   const toks = low(f.query || f.search || "").split(/\s+/).filter(Boolean);
   const out = [];
   for (const i of ix.items) {
@@ -77,7 +78,7 @@ export function search(ix, f = {}) {
     }
     // light priors: curated beats bulk, adopt/have beats skip, stars break ties
     if (i.collection !== "apis") score += 3;
-    if (i.verdict === "adopt" || i.verdict === "have") score += 2;
+    score += VBOOST[i.verdict] || 0; // 2026-12-02: recommended tools rank above reference/skip at similar relevance
     score += Math.min(3, Math.log10((i.stars || 0) + 1) / 2);
     out.push([score, i]);
   }

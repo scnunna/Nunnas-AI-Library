@@ -3,7 +3,7 @@ name: Build & maintain library
 on:
   push:
     branches: [main]
-    paths: ["library/**", "scripts/**", "site/**"]
+    paths: ["library/**", "scripts/**", "site/**", "mcp/**"]
   schedule:
     - cron: "0 9 * * 1" # Mondays 09:00 UTC: refresh stars/archived status, rebuild index
   workflow_dispatch:
@@ -29,6 +29,8 @@ jobs:
         run: node scripts/trending.mjs
       - name: Validate + regenerate index, mindmap, bundle
         run: node scripts/build.mjs -v
+      - name: End-to-end MCP checks (all read tools over stdio)
+        run: node scripts/e2e.mjs --mcp
       - name: Commit generated files
         run: |
           git config user.name "library-bot"
