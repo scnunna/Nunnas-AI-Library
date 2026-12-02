@@ -958,6 +958,111 @@
    "verified": false,
    "asOf": "2026-11-05",
    "source": "research 2026-11-04: third-person parkour game engines and animation"
+  },
+  {
+   "id": "mcp-copper-copper-kicad-mcp",
+   "name": "Copper (copper-kicad-mcp)",
+   "kind": "mcp",
+   "category": "electronics",
+   "url": "https://github.com/claynicholson/copper-kicad-mcp",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "The most no-code-friendly of the AI KiCad tools: a Windows installer or a one-click Claude Desktop .mcpb lets any AI app do the schematic, LCSC parts, layout and routing, KiCad's own ERC/DRC, renders and JLCPCB files. Needs KiCad 10. Young (v1.1.1, about 125 stars); install from the release files rather than piping its curl script into a shell.",
+   "tags": [
+    "pcb",
+    "kicad",
+    "mcp",
+    "jlcpcb",
+    "claude-desktop"
+   ],
+   "license": "MIT",
+   "stars": 125,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "mcp-copperpour",
+   "name": "Copperpour",
+   "kind": "mcp",
+   "category": "electronics",
+   "url": "https://github.com/Copperpour/Copperpour",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Native KiCad 10 plugin and MCP server shipped as one ~9 MB Rust binary: schematic, live PCB edits through KiCad's IPC API (undo-aware), Freerouting, ERC/DRC and design audits, JLCPCB part search and full exports. Most complete toolset, but self-described beta and AGPL-3.0.",
+   "tags": [
+    "pcb",
+    "kicad-10",
+    "mcp",
+    "rust"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 54,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "mcp-kicad-copilot",
+   "name": "KiCad Copilot",
+   "kind": "mcp",
+   "category": "electronics",
+   "url": "https://github.com/biosshot/kicad-copilot",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MCP server (npx kicad-copilot-mcp) that writes KiCad schematics from plain English, searches real parts, places and routes, and keeps restorable checkpoints of each file. It works on saved KiCad files, so no plugin or IPC is needed; it downloads a pinned kicad-happy release for analysis on first use.",
+   "tags": [
+    "pcb",
+    "kicad",
+    "mcp",
+    "npx"
+   ],
+   "license": "MIT",
+   "stars": 41,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "mcp-lamina",
+   "name": "Lamina",
+   "kind": "mcp",
+   "category": "electronics",
+   "url": "https://github.com/meraworks/lamina",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Standalone PCB layout engine for agents: an 84-tool MCP server (parts from LCSC with footprints and 3D models, place, route, pour, check, export Gerber X2, BOM, CPL, STEP) plus a live 2D/3D viewer, so you watch the agent route and can take over. Very new (about 6 stars).",
+   "tags": [
+    "pcb",
+    "mcp",
+    "autorouter",
+    "viewer"
+   ],
+   "license": "Apache-2.0",
+   "stars": 6,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
   }
  ]
 }

@@ -5630,6 +5630,192 @@
    "verified": true,
    "asOf": "2026-11-26",
    "source": "research 2026-11-26: 3D animation stack post (12 repos)"
+  },
+  {
+   "id": "tool-freerouting",
+   "name": "Freerouting",
+   "kind": "repo",
+   "category": "electronics",
+   "url": "https://github.com/freerouting/freerouting",
+   "description": "",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "The standard free PCB autorouter (Specctra DSN in, SES out) that most of the AI PCB tools below call under the hood; works with KiCad, needs Java 21+. Mature and active. Install it once and every agent workflow can route.",
+   "tags": [
+    "pcb",
+    "autorouter",
+    "kicad",
+    "java",
+    "no-key"
+   ],
+   "license": "GPL-3.0",
+   "stars": 2302,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-kicad-jlcpcb-tools",
+   "name": "kicad-jlcpcb-tools",
+   "kind": "repo",
+   "category": "electronics",
+   "url": "https://github.com/Bouni/kicad-jlcpcb-tools",
+   "description": "",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "Mature KiCad plugin that assigns LCSC part numbers and writes the BOM and pick-and-place (CPL) files JLCPCB assembly needs. The cheapest route from a KiCad board to factory-assembled boards; pairs with any of the AI design tools.",
+   "tags": [
+    "pcb",
+    "kicad-plugin",
+    "jlcpcb",
+    "lcsc",
+    "bom",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 2166,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-tscircuit",
+   "name": "tscircuit",
+   "kind": "framework",
+   "category": "electronics",
+   "url": "https://github.com/tscircuit/tscircuit",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Design circuit boards as TypeScript/React code, with its own MIT autorouter and a browser playground. Claude writes React well, so this is the most 'agent-native' route. Large, active project. Exports for fabrication; check the export formats your fab needs.",
+   "tags": [
+    "pcb",
+    "typescript",
+    "react",
+    "code-first",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 3097,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-waffle-eda",
+   "name": "Waffle EDA",
+   "kind": "tool",
+   "category": "electronics",
+   "url": "https://github.com/YutingXu/waffle-eda",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Free, light schematic and PCB editor for macOS, Windows and Linux (or in a browser) that opens Altium, KiCad 6-9, EAGLE and EasyEDA projects, exports Gerber X2, ODB++, IPC-2581 and STEP, and bundles an MCP server. No account needed. Self-described early release (0.8); builds are unsigned.",
+   "tags": [
+    "eda",
+    "pcb-editor",
+    "mcp",
+    "cross-platform"
+   ],
+   "license": "MIT",
+   "stars": 45,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-cherry-blossom-pcb-editor",
+   "name": "Cherry Blossom (pcb-editor)",
+   "kind": "tool",
+   "category": "electronics",
+   "url": "https://github.com/cherryblossomhq/pcb-editor",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Browser PCB editor with schematic, layout, autorouter, DRC and KiCad, Altium and EAGLE import, plus JLCPCB export. The editor is AGPL open source, but the AI features (its 'Sakura' assistant, MCP, cloud projects and supplier data) go through their hosted service and account. Very new (about 7 stars).",
+   "tags": [
+    "pcb",
+    "browser",
+    "eda",
+    "hosted-ai"
+   ],
+   "license": "AGPL-3.0 (editor)",
+   "stars": 7,
+   "cost": "freemium",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-circuitpilot",
+   "name": "CircuitPilot",
+   "kind": "tool",
+   "category": "electronics",
+   "url": "https://github.com/Abdelhayali/CircuitPilot",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Windows app (with a web version) going from a prompt to schematic, JLCPCB/LCSC parts, autorouted 1-4 layer PCB, a fitted 3D enclosure and fab files; works with cloud AI, a bundled local llama.cpp model, or Codex/Claude via MCP. GitHub cannot detect its licence (NOASSERTION), so read the terms before commercial use. Very new (about 9 stars).",
+   "tags": [
+    "pcb",
+    "enclosure",
+    "windows",
+    "local-llm"
+   ],
+   "license": "unclear (NOASSERTION)",
+   "stars": 9,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-ltspice-llm",
+   "name": "ltspice-llm",
+   "kind": "repo",
+   "category": "electronics",
+   "url": "https://github.com/antares-io-C/ltspice-llm",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Python wrapper to run LTspice simulations headless and return .meas results and waveform summaries as JSON for an LLM. Windows only. Its own README notes that LTspice 26.1 (Aug 2026) ships an official MCP server, so try that first; use this for scripted batch runs.",
+   "tags": [
+    "spice",
+    "simulation",
+    "python",
+    "windows"
+   ],
+   "license": "GPL-3.0",
+   "stars": 21,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
   }
  ]
 }

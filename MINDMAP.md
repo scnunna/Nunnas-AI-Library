@@ -64,8 +64,9 @@ mindmap
         ComfyUI-Manager
         ComfyUI-VideoHelperSuite
       comics · 7
-    mcp-servers[MCP servers · 39]
+    mcp-servers[MCP servers · 43]
       game-engine-agents · 10
+      electronics · 5
       mcp-browser · 2
         microsoft/playwright-mcp
         ChromeDevTools/chrome-devtools-mcp
@@ -92,9 +93,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-      Long-term facts · 1
-        Memory knowledge graph
-    skills[Agent skills & plugins · 69]
+    skills[Agent skills & plugins · 75]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
@@ -104,6 +103,7 @@ mindmap
         tech-debt-audit
         Cloudflare security-audit skill
       game-engine-agents · 7
+      electronics · 6
       research · 5
         last30days
         user-research
@@ -123,9 +123,7 @@ mindmap
         image-blaster
       video-render · 2
       deep-assessment · 1
-      writing · 1
-        humanizer
-    agent-tools[Agent tools & frameworks · 232]
+    agent-tools[Agent tools & frameworks · 239]
       tools · 11
         firecrawl
         context7
@@ -149,6 +147,9 @@ mindmap
         repomix
         beads
       education · 8
+      electronics · 8
+        Freerouting
+        kicad-jlcpcb-tools
       prompts-usage · 7
         best-practice
         codex-plugin-cc
@@ -166,9 +167,6 @@ mindmap
         elevenlabs + deepgram
       run-build · 5
         ollama
-      act-execute · 5
-        vercel-ai-sdk
-        e2b
     directories[Directories & registries · 26]
       programming · 5
         awesome-python

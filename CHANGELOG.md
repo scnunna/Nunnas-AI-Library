@@ -1027,3 +1027,22 @@ Every library change is logged here by `scripts/add.mjs`.
 - added content-ffmpeg-wasm -> content-tools
 - added tool-bullet-physics-bullet3 -> agent-tools
 - added content-gl-react -> content-tools
+
+## 2026-12-02 — research 2026-12-02: AI PCB design stack (17 repos)
+- added tool-freerouting -> agent-tools
+- added tool-kicad-jlcpcb-tools -> agent-tools
+- added tool-tscircuit -> agent-tools
+- added mcp-copper-copper-kicad-mcp -> mcp-servers
+- added skill-viaduct -> skills
+- added skill-pcb-designer-claude-pcb-designer-skill -> skills
+- added skill-hardware-design-toolkit -> skills
+- added skill-pcba-design-skills -> skills
+- added mcp-copperpour -> mcp-servers
+- added mcp-kicad-copilot -> mcp-servers
+- added skill-kiskill -> skills
+- added skill-claude-kicad-pcb-designer-skill-novin3dp -> skills
+- added mcp-lamina -> mcp-servers
+- added tool-waffle-eda -> agent-tools
+- added tool-cherry-blossom-pcb-editor -> agent-tools
+- added tool-circuitpilot -> agent-tools
+- added tool-ltspice-llm -> agent-tools

@@ -1,6 +1,6 @@
 # Nunna's AI Library
 
-> Curated catalog of public APIs, MCP servers, Claude skills, agent frameworks and AI content tools. Every curated entry has a verdict (adopt | have | trial | assess | reference | skip) and a one-line why. Version 2026.11.26+ea84c8531924, 2903 items, updated 2026-11-26.
+> Curated catalog of public APIs, MCP servers, Claude skills, agent frameworks and AI content tools. Every curated entry has a verdict (adopt | have | trial | assess | reference | skip) and a one-line why. Version 2026.12.02+b20e4b24202a, 2920 items, updated 2026-12-02.
 
 How to use this repo as an AI assistant:
 - Before recommending or researching a tool, look it up here first (MCP tool `why`, or search dist/library.json).
@@ -20,9 +20,9 @@ How to use this repo as an AI assistant:
 ## Collections
 
 - content-tools: AI content-creation tools (349) — Video/image/voice/music/caption/publishing tools for Content Studio AI.
-- mcp-servers: MCP servers (39) — Model Context Protocol servers worth connecting to Claude.
-- skills: Agent skills & plugins (69) — Claude/agent skills, plugins and marketplaces, with verdicts.
-- agent-tools: Agent tools & frameworks (232) — Agent frameworks, coding-agent tooling, memory layers, observability, local LLM runners.
+- mcp-servers: MCP servers (43) — Model Context Protocol servers worth connecting to Claude.
+- skills: Agent skills & plugins (75) — Claude/agent skills, plugins and marketplaces, with verdicts.
+- agent-tools: Agent tools & frameworks (239) — Agent frameworks, coding-agent tooling, memory layers, observability, local LLM runners.
 - directories: Directories & registries (26) — Where to discover more: MCP registries, awesome-lists, skill and plugin marketplaces.
 - web-tools: Web research tools (68) — Research/scrape/archive tools with keep/avoid verdicts.
 - design-resources: Design resources (40) — Template libraries, UI kits and design references.
@@ -203,6 +203,8 @@ How to use this repo as an AI assistant:
 - glTF-Transform [agent-tools/3d-pipeline] https://github.com/donmccurdy/glTF-Transform
 - three-mesh-bvh [agent-tools/web-3d] https://github.com/gkjohnson/three-mesh-bvh
 - Microsoft Clarity [agent-tools/analytics-replay] https://clarity.microsoft.com/
+- Freerouting [agent-tools/electronics] https://github.com/freerouting/freerouting
+- kicad-jlcpcb-tools [agent-tools/electronics] https://github.com/Bouni/kicad-jlcpcb-tools
 - awesome-claude-code [directories/claude-skill] https://github.com/hesreallyhim/awesome-claude-code
 - MCP Registry [directories/registry] https://github.com/modelcontextprotocol/registry
 - punkpeye/awesome-mcp-servers [directories/mcp-list] https://github.com/punkpeye/awesome-mcp-servers
