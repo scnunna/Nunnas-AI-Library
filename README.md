@@ -64,5 +64,6 @@ Item shape: see `Item` in [schema.graphql](schema.graphql). Only `name`, `kind`,
 - Every push touching `library/` re-validates and regenerates the Index, Mind map and bundle (GitHub Action).
 - Every Monday the Action refreshes GitHub stars, licences and archived status for all linked repos.
 - `scripts/build.mjs` fails on duplicate ids, bad verdicts, and anything that looks like a secret.
+- `node scripts/e2e.mjs` runs end-to-end checks: every MCP tool over stdio, optionally a remote endpoint (`--remote=URL`), and the GitHub Pages site in `docs/` (needs Playwright). CI runs `--mcp` on every push.
 
 Zero dependencies — Node 18+ only. Library data: descriptions are summaries; check each project's own licence before use.

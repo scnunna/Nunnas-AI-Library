@@ -37,9 +37,9 @@ Tools on this connector: `library_info`, `search`, `browse`, `get_item`, `why`, 
 **Claude Code users** can add the same connector from a terminal:
 
 ```bash
-claude mcp add --transport http public-ai-library https://nunnaconsulting.com/NAIC/NAIL/mcp/
+claude mcp add --scope user --transport http public-ai-library https://nunnaconsulting.com/NAIC/NAIL/mcp/
 # with a free key:
-claude mcp add --transport http public-ai-library https://nunnaconsulting.com/NAIC/NAIL/mcp/ --header "Authorization: Bearer YOUR_KEY"
+claude mcp add --scope user --transport http public-ai-library https://nunnaconsulting.com/NAIC/NAIL/mcp/ --header "Authorization: Bearer YOUR_KEY"
 ```
 
 ---
