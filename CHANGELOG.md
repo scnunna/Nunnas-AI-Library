@@ -1003,3 +1003,86 @@ Every library change is logged here by `scripts/add.mjs`.
 ## 2026-12-02 — research 2026-12-01: guitar tutorial plan
 - updated assess-rea
 - added tool-soundslice -> agent-tools
+## 2026-11-15 — research 2026-11-15: stacks behind NAIC projects
+- added tool-obtainium -> agent-tools
+- added tool-lvgl -> agent-tools
+- added tool-esp-idf -> agent-tools
+- added tool-lua-5-4-embedded-scripting -> agent-tools
+- added tool-chronos-esp32 -> agent-tools
+- added tool-ml-kit-on-device-translation -> agent-tools
+- added tool-cal-com-cal-diy-self-hosted-scheduling -> agent-tools
+- added tool-uptime-kuma -> agent-tools
+- added content-piper-tts-piper1-gpl -> content-tools
+- added content-moonshine-voice -> content-tools
+- added tool-alphatab -> agent-tools
+- added tool-oboe-android-low-latency-audio -> agent-tools
+- added tool-jetpack-compose -> agent-tools
+
+## 2026-11-24 — research 2026-11-24: real-time world models for engine-less games
+- updated content-matrix-game-3-0
+- added content-lingbot-world-v2-infinity -> content-tools
+- added content-hy-world-1-5-worldplay-tencent -> content-tools
+- added content-hunyuanworld-1-0-tencent -> content-tools
+- added tool-diamond-diffusion-world-model -> agent-tools
+- added content-helios-pku-real-time-long-video -> content-tools
+- added content-yume-explorable-world-video -> content-tools
+- added content-longlive-nvidia-real-time-long-video -> content-tools
+- added content-lyra-2-0-nvidia-explorable-3d-worlds -> content-tools
+- updated content-hunyuan-gamecraft-1-0
+
+## 2026-11-24 — research 2026-11-24: AAA-style game libraries (gaps after the Oct-29 batch)
+- added tool-gltf-transform -> agent-tools
+- added tool-three-mesh-bvh -> agent-tools
+- added tool-recast-navigation-js -> agent-tools
+- added tool-joltphysics-js -> agent-tools
+- added tool-box2d-v3 -> agent-tools
+- added tool-dear-imgui -> agent-tools
+- added tool-miniaudio -> agent-tools
+- added tool-flecs -> agent-tools
+- added tool-bitecs -> agent-tools
+- added tool-godot-jolt-extension -> agent-tools
+
+## 2026-11-24 — research 2026-11-24: free AI-video render stack post
+- added content-theatre-js -> content-tools
+
+## 2026-11-25 — research 2026-11-25: Libraries.dev + user behaviour tracking
+- added design-libraries-dev -> design-resources
+
+## 2026-11-25 — research 2026-11-25: Libraries.dev + user behaviour tracking
+- added tool-microsoft-clarity -> agent-tools
+- added tool-posthog -> agent-tools
+- added tool-openreplay -> agent-tools
+- added tool-rrweb -> agent-tools
+- added tool-umami -> agent-tools
+
+## 2026-11-26 — research 2026-11-26: OpenMontage, OpenScreen, Handy, humanizer
+- added tool-openmontage -> agent-tools
+- added content-openscreen -> content-tools
+- added tool-handy-offline-dictation -> agent-tools
+- updated skill-humanizer
+
+## 2026-11-26 — research 2026-11-26: 3D animation stack post (12 repos)
+- added content-ffmpeg -> content-tools
+- added content-tone-js -> content-tools
+- added content-ffmpeg-wasm -> content-tools
+- added tool-bullet-physics-bullet3 -> agent-tools
+- added content-gl-react -> content-tools
+
+## 2026-12-02 — research 2026-12-02: AI PCB design stack (17 repos)
+- added tool-freerouting -> agent-tools
+- added tool-kicad-jlcpcb-tools -> agent-tools
+- added tool-tscircuit -> agent-tools
+- added mcp-copper-copper-kicad-mcp -> mcp-servers
+- added skill-viaduct -> skills
+- added skill-pcb-designer-claude-pcb-designer-skill -> skills
+- added skill-hardware-design-toolkit -> skills
+- added skill-pcba-design-skills -> skills
+- added mcp-copperpour -> mcp-servers
+- added mcp-kicad-copilot -> mcp-servers
+- added skill-kiskill -> skills
+- added skill-claude-kicad-pcb-designer-skill-novin3dp -> skills
+- added mcp-lamina -> mcp-servers
+- added tool-waffle-eda -> agent-tools
+- added tool-cherry-blossom-pcb-editor -> agent-tools
+- added tool-circuitpilot -> agent-tools
+- added tool-ltspice-llm -> agent-tools

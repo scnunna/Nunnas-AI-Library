@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 338]
+    content-tools[AI content-creation tools · 353]
       godot-addons · 50
         Phantom Camera
         LimboAI
@@ -33,7 +33,7 @@ mindmap
         3DTextures.me
         TextureCan
         LEOMOON Free IES Lights Pack
-      video-gen · 17
+      video-gen · 19
         Wan2GP WanGP
         Wan 2.2 TI2V-5B / A14B GGUF
       asset-vfx · 13
@@ -42,7 +42,7 @@ mindmap
         Coverr
         LottieFiles free animations
         Kenney Particle Pack
-      3d-generation · 9
+      3d-generation · 10
         TRELLIS.2
       asset-sound-effects · 9
         Pixabay Sound Effects
@@ -64,8 +64,9 @@ mindmap
         ComfyUI-Manager
         ComfyUI-VideoHelperSuite
       comics · 7
-    mcp-servers[MCP servers · 39]
+    mcp-servers[MCP servers · 43]
       game-engine-agents · 10
+      electronics · 5
       mcp-browser · 2
         microsoft/playwright-mcp
         ChromeDevTools/chrome-devtools-mcp
@@ -92,9 +93,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-      Long-term facts · 1
-        Memory knowledge graph
-    skills[Agent skills & plugins · 69]
+    skills[Agent skills & plugins · 75]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
@@ -104,19 +103,19 @@ mindmap
         tech-debt-audit
         Cloudflare security-audit skill
       game-engine-agents · 7
+      electronics · 6
       research · 5
         last30days
         user-research
       create · 5
         scroll-world
-      grow-ship · 5
-        claude-seo
-        humanizer
-        video-shotcraft
-        ffmpeg-skill
       marketing · 5
         marketingskills Corey Haines
       web-design · 5
+      grow-ship · 4
+        claude-seo
+        video-shotcraft
+        ffmpeg-skill
       video · 4
       marketplace · 3
         knowledge-work-plugins
@@ -124,9 +123,7 @@ mindmap
         image-blaster
       video-render · 2
       deep-assessment · 1
-      claude-skill · 1
-        anthropics/skills
-    agent-tools[Agent tools & frameworks · 222]
+    agent-tools[Agent tools & frameworks · 259]
       tools · 11
         firecrawl
         context7
@@ -150,6 +147,10 @@ mindmap
         wshobson agents
         claude-plugins
       education · 8
+      electronics · 8
+        Freerouting
+        kicad-jlcpcb-tools
+      speech · 8
       prompts-usage · 7
         best-practice
         codex-plugin-cc
@@ -157,15 +158,12 @@ mindmap
         rtk
       orchestrate · 7
         dspy
-      security · 7
-      speech · 7
-      uncategorized · 7
-      memory-eval-ship · 6
-        agentops
-        elevenlabs + deepgram
-      web-3d · 6
+      web-3d · 7
         pmndrs/postprocessing
         Tweakpane
+        three-mesh-bvh
+      security · 7
+      uncategorized · 7
     directories[Directories & registries · 26]
       programming · 5
         awesome-python
@@ -214,7 +212,7 @@ mindmap
         Snapdrop / PairDrop
       Open source · 1
         rembg / IOPaint
-    design-resources[Design resources · 39]
+    design-resources[Design resources · 40]
       Reference website · 8
         Component Gallery
       React + Tailwind · 2

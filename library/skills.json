@@ -391,19 +391,27 @@
    "id": "skill-humanizer",
    "name": "humanizer",
    "kind": "skill",
-   "category": "grow-ship",
+   "category": "writing",
    "url": "https://github.com/blader/humanizer",
    "description": "removes AI writing tells",
    "verdict": "adopt",
    "verdictNote": "adopt; disclosure duties unchanged",
-   "why": null,
-   "tags": [],
+   "why": "MIT agent skill that rewrites text to remove 26 tell-tale AI writing patterns (from Wikipedia's 'Signs of AI writing'), such as 'not X but Y', forced triads, dramatic one-liners, inflated words, decorative bold and emoji, and chatbot leftovers, without changing the claims. One-command install in Claude Code (/plugin marketplace add blader/humanizer), upload as a ZIP for claude.ai, or use it in Codex. Run it on every public post, newsletter and landing-page draft before approval.",
+   "tags": [
+    "writing",
+    "claude-skill",
+    "editing",
+    "no-key"
+   ],
    "license": "MIT",
    "stars": 75391,
-   "cost": null,
-   "relevance": [],
+   "cost": "free",
+   "relevance": [
+    "content-studio",
+    "general"
+   ],
    "verified": true,
-   "asOf": "2026-09-17",
+   "asOf": "2026-11-26",
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "overlaps": "Sonnet review",
@@ -1671,6 +1679,166 @@
     "pushedAt": "2026-10-23",
     "checkedAt": "2026-11-30"
    }
+  },
+  {
+   "id": "skill-viaduct",
+   "name": "Viaduct",
+   "kind": "plugin",
+   "category": "electronics",
+   "url": "https://github.com/virajrungta/viaduct",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Claude Code plugin: /viaduct:design 'a USB-C powered ESP32-C3 board...' gives requirements, real JLCPCB-stocked parts, a schematic, 2-6 layer routing, ERC/DRC and noise checks, then Gerbers, BOM, CPL and a cost estimate, all as a normal editable KiCad 9 project. Closest to 'one sentence to an orderable board'. Very new (about 12 stars); needs KiCad 9 and Java 21.",
+   "tags": [
+    "pcb",
+    "claude-code-plugin",
+    "kicad",
+    "esp32",
+    "jlcpcb"
+   ],
+   "license": "MIT",
+   "stars": 12,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "skill-pcb-designer-claude-pcb-designer-skill",
+   "name": "PCB Designer (claude-pcb-designer skill)",
+   "kind": "skill",
+   "category": "electronics",
+   "url": "https://github.com/SPREsxm/claude-pcb-designer",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Review-first agent skill: checks schematic, thermal, DFM, stencil and reflow, and audits the Gerber/drill/BOM/CPL release folder for empty or broken files before you pay for boards. Cheap insurance to run before any JLCPCB order, whichever tool drew the board.",
+   "tags": [
+    "pcb",
+    "agent-skill",
+    "review",
+    "dfm",
+    "jlcpcb"
+   ],
+   "license": "MIT",
+   "stars": 18,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "skill-hardware-design-toolkit",
+   "name": "Hardware Design Toolkit",
+   "kind": "plugin",
+   "category": "electronics",
+   "url": "https://github.com/ctresb/hardware-design-toolkit",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Claude Code plugin covering the whole device: parts, KiCad board, and a build123d enclosure with collision and DFM checks plus STEP export. Unique for its enclosure stage. Needs KiCad 9/10, Freerouting with Java 21, and Python; optional cloud GPU rendering uses AWS. New (about 15 stars).",
+   "tags": [
+    "pcb",
+    "enclosure",
+    "claude-code-plugin",
+    "kicad",
+    "build123d"
+   ],
+   "license": "MIT",
+   "stars": 15,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "skill-pcba-design-skills",
+   "name": "PCBA Design Skills",
+   "kind": "skill",
+   "category": "electronics",
+   "url": "https://github.com/Keitark/pcba-design-skills",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Codex/Claude Code skills that act like a hardware team: product planning, circuit and layout review, fabrication release, and a JLCPCB ordering skill with explicit approval gates before anything is bought. The skills say ERC/DRC cannot replace visual review. Code is MIT; case-study assets are CC BY-SA.",
+   "tags": [
+    "pcb",
+    "agent-skills",
+    "review",
+    "jlcpcb",
+    "approval-gates"
+   ],
+   "license": "MIT (code); CC BY-SA 4.0 (assets)",
+   "stars": 67,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "skill-kiskill",
+   "name": "KiSkill",
+   "kind": "skill",
+   "category": "electronics",
+   "url": "https://github.com/AvatarSD/KiSkill",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Agent skills plus a stdlib-only Python engine for KiCad 9/10: parts, programmatic schematic and PCB edits with a geometric verifier, Freerouting layout gated on DRC, visual and semantic review diffs, JLCPCB fab files, and optional openEMS field simulation. Strong on 'every edit checked'; last push Oct 2026.",
+   "tags": [
+    "pcb",
+    "kicad",
+    "agent-skills",
+    "python"
+   ],
+   "license": "MIT",
+   "stars": 12,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "skill-claude-kicad-pcb-designer-skill-novin3dp",
+   "name": "Claude KiCad PCB Designer Skill (Novin3dp)",
+   "kind": "skill",
+   "category": "electronics",
+   "url": "https://github.com/Novin3dp/claude-KiCad-pcb-designer-skill",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Advanced KiCad 9/10 automation for dense multi-layer boards: Python schematic generation, a negotiated-congestion autorouter, BGA fan-out and DDR length tuning. Far beyond our ESP32-class boards; worth studying, not a first tool.",
+   "tags": [
+    "pcb",
+    "kicad",
+    "agent-skills",
+    "high-speed"
+   ],
+   "license": "MIT",
+   "stars": 8,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
   }
  ]
 }

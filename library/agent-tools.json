@@ -5359,6 +5359,971 @@
    "verified": true,
    "asOf": "2026-12-02",
    "source": "research 2026-12-01: guitar tutorial plan"
+  },
+  {
+   "id": "tool-obtainium",
+   "name": "Obtainium",
+   "kind": "tool",
+   "category": "app-distribution",
+   "url": "https://github.com/ImranR98/Obtainium",
+   "description": "",
+   "verdict": "have",
+   "verdictNote": null,
+   "why": "Android app that installs and updates APKs straight from GitHub/GitLab release pages; how we ship private-beta Android builds (fitness, guitar, coach, companion apps) without a store listing.",
+   "tags": [
+    "android",
+    "self-host",
+    "no-key",
+    "distribution"
+   ],
+   "license": "GPL-3.0",
+   "stars": 21500,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-15",
+   "source": "research 2026-11-15: stacks behind NAIC projects"
+  },
+  {
+   "id": "tool-lvgl",
+   "name": "LVGL",
+   "kind": "framework",
+   "category": "embedded-ui",
+   "url": "https://github.com/lvgl/lvgl",
+   "description": "",
+   "verdict": "have",
+   "verdictNote": null,
+   "why": "MIT embedded UI library for MCUs; the UI layer under our ESP32-S3 AMOLED watch OS (LVGL 9.x). First choice for any small-screen device UI.",
+   "tags": [
+    "embedded",
+    "esp32",
+    "ui",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-15",
+   "source": "research 2026-11-15: stacks behind NAIC projects"
+  },
+  {
+   "id": "tool-esp-idf",
+   "name": "ESP-IDF",
+   "kind": "framework",
+   "category": "embedded",
+   "url": "https://github.com/espressif/esp-idf",
+   "description": "",
+   "verdict": "have",
+   "verdictNote": null,
+   "why": "Espressif's official ESP32 SDK (FreeRTOS, BLE, Wi-Fi, power management, component registry); the base of our ESP32 watch and recorder builds. Use it over Arduino once power/sleep control matters.",
+   "tags": [
+    "embedded",
+    "esp32",
+    "freertos"
+   ],
+   "license": "Apache-2.0",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-15",
+   "source": "research 2026-11-15: stacks behind NAIC projects"
+  },
+  {
+   "id": "tool-lua-5-4-embedded-scripting",
+   "name": "Lua 5.4 (embedded scripting)",
+   "kind": "tool",
+   "category": "embedded",
+   "url": "https://www.lua.org/",
+   "description": "",
+   "verdict": "have",
+   "verdictNote": null,
+   "why": "Tiny MIT scripting language that embeds in C firmware; lets watch apps be pushed over USB or Wi-Fi as scripts with a sandbox (time and heap caps) instead of reflashing.",
+   "tags": [
+    "embedded",
+    "scripting",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-15",
+   "source": "research 2026-11-15: stacks behind NAIC projects"
+  },
+  {
+   "id": "tool-chronos-esp32",
+   "name": "chronos-esp32",
+   "kind": "repo",
+   "category": "wearables",
+   "url": "https://github.com/fbiego/chronos-esp32",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT library that makes an ESP32 talk to the Chronos phone app over BLE (time, notifications, music control); the quickest phone link for a DIY watch, but the phone app is closed source, so long term prefer Gadgetbridge or your own companion.",
+   "tags": [
+    "esp32",
+    "ble",
+    "wearables"
+   ],
+   "license": "MIT",
+   "stars": 187,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-15",
+   "source": "research 2026-11-15: stacks behind NAIC projects"
+  },
+  {
+   "id": "tool-ml-kit-on-device-translation",
+   "name": "ML Kit on-device translation",
+   "kind": "tool",
+   "category": "on-device-ai",
+   "url": "https://developers.google.com/ml-kit/language/translation",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Free offline translation on Android/iOS (50+ languages, pivots via English, download packs ahead); the planned engine for travel translation in a phone companion app. Quality is below cloud translators.",
+   "tags": [
+    "android",
+    "offline",
+    "translation",
+    "no-key"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-15",
+   "source": "research 2026-11-15: stacks behind NAIC projects"
+  },
+  {
+   "id": "tool-cal-com-cal-diy-self-hosted-scheduling",
+   "name": "Cal.com / Cal.diy (self-hosted scheduling)",
+   "kind": "tool",
+   "category": "scheduling",
+   "url": "https://github.com/calcom/cal.com",
+   "description": "",
+   "verdict": "have",
+   "verdictNote": null,
+   "why": "Open-source booking pages and event types you can self-host; behind our 1:1 session booking. The repo page now presents Cal.diy, the MIT community edition without enterprise code, so check which edition you deploy.",
+   "tags": [
+    "self-host",
+    "booking",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": null,
+   "cost": "self-host",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-15",
+   "source": "research 2026-11-15: stacks behind NAIC projects"
+  },
+  {
+   "id": "tool-uptime-kuma",
+   "name": "Uptime Kuma",
+   "kind": "tool",
+   "category": "monitoring",
+   "url": "https://github.com/louislam/uptime-kuma",
+   "description": "",
+   "verdict": "have",
+   "verdictNote": null,
+   "why": "Self-hosted uptime and status monitoring (HTTP, ping, keyword, push) with alerts; cheap replacement for paid uptime SaaS for a small fleet of sites and APIs.",
+   "tags": [
+    "self-host",
+    "monitoring",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 94300,
+   "cost": "self-host",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-15",
+   "source": "research 2026-11-15: stacks behind NAIC projects"
+  },
+  {
+   "id": "tool-alphatab",
+   "name": "alphaTab",
+   "kind": "repo",
+   "category": "music",
+   "url": "https://github.com/CoderLine/alphaTab",
+   "description": "",
+   "verdict": "have",
+   "verdictNote": null,
+   "why": "MPL-2.0 notation and guitar-tab renderer and player for web, .NET and Android (reads Guitar Pro, MusicXML, AlphaTex); the tab player inside our guitar-learning app.",
+   "tags": [
+    "music",
+    "guitar",
+    "android",
+    "web"
+   ],
+   "license": "MPL-2.0",
+   "stars": 1900,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-15",
+   "source": "research 2026-11-15: stacks behind NAIC projects"
+  },
+  {
+   "id": "tool-oboe-android-low-latency-audio",
+   "name": "Oboe (Android low-latency audio)",
+   "kind": "repo",
+   "category": "audio",
+   "url": "https://github.com/google/oboe",
+   "description": "",
+   "verdict": "have",
+   "verdictNote": null,
+   "why": "Google's C++ library for low-latency audio on Android; the audio core for real-time pitch detection in a guitar app. Needed whenever Java/Kotlin audio APIs are too slow.",
+   "tags": [
+    "android",
+    "audio",
+    "c++"
+   ],
+   "license": "Apache-2.0",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-11-15",
+   "source": "research 2026-11-15: stacks behind NAIC projects"
+  },
+  {
+   "id": "tool-jetpack-compose",
+   "name": "Jetpack Compose",
+   "kind": "framework",
+   "category": "mobile",
+   "url": "https://developer.android.com/compose",
+   "description": "",
+   "verdict": "have",
+   "verdictNote": null,
+   "why": "Android's native declarative UI toolkit; every native NAIC Android app (fitness, guitar, companion) is Kotlin + Compose. Use it over cross-platform shells when sensors, audio or Health Connect matter.",
+   "tags": [
+    "android",
+    "kotlin",
+    "ui"
+   ],
+   "license": "Apache-2.0",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-15",
+   "source": "research 2026-11-15: stacks behind NAIC projects"
+  },
+  {
+   "id": "tool-diamond-diffusion-world-model",
+   "name": "DIAMOND (diffusion world model)",
+   "kind": "repo",
+   "category": "world-models",
+   "url": "https://github.com/eloialonso/diamond",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "NeurIPS 2024 Spotlight: an MIT-licensed diffusion world model with released weights. The 'csgo' branch is a playable Counter-Strike world (press M to switch between AI and human control), and there are Atari agents too. It is the smallest and clearest codebase for learning how playable world models work, but a research demo, not a game tool.",
+   "tags": [
+    "world-model",
+    "diffusion",
+    "research",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 2100,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-11-24",
+   "source": "research 2026-11-24: real-time world models for engine-less games"
+  },
+  {
+   "id": "tool-gltf-transform",
+   "name": "glTF-Transform",
+   "kind": "repo",
+   "category": "3d-pipeline",
+   "url": "https://github.com/donmccurdy/glTF-Transform",
+   "description": "",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "MIT JS/TS SDK and CLI for glTF: one command dedupes, resizes textures, applies meshoptimizer or Draco and KTX2. The practical way to make AI-generated or marketplace 3D models small enough for web games; pairs with meshoptimizer.",
+   "tags": [
+    "gltf",
+    "web",
+    "three.js",
+    "cli",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 2100,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-11-24",
+   "source": "research 2026-11-24: AAA-style game libraries (gaps after the Oct-29 batch)"
+  },
+  {
+   "id": "tool-three-mesh-bvh",
+   "name": "three-mesh-bvh",
+   "kind": "repo",
+   "category": "web-3d",
+   "url": "https://github.com/gkjohnson/three-mesh-bvh",
+   "description": "",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "MIT drop-in BVH for three.js that makes raycasting and spatial queries fast on big meshes (shooting, picking, character ground checks, simple collision). One of the highest-value add-ons for three.js games.",
+   "tags": [
+    "three.js",
+    "web",
+    "performance",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 3600,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-11-24",
+   "source": "research 2026-11-24: AAA-style game libraries (gaps after the Oct-29 batch)"
+  },
+  {
+   "id": "tool-recast-navigation-js",
+   "name": "recast-navigation-js",
+   "kind": "repo",
+   "category": "game-ai",
+   "url": "https://github.com/isaac-mason/recast-navigation-js",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "WebAssembly port of Recast/Detour: navmesh, pathfinding and crowds for NPCs in three.js or any web game. This is how to get Recast Navigation in the browser without writing C++.",
+   "tags": [
+    "navmesh",
+    "pathfinding",
+    "wasm",
+    "three.js",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 443,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-11-24",
+   "source": "research 2026-11-24: AAA-style game libraries (gaps after the Oct-29 batch)"
+  },
+  {
+   "id": "tool-joltphysics-js",
+   "name": "JoltPhysics.js",
+   "kind": "repo",
+   "category": "physics",
+   "url": "https://github.com/jrouwe/JoltPhysics.js",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Official WASM port of Jolt (the physics engine from Horizon Forbidden West) for web games; npm jolt-physics. Use it when Rapier is not stable enough for stacks, vehicles or ragdolls in a three.js game.",
+   "tags": [
+    "physics",
+    "wasm",
+    "web",
+    "three.js",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 591,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-11-24",
+   "source": "research 2026-11-24: AAA-style game libraries (gaps after the Oct-29 batch)"
+  },
+  {
+   "id": "tool-box2d-v3",
+   "name": "Box2D (v3)",
+   "kind": "repo",
+   "category": "physics",
+   "url": "https://github.com/erincatto/box2d",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "The classic MIT 2D physics engine, rewritten as a C17 API for v3. Godot 2D and web wrappers cover most of our needs, so use it directly only in a custom C/C++ 2D engine. The page lists its WASM port as unofficial.",
+   "tags": [
+    "physics",
+    "2d",
+    "c",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 10500,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-11-24",
+   "source": "research 2026-11-24: AAA-style game libraries (gaps after the Oct-29 batch)"
+  },
+  {
+   "id": "tool-dear-imgui",
+   "name": "Dear ImGui",
+   "kind": "repo",
+   "category": "game-tools",
+   "url": "https://github.com/ocornut/imgui",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "The standard MIT immediate-mode UI for in-game debug panels and editors in C++ engines (backends include WebGPU and Emscripten). Only needed if we build our own C++ tools or engine; for web games use lil-gui or Tweakpane instead.",
+   "tags": [
+    "debug-ui",
+    "c++",
+    "tools",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 77200,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-11-24",
+   "source": "research 2026-11-24: AAA-style game libraries (gaps after the Oct-29 batch)"
+  },
+  {
+   "id": "tool-miniaudio",
+   "name": "miniaudio",
+   "kind": "repo",
+   "category": "audio",
+   "url": "https://github.com/mackron/miniaudio",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Single-file C audio playback and capture, public domain or MIT-0, with Web Audio, Android and iOS backends. The go-to audio layer for a custom C engine or an embedded or desktop tool; Godot and browsers already have audio.",
+   "tags": [
+    "audio",
+    "c",
+    "single-file",
+    "no-key"
+   ],
+   "license": "Public domain / MIT-0",
+   "stars": 7700,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-11-24",
+   "source": "research 2026-11-24: AAA-style game libraries (gaps after the Oct-29 batch)"
+  },
+  {
+   "id": "tool-flecs",
+   "name": "Flecs",
+   "kind": "repo",
+   "category": "game-architecture",
+   "url": "https://github.com/SanderMertens/flecs",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "The leading MIT ECS (entity component system) for C and C++, which also runs in the browser via Emscripten. Learn from it, or use it in a custom engine; overkill for Godot or three.js games.",
+   "tags": [
+    "ecs",
+    "c",
+    "c++",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 8900,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-11-24",
+   "source": "research 2026-11-24: AAA-style game libraries (gaps after the Oct-29 batch)"
+  },
+  {
+   "id": "tool-bitecs",
+   "name": "bitECS",
+   "kind": "repo",
+   "category": "game-architecture",
+   "url": "https://github.com/NateTheGreatt/bitECS",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Tiny, zero-dependency TypeScript ECS for JS games with thousands of entities (survivors-likes, bullet hell, crowds). Worth trying when a Canvas2D or three.js game slows down from object-heavy code. MPL-2.0.",
+   "tags": [
+    "ecs",
+    "typescript",
+    "web",
+    "no-key"
+   ],
+   "license": "MPL-2.0",
+   "stars": 1500,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-11-24",
+   "source": "research 2026-11-24: AAA-style game libraries (gaps after the Oct-29 batch)"
+  },
+  {
+   "id": "tool-godot-jolt-extension",
+   "name": "Godot Jolt (extension)",
+   "kind": "repo",
+   "category": "godot-addons",
+   "url": "https://github.com/godot-jolt/godot-jolt",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "Jolt has been built into Godot since 4.4: pick Jolt in Project Settings > Physics > 3D. The extension is in maintenance mode (bug fixes only) and will likely be archived, so install it only on Godot 4.3.",
+   "tags": [
+    "godot",
+    "physics",
+    "jolt"
+   ],
+   "license": "MIT",
+   "stars": 2600,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-11-24",
+   "source": "research 2026-11-24: AAA-style game libraries (gaps after the Oct-29 batch)"
+  },
+  {
+   "id": "tool-microsoft-clarity",
+   "name": "Microsoft Clarity",
+   "kind": "tool",
+   "category": "analytics-replay",
+   "url": "https://clarity.microsoft.com/",
+   "description": "",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "Budget pick for 'where do users move, click and get stuck': free forever with no traffic limits, session recordings plus click and scroll heatmaps, and SDKs for Android, iOS, Flutter and React Native, so it also covers our apps. Trade-off: it is Microsoft's cloud (no self-host), so add it to the privacy policy and ask consent before loading it, especially for Quebec and EU visitors.",
+   "tags": [
+    "session-replay",
+    "heatmaps",
+    "mobile-sdk",
+    "free"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-25",
+   "source": "research 2026-11-25: Libraries.dev + user behaviour tracking"
+  },
+  {
+   "id": "tool-posthog",
+   "name": "PostHog",
+   "kind": "tool",
+   "category": "analytics-replay",
+   "url": "https://github.com/PostHog/posthog",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Open-source all-in-one: session replay, heatmaps (click, scroll, mouse movement), product analytics, feature flags and A/B tests, with SDKs for Android, iOS, React Native and Flutter. Cloud is free up to 1M events and 5k recordings a month; the self-host hobby deploy (Docker, about 4 GB RAM) handles roughly 100k events a month with no support. Pick it over Clarity when you also need funnels or flags in one place.",
+   "tags": [
+    "session-replay",
+    "heatmaps",
+    "product-analytics",
+    "mobile-sdk",
+    "self-host"
+   ],
+   "license": "MIT (except ee/)",
+   "stars": 41100,
+   "cost": "freemium",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-25",
+   "source": "research 2026-11-25: Libraries.dev + user behaviour tracking"
+  },
+  {
+   "id": "tool-openreplay",
+   "name": "OpenReplay",
+   "kind": "tool",
+   "category": "analytics-replay",
+   "url": "https://github.com/openreplay/openreplay",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Self-hosted session replay with privacy built in: 'private mode' masks all text and inputs, and data can be skipped at capture time. Native iOS, Android and React Native SDKs are in beta. Needs a VM with about 2 vCPU, 8 GB RAM and 50 GB storage, and is mostly AGPLv3. Choose it only if recordings must never leave our own server.",
+   "tags": [
+    "session-replay",
+    "self-host",
+    "privacy",
+    "mobile-sdk"
+   ],
+   "license": "AGPL-3.0 (mostly)",
+   "stars": 13200,
+   "cost": "self-host",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-25",
+   "source": "research 2026-11-25: Libraries.dev + user behaviour tracking"
+  },
+  {
+   "id": "tool-rrweb",
+   "name": "rrweb",
+   "kind": "repo",
+   "category": "analytics-replay",
+   "url": "https://github.com/rrweb-io/rrweb",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "The MIT open-source recorder under most web session-replay tools: it captures DOM snapshots plus every mouse move, click, scroll and input, then replays them. Use it directly only for a custom in-house replay, for example inside a game or demo page; Clarity or PostHog already wrap it with storage, masking and heatmaps. Web only.",
+   "tags": [
+    "session-replay",
+    "web",
+    "library",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 20500,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-25",
+   "source": "research 2026-11-25: Libraries.dev + user behaviour tracking"
+  },
+  {
+   "id": "tool-umami",
+   "name": "Umami",
+   "kind": "tool",
+   "category": "web-analytics",
+   "url": "https://github.com/umami-software/umami",
+   "description": "",
+   "verdict": "have",
+   "verdictNote": null,
+   "why": "Self-hosted, cookie-less, MIT page analytics (traffic, campaigns, conversions), already used on our sites. It has no heatmaps, mouse tracking or session replay, so pair it with Clarity or PostHog for behaviour.",
+   "tags": [
+    "analytics",
+    "privacy",
+    "self-host",
+    "cookieless"
+   ],
+   "license": "MIT",
+   "stars": 40300,
+   "cost": "self-host",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-25",
+   "source": "research 2026-11-25: Libraries.dev + user behaviour tracking"
+  },
+  {
+   "id": "tool-openmontage",
+   "name": "OpenMontage",
+   "kind": "repo",
+   "category": "video-agents",
+   "url": "https://github.com/calesthio/OpenMontage",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Open-source agentic video production: a coding agent (Claude Code, Codex, Cursor) runs 12 pipelines from research and script through assets, edit and render (Remotion, HyperFrames, FFmpeg), with human approval gates and self-review of frames and audio. A free path uses Piper TTS and free stock sources; paid keys (fal, Kling, ElevenLabs, Runway, Suno) are optional. It overlaps heavily with our ContentCreate pipeline, so mine it for the pipeline manifests, approval gates and self-review checks rather than switching. AGPL-3.0 is fine for internal use but not for a closed hosted product. The repo page shows ownership moving to OpenMontageInc.",
+   "tags": [
+    "video",
+    "agentic",
+    "remotion",
+    "hyperframes",
+    "approval-gates"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 83300,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-11-26",
+   "source": "research 2026-11-26: OpenMontage, OpenScreen, Handy, humanizer"
+  },
+  {
+   "id": "tool-handy-offline-dictation",
+   "name": "Handy (offline dictation)",
+   "kind": "tool",
+   "category": "speech",
+   "url": "https://github.com/cjpais/Handy",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Free MIT desktop dictation that runs entirely offline: press a shortcut, speak, and the text is typed into whatever app is open. Uses Whisper or Parakeet models; Windows, macOS and Linux (limited Wayland support). A no-code way to talk to Claude, write emails or draft posts without a paid dictation app, and nothing is uploaded.",
+   "tags": [
+    "speech-to-text",
+    "dictation",
+    "offline",
+    "whisper",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 40200,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-11-26",
+   "source": "research 2026-11-26: OpenMontage, OpenScreen, Handy, humanizer"
+  },
+  {
+   "id": "tool-bullet-physics-bullet3",
+   "name": "Bullet Physics (bullet3)",
+   "kind": "repo",
+   "category": "physics",
+   "url": "https://github.com/bulletphysics/bullet3",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Veteran zlib C++ physics SDK for rigid bodies, collisions and robotics; PyBullet is the recommended way in, for Python simulations and robot or RL experiments. For our web games, JoltPhysics.js or Rapier are the modern picks; inside Blender, rigid-body animation already uses Bullet, so you get it without code. The issue tracker is closed.",
+   "tags": [
+    "physics",
+    "c++",
+    "python",
+    "robotics",
+    "no-key"
+   ],
+   "license": "zlib",
+   "stars": 14900,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-11-26",
+   "source": "research 2026-11-26: 3D animation stack post (12 repos)"
+  },
+  {
+   "id": "tool-freerouting",
+   "name": "Freerouting",
+   "kind": "repo",
+   "category": "electronics",
+   "url": "https://github.com/freerouting/freerouting",
+   "description": "",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "The standard free PCB autorouter (Specctra DSN in, SES out) that most of the AI PCB tools below call under the hood; works with KiCad, needs Java 21+. Mature and active. Install it once and every agent workflow can route.",
+   "tags": [
+    "pcb",
+    "autorouter",
+    "kicad",
+    "java",
+    "no-key"
+   ],
+   "license": "GPL-3.0",
+   "stars": 2302,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-kicad-jlcpcb-tools",
+   "name": "kicad-jlcpcb-tools",
+   "kind": "repo",
+   "category": "electronics",
+   "url": "https://github.com/Bouni/kicad-jlcpcb-tools",
+   "description": "",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "Mature KiCad plugin that assigns LCSC part numbers and writes the BOM and pick-and-place (CPL) files JLCPCB assembly needs. The cheapest route from a KiCad board to factory-assembled boards; pairs with any of the AI design tools.",
+   "tags": [
+    "pcb",
+    "kicad-plugin",
+    "jlcpcb",
+    "lcsc",
+    "bom",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 2166,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-tscircuit",
+   "name": "tscircuit",
+   "kind": "framework",
+   "category": "electronics",
+   "url": "https://github.com/tscircuit/tscircuit",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Design circuit boards as TypeScript/React code, with its own MIT autorouter and a browser playground. Claude writes React well, so this is the most 'agent-native' route. Large, active project. Exports for fabrication; check the export formats your fab needs.",
+   "tags": [
+    "pcb",
+    "typescript",
+    "react",
+    "code-first",
+    "no-key"
+   ],
+   "license": "MIT",
+   "stars": 3097,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-waffle-eda",
+   "name": "Waffle EDA",
+   "kind": "tool",
+   "category": "electronics",
+   "url": "https://github.com/YutingXu/waffle-eda",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Free, light schematic and PCB editor for macOS, Windows and Linux (or in a browser) that opens Altium, KiCad 6-9, EAGLE and EasyEDA projects, exports Gerber X2, ODB++, IPC-2581 and STEP, and bundles an MCP server. No account needed. Self-described early release (0.8); builds are unsigned.",
+   "tags": [
+    "eda",
+    "pcb-editor",
+    "mcp",
+    "cross-platform"
+   ],
+   "license": "MIT",
+   "stars": 45,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-cherry-blossom-pcb-editor",
+   "name": "Cherry Blossom (pcb-editor)",
+   "kind": "tool",
+   "category": "electronics",
+   "url": "https://github.com/cherryblossomhq/pcb-editor",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Browser PCB editor with schematic, layout, autorouter, DRC and KiCad, Altium and EAGLE import, plus JLCPCB export. The editor is AGPL open source, but the AI features (its 'Sakura' assistant, MCP, cloud projects and supplier data) go through their hosted service and account. Very new (about 7 stars).",
+   "tags": [
+    "pcb",
+    "browser",
+    "eda",
+    "hosted-ai"
+   ],
+   "license": "AGPL-3.0 (editor)",
+   "stars": 7,
+   "cost": "freemium",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-circuitpilot",
+   "name": "CircuitPilot",
+   "kind": "tool",
+   "category": "electronics",
+   "url": "https://github.com/Abdelhayali/CircuitPilot",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Windows app (with a web version) going from a prompt to schematic, JLCPCB/LCSC parts, autorouted 1-4 layer PCB, a fitted 3D enclosure and fab files; works with cloud AI, a bundled local llama.cpp model, or Codex/Claude via MCP. GitHub cannot detect its licence (NOASSERTION), so read the terms before commercial use. Very new (about 9 stars).",
+   "tags": [
+    "pcb",
+    "enclosure",
+    "windows",
+    "local-llm"
+   ],
+   "license": "unclear (NOASSERTION)",
+   "stars": 9,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-ltspice-llm",
+   "name": "ltspice-llm",
+   "kind": "repo",
+   "category": "electronics",
+   "url": "https://github.com/antares-io-C/ltspice-llm",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Python wrapper to run LTspice simulations headless and return .meas results and waveform summaries as JSON for an LLM. Windows only. Its own README notes that LTspice 26.1 (Aug 2026) ships an official MCP server, so try that first; use this for scripted batch runs.",
+   "tags": [
+    "spice",
+    "simulation",
+    "python",
+    "windows"
+   ],
+   "license": "GPL-3.0",
+   "stars": 21,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-02",
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
   }
  ]
 }
