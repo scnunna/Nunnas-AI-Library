@@ -6324,6 +6324,59 @@
    "verified": true,
    "asOf": "2026-12-02",
    "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "tool-ohmygame",
+   "name": "OhMyGame",
+   "kind": "tool",
+   "category": "game-dev-skills",
+   "url": "https://github.com/WhiteTowerAI/ohmygame",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Apache-2.0 desktop 'one-person game studio': design docs, image, 3D and audio canvases, code, automated playtesting and one-click web multiplayer publishing in one app, driven by your own agent. Beta; Mac (Apple silicon) and Windows only (unsigned build), Linux and Intel Mac are on the roadmap. Interesting as an all-in-one workbench, but young, and it overlaps our own skills plus Playwright pipeline.",
+   "tags": [
+    "game-dev",
+    "desktop-app",
+    "playtesting",
+    "beta"
+   ],
+   "license": "Apache-2.0",
+   "stars": 5310,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-04",
+   "source": "research 2026-12-04: free AI game studio (20 repos) gap check"
+  },
+  {
+   "id": "tool-rapier-physics-engine",
+   "name": "Rapier (physics engine)",
+   "kind": "repo",
+   "category": "physics",
+   "url": "https://github.com/dimforge/rapier",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 Rust 2D/3D physics engine behind the WASM, Bevy and Godot bindings. Use it through a wrapper (react-three-rapier: trial, godot-rapier: assess) rather than directly; for heavier 3D simulation in the browser compare with JoltPhysics.js (trial).",
+   "tags": [
+    "physics",
+    "rust",
+    "wasm",
+    "2d",
+    "3d"
+   ],
+   "license": "Apache-2.0",
+   "stars": 6191,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-04",
+   "source": "research 2026-12-04: free AI game studio (20 repos) gap check"
   }
  ]
 }

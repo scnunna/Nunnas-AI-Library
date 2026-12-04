@@ -1086,3 +1086,11 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-cherry-blossom-pcb-editor -> agent-tools
 - added tool-circuitpilot -> agent-tools
 - added tool-ltspice-llm -> agent-tools
+
+## 2026-12-04 — research 2026-12-04: free AI game studio (20 repos) gap check
+- added skill-godogen -> skills
+- added skill-blender-skills-94-game-art-skills -> skills
+- added skill-unreal-engine-skills-for-claude-code-epic-official -> skills
+- added tool-ohmygame -> agent-tools
+- added skill-dsh-game-studio -> skills
+- added tool-rapier-physics-engine -> agent-tools

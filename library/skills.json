@@ -1839,6 +1839,112 @@
    "verified": true,
    "asOf": "2026-12-02",
    "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+  },
+  {
+   "id": "skill-godogen",
+   "name": "Godogen",
+   "kind": "skill",
+   "category": "game-dev-skills",
+   "url": "https://github.com/htdt/godogen",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Game-building skill pack for Claude Code, Codex and Antigravity: engine-selection guidance, asset generation (sprites, textured and rigged 3D, sound and voice) that runs free on a local NVIDIA GPU via godogen_assets, plus screenshot and screen-recording review. Paid APIs (OpenAI, xAI, Gemini, Tripo) are optional and it asks before the first paid call; a budget rule like 'local only' is respected. Fills the art and audio gap for agent-built games.",
+   "tags": [
+    "game-dev",
+    "agent-skills",
+    "godot",
+    "asset-generation",
+    "local-gpu"
+   ],
+   "license": "MIT",
+   "stars": 7508,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-04",
+   "source": "research 2026-12-04: free AI game studio (20 repos) gap check"
+  },
+  {
+   "id": "skill-blender-skills-94-game-art-skills",
+   "name": "Blender Skills (94 game-art skills)",
+   "kind": "skill",
+   "category": "3d-tools",
+   "url": "https://github.com/arjun988/blender-skills",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "94 MIT agent skills for game art in Blender: blockout, topology fixes, materials, rigging and export to Godot, Unity and Unreal. Runs on top of blender-mcp (adopt), so it turns that bridge into a repeatable pipeline. Covers the 'AI mesh to game-ready asset' gap. Works with Claude Code, Codex, Cursor and Kiro.",
+   "tags": [
+    "blender",
+    "agent-skills",
+    "game-art",
+    "rigging",
+    "mcp"
+   ],
+   "license": "MIT",
+   "stars": 5914,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-04",
+   "source": "research 2026-12-04: free AI game studio (20 repos) gap check"
+  },
+  {
+   "id": "skill-unreal-engine-skills-for-claude-code-epic-official",
+   "name": "Unreal Engine Skills for Claude Code (Epic official)",
+   "kind": "plugin",
+   "category": "game-engine-agents",
+   "url": "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Epic's own MIT Claude Code plugin, installable from the official plugin marketplace (/plugin install unreal-engine-skills-for-claude-code@claude-plugins-official). It loads Unreal project context and works alongside Unreal's built-in MCP for Blueprints, materials, VFX and automated tests. The trustworthy pick over the community Unreal MCPs (skip). Windows needs Git Bash or WSL for its startup hook.",
+   "tags": [
+    "unreal",
+    "claude-code-plugin",
+    "official",
+    "game-engine"
+   ],
+   "license": "MIT",
+   "stars": 2076,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-04",
+   "source": "research 2026-12-04: free AI game studio (20 repos) gap check"
+  },
+  {
+   "id": "skill-dsh-game-studio",
+   "name": "DSH Game Studio",
+   "kind": "plugin",
+   "category": "game-dev-skills",
+   "url": "https://github.com/ZSeven-W/dsh-game-studio",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT game workshop: one sentence to a 2D or 3D voxel game from templates, AI art swaps with a cost check first, automated playtests, phone preview links, and export to web, GitHub Pages, TapTap or a WeChat mini-game under 4 MB. Built around DeepSeek Harness but also runs in Claude Code, Codex and Antigravity. Best for tiny casual and mobile-web games; the WeChat and TapTap targets matter mainly for China.",
+   "tags": [
+    "game-dev",
+    "templates",
+    "mini-games",
+    "playtesting"
+   ],
+   "license": "MIT",
+   "stars": 1119,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-04",
+   "source": "research 2026-12-04: free AI game studio (20 repos) gap check"
   }
  ]
 }
