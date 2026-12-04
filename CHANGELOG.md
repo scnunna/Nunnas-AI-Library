@@ -1094,3 +1094,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-ohmygame -> agent-tools
 - added skill-dsh-game-studio -> skills
 - added tool-rapier-physics-engine -> agent-tools
+
+## 2026-12-04 — re-check 2026-12-04: VoiceStudio Pro/Cloud and licence notes
+- updated content-voicestudio
