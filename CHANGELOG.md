@@ -1109,3 +1109,16 @@ Every library change is logged here by `scripts/add.mjs`.
 ## 2026-12-05 — research 2026-12-05: Scenario Pixel VFX Forge
 - added content-pixel-vfx-forge-scenario -> content-tools
 - added skill-scenario-agent-skills-mcp -> skills
+
+## 2026-12-05 — research 2026-12-05: one-person game studio (16 repos) gap check
+- added tool-tiled-map-editor -> agent-tools
+- added tool-ldtk-level-designer-toolkit -> agent-tools
+- added tool-ink-inkle-narrative-language -> agent-tools
+- added tool-piskel -> agent-tools
+- added tool-jsfxr-sfxr-me -> agent-tools
+- added tool-beepbox -> agent-tools
+- added tool-furnace-chiptune-tracker -> agent-tools
+- added tool-wavefunctioncollapse -> agent-tools
+- added tool-markovjunior -> agent-tools
+- added tool-generative-agents-stanford-simulacra -> agent-tools
+- added tool-mindcraft -> agent-tools

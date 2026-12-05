@@ -6403,6 +6403,289 @@
    "verified": true,
    "asOf": "2026-12-05",
    "source": "research 2026-12-05: AI animation stack (13 repos) gap check"
+  },
+  {
+   "id": "tool-tiled-map-editor",
+   "name": "Tiled (map editor)",
+   "kind": "tool",
+   "category": "level-design",
+   "url": "https://github.com/mapeditor/tiled",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "The standard free tile and level editor (13k stars, very active). Its TMX/JSON maps load in Godot, Phaser, Defold, LÖVE and most engines through importers. The editor is GPL but the maps you make are yours. The safe default for 2D levels an agent can also read and write as JSON.",
+   "tags": [
+    "level-editor",
+    "tilemap",
+    "2d",
+    "godot",
+    "phaser"
+   ],
+   "license": "GPL-2.0 (app); maps are yours",
+   "stars": 13118,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: one-person game studio (16 repos) gap check"
+  },
+  {
+   "id": "tool-ldtk-level-designer-toolkit",
+   "name": "LDtk (level designer toolkit)",
+   "kind": "tool",
+   "category": "level-design",
+   "url": "https://github.com/deepnight/ldtk",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT 2D level editor from the Dead Cells director, with auto-tiling rules, entities and a clean JSON format; Godot and Phaser importers exist. Friendlier than Tiled for fast iteration; pick one of the two per project.",
+   "tags": [
+    "level-editor",
+    "2d",
+    "json",
+    "auto-tile"
+   ],
+   "license": "MIT",
+   "stars": 5066,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: one-person game studio (16 repos) gap check"
+  },
+  {
+   "id": "tool-ink-inkle-narrative-language",
+   "name": "ink (inkle narrative language)",
+   "kind": "repo",
+   "category": "narrative",
+   "url": "https://github.com/inkle/ink",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT scripting language for branching dialogue and story (used in 80 Days and Heaven's Vault), with inkjs for web games and Unity/Godot integrations. Plain text, so Claude writes and edits it well. In Godot, Dialogue Manager (already in the library) is lighter; use ink when the story is the game or must run across engines.",
+   "tags": [
+    "narrative",
+    "dialogue",
+    "branching",
+    "inkjs"
+   ],
+   "license": "MIT",
+   "stars": 5117,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: one-person game studio (16 repos) gap check"
+  },
+  {
+   "id": "tool-piskel",
+   "name": "Piskel",
+   "kind": "web-tool",
+   "category": "asset-2d",
+   "url": "https://github.com/piskelapp/piskel",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Free Apache-2.0 browser editor for sprites and pixel-art animation with sprite-sheet and GIF export; no install. The quick hand-touch-up tool after AI or code-generated pixel art (pixelfx, Pixel VFX Forge).",
+   "tags": [
+    "pixel-art",
+    "sprites",
+    "animation",
+    "browser"
+   ],
+   "license": "Apache-2.0",
+   "stars": 13042,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: one-person game studio (16 repos) gap check"
+  },
+  {
+   "id": "tool-jsfxr-sfxr-me",
+   "name": "jsfxr / sfxr.me",
+   "kind": "web-tool",
+   "category": "audio",
+   "url": "https://sfxr.me/",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Classic retro sound-effect generator (jumps, coins, lasers, hits) in the browser, with a JavaScript library for generating sounds at runtime. Seconds per sound and no licensing worries for game-jam SFX. For musical or ambient audio use Tone.js or ACE-Step instead.",
+   "tags": [
+    "sfx",
+    "retro",
+    "browser",
+    "javascript"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": false,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: one-person game studio (16 repos) gap check"
+  },
+  {
+   "id": "tool-beepbox",
+   "name": "BeepBox",
+   "kind": "web-tool",
+   "category": "audio",
+   "url": "https://github.com/johnnesky/beepbox",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT browser tool for sketching chiptune melodies and sharing them as a URL, with WAV export. Great for quick jam music by hand; for generated soundtracks ACE-Step (adopt) does more. Check the site's terms for exported songs before commercial release.",
+   "tags": [
+    "music",
+    "chiptune",
+    "browser"
+   ],
+   "license": "MIT",
+   "stars": 1238,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: one-person game studio (16 repos) gap check"
+  },
+  {
+   "id": "tool-furnace-chiptune-tracker",
+   "name": "Furnace (chiptune tracker)",
+   "kind": "tool",
+   "category": "audio",
+   "url": "https://github.com/tildearrow/furnace",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Powerful multi-system chiptune tracker (emulates classic console sound chips), GPL-2.0, very active. Steep learning curve; only worth it if a game needs authentic retro-console music.",
+   "tags": [
+    "music",
+    "tracker",
+    "chiptune",
+    "desktop"
+   ],
+   "license": "GPL-2.0+",
+   "stars": 3956,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: one-person game studio (16 repos) gap check"
+  },
+  {
+   "id": "tool-wavefunctioncollapse",
+   "name": "WaveFunctionCollapse",
+   "kind": "repo",
+   "category": "procedural-generation",
+   "url": "https://github.com/mxgmn/WaveFunctionCollapse",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "The original MIT algorithm that generates tilemaps and textures from one small example. Learn the idea here, then use an engine port (Godot and JavaScript versions exist) or ask Claude to implement it for your tileset.",
+   "tags": [
+    "procedural-generation",
+    "tilemap",
+    "algorithm"
+   ],
+   "license": "MIT",
+   "stars": 25590,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: one-person game studio (16 repos) gap check"
+  },
+  {
+   "id": "tool-markovjunior",
+   "name": "MarkovJunior",
+   "kind": "repo",
+   "category": "procedural-generation",
+   "url": "https://github.com/mxgmn/MarkovJunior",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT probabilistic rewrite-rule language from the WaveFunctionCollapse author, with 153 examples for dungeons, mazes, cities and 3D structures. Brilliant for generator ideas; C# only, so use it as a design reference rather than a dependency.",
+   "tags": [
+    "procedural-generation",
+    "rule-based",
+    "research"
+   ],
+   "license": "MIT",
+   "stars": 8648,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: one-person game studio (16 repos) gap check"
+  },
+  {
+   "id": "tool-generative-agents-stanford-simulacra",
+   "name": "Generative Agents (Stanford simulacra)",
+   "kind": "repo",
+   "category": "game-ai",
+   "url": "https://github.com/joonspk-research/generative_agents",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "The 2023 Stanford paper code where 25 LLM agents with memory, reflection and planning live in a small town. The memory-reflect-plan pattern is the blueprint for believable NPCs; the code itself is research-grade and unmaintained since 2024. Pair the idea with runtime options such as Inworld or Convai, or a local model.",
+   "tags": [
+    "npc",
+    "llm-agents",
+    "memory",
+    "research"
+   ],
+   "license": "Apache-2.0",
+   "stars": 22452,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: one-person game studio (16 repos) gap check"
+  },
+  {
+   "id": "tool-mindcraft",
+   "name": "Mindcraft",
+   "kind": "repo",
+   "category": "game-ai",
+   "url": "https://github.com/mindcraft-bots/mindcraft",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT framework for LLM-driven Minecraft bots (via Mineflayer) that build, mine and cooperate from chat commands. A good sandbox to study agent behaviour in a game world; only directly useful if you make Minecraft content. Run bots only on your own servers.",
+   "tags": [
+    "minecraft",
+    "llm-agents",
+    "bots"
+   ],
+   "license": "MIT",
+   "stars": 6078,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: one-person game studio (16 repos) gap check"
   }
  ]
 }
