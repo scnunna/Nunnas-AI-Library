@@ -9276,6 +9276,34 @@
    "verified": true,
    "asOf": "2026-12-05",
    "source": "research 2026-12-05: AI animation stack (13 repos) gap check"
+  },
+  {
+   "id": "content-pixel-vfx-forge-scenario",
+   "name": "Pixel VFX Forge (Scenario)",
+   "kind": "web-tool",
+   "category": "asset-vfx",
+   "url": "https://www.scenario.com/explorations/pixel-vfx-forge/",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Browser demo by Scenario: describe a pixel-art effect, tweak a JSON 'recipe' (frames, fps, seamless loop, hue, palette lock, outline, dither, seed), then export an MP4 for social (9:16/1:1/16:9), a transparent GIF, a PNG sprite sheet, or a game-ready ZIP with frames, a JSON atlas and Godot 4 SpriteFrames. It also offers an agent-skill ZIP. The page states no pricing and no licence for outputs or the downloads, so check Scenario's terms before shipping assets. pixelfx (adopt, MIT, all code) remains our default for pixel VFX; use this for quick recipe ideas.",
+   "tags": [
+    "pixel-art",
+    "vfx",
+    "sprite-sheet",
+    "godot",
+    "web-demo"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": "freemium",
+   "relevance": [
+    "games",
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: Scenario Pixel VFX Forge"
   }
  ]
 }

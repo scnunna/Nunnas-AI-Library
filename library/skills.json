@@ -2050,6 +2050,34 @@
    "verified": true,
    "asOf": "2026-12-05",
    "source": "research 2026-12-05: AI animation stack (13 repos) gap check"
+  },
+  {
+   "id": "skill-scenario-agent-skills-mcp",
+   "name": "Scenario Agent Skills + MCP",
+   "kind": "skill",
+   "category": "asset-generation",
+   "url": "https://github.com/scenario-labs/skills",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT agent skills (Claude Code, Codex, Cursor and others) that drive the Scenario MCP server to generate images, video, audio, textures, skyboxes and 3D, picking a model and quoting the price before spending. Plugins also exist for Blender (GPL-3.0), Unity, Godot and Photoshop. The skills are free but generation runs on Scenario's paid credits (pricing not checked here), so compare cost with local ComfyUI, TRELLIS.2 and Godogen before adopting.",
+   "tags": [
+    "asset-generation",
+    "agent-skills",
+    "mcp",
+    "game-art",
+    "paid-credits"
+   ],
+   "license": "MIT (skills)",
+   "stars": 4810,
+   "cost": "paid",
+   "relevance": [
+    "games",
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: Scenario Pixel VFX Forge"
   }
  ]
 }

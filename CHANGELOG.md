@@ -1105,3 +1105,7 @@ Every library change is logged here by `scripts/add.mjs`.
 - added content-effectcraft -> content-tools
 - added tool-sakuga-vfx-anime-ui-controls -> agent-tools
 - added skill-anything2explainer -> skills
+
+## 2026-12-05 — research 2026-12-05: Scenario Pixel VFX Forge
+- added content-pixel-vfx-forge-scenario -> content-tools
+- added skill-scenario-agent-skills-mcp -> skills

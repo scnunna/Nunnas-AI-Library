@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 354]
+    content-tools[AI content-creation tools · 355]
       godot-addons · 50
         Phantom Camera
         LimboAI
@@ -36,7 +36,7 @@ mindmap
       video-gen · 19
         Wan2GP WanGP
         Wan 2.2 TI2V-5B / A14B GGUF
-      asset-vfx · 13
+      asset-vfx · 14
         Pixabay Videos incl. VFX/overlay clips
         Pexels Videos
         Coverr
@@ -93,7 +93,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 83]
+    skills[Agent skills & plugins · 84]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
