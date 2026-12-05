@@ -1945,6 +1945,111 @@
    "verified": true,
    "asOf": "2026-12-04",
    "source": "research 2026-12-04: free AI game studio (20 repos) gap check"
+  },
+  {
+   "id": "skill-video-use-browser-use",
+   "name": "video-use (browser-use)",
+   "kind": "skill",
+   "category": "video-editing",
+   "url": "https://github.com/browser-use/video-use",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT agent skill from the browser-use team: drop raw footage in a folder, chat with Claude Code or Codex, get edit/final.mp4 back (cuts, colour grade via ffmpeg chains, captions). It proposes an edit plan and waits for your OK first. Needs an ElevenLabs API key (for transcription) on setup, so it is not fully local; pairs with ContentPublish for talking-head and tutorial edits.",
+   "tags": [
+    "video-editing",
+    "agent-skill",
+    "ffmpeg",
+    "claude-code"
+   ],
+   "license": "MIT",
+   "stars": 31936,
+   "cost": "freemium",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: AI animation stack (13 repos) gap check"
+  },
+  {
+   "id": "skill-lemo-opuscar-99-film-styles",
+   "name": "Lemo-Opuscar (99 film styles)",
+   "kind": "plugin",
+   "category": "motion-graphics",
+   "url": "https://github.com/lemomo-ai/lemo-opuscar",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Claude Code plugin (claude plugin install lemo-opuscar@lemolab) with 99 code-made film styles, each a style prompt plus a demo film, and you can add your own. Licence is friendly for us: films you make are yours, commercial use included, no credit needed; code is MIT, docs CC BY-NC. Built and tested on Claude at high effort. Strong fit for giving NAIC, WFF and Sizzle Whistle shorts a non-generic look.",
+   "tags": [
+    "motion-graphics",
+    "claude-code-plugin",
+    "film-styles",
+    "code-video"
+   ],
+   "license": "MIT (code) / CC BY-NC 4.0 (docs); your films are yours",
+   "stars": 25630,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: AI animation stack (13 repos) gap check"
+  },
+  {
+   "id": "skill-papercraft-agent-skill",
+   "name": "papercraft (agent skill)",
+   "kind": "skill",
+   "category": "motion-graphics",
+   "url": "https://github.com/xikhar/papercraft",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT agent skill (npx skills add xikhar/papercraft) that builds games, interactive scenes, web pages, animations and videos in one handcrafted pop-up papercraft style, with a material model and self-checks. A cheap way to give explainers and landing pages a tactile, clearly-not-generic-AI look.",
+   "tags": [
+    "animation",
+    "agent-skill",
+    "papercraft",
+    "style"
+   ],
+   "license": "MIT",
+   "stars": 2936,
+   "cost": "free",
+   "relevance": [
+    "content-studio",
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: AI animation stack (13 repos) gap check"
+  },
+  {
+   "id": "skill-anything2explainer",
+   "name": "anything2explainer",
+   "kind": "skill",
+   "category": "explainer-video",
+   "url": "https://github.com/Vincentwei1021/anything2explainer",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Claude Code / Codex skill: topic in, narrated black-canvas motion-graphics explainer out (subtitles, chapter bar, local TTS via kokoro or edge-tts). Good pattern, but the toolkit is PolyForm Noncommercial: free for personal learning, and using it to make videos for NAIC, WFF or clients counts as commercial and needs a licence from the author. Videos you make belong to you. Study its structure; build ours with HyperFrames or Remotion instead.",
+   "tags": [
+    "explainer-video",
+    "agent-skill",
+    "tts",
+    "noncommercial"
+   ],
+   "license": "PolyForm Noncommercial 1.0.0",
+   "stars": 3886,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: AI animation stack (13 repos) gap check"
   }
  ]
 }

@@ -9249,6 +9249,33 @@
    "verified": true,
    "asOf": "2026-11-26",
    "source": "research 2026-11-26: 3D animation stack post (12 repos)"
+  },
+  {
+   "id": "content-effectcraft",
+   "name": "EffectCraft",
+   "kind": "tool",
+   "category": "motion-graphics",
+   "url": "https://github.com/storytold/effectcraft",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Apache-2.0 compositor written from scratch in Rust, an After Effects-style tool: compositions, layers, keyframes, 308 effects, expressions, 3D cameras and lights, a render queue, and ProRes/HEVC/AV1 output with no ffmpeg dependency. Runs on macOS, Windows, Linux and in the browser. Only two months old and moving fast; no agent or MCP control mentioned, so for now it is a free AE replacement for hands-on editing rather than part of the automated pipeline.",
+   "tags": [
+    "compositing",
+    "motion-graphics",
+    "vfx",
+    "rust",
+    "desktop"
+   ],
+   "license": "Apache-2.0",
+   "stars": 9553,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: AI animation stack (13 repos) gap check"
   }
  ]
 }

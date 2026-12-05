@@ -1097,3 +1097,11 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-04 — re-check 2026-12-04: VoiceStudio Pro/Cloud and licence notes
 - updated content-voicestudio
+
+## 2026-12-05 — research 2026-12-05: AI animation stack (13 repos) gap check
+- added skill-video-use-browser-use -> skills
+- added skill-lemo-opuscar-99-film-styles -> skills
+- added skill-papercraft-agent-skill -> skills
+- added content-effectcraft -> content-tools
+- added tool-sakuga-vfx-anime-ui-controls -> agent-tools
+- added skill-anything2explainer -> skills

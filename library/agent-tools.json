@@ -6377,6 +6377,32 @@
    "verified": true,
    "asOf": "2026-12-04",
    "source": "research 2026-12-04: free AI game studio (20 repos) gap check"
+  },
+  {
+   "id": "tool-sakuga-vfx-anime-ui-controls",
+   "name": "Sakuga VFX (anime UI controls)",
+   "kind": "repo",
+   "category": "ui-effects",
+   "url": "https://github.com/finktheartist/sakuga-vfx",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Twelve MIT UI controls (buttons, toggles and more) that react with anime-style impact frames, one dependency-free file each, installable with the shadcn CLI, plus a skill describing how they were made. Fun for game menus and playful landing pages; too loud for consulting pages.",
+   "tags": [
+    "ui-effects",
+    "web-components",
+    "animation",
+    "games"
+   ],
+   "license": "MIT",
+   "stars": 1466,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: AI animation stack (13 repos) gap check"
   }
  ]
 }
