@@ -1122,3 +1122,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-markovjunior -> agent-tools
 - added tool-generative-agents-stanford-simulacra -> agent-tools
 - added tool-mindcraft -> agent-tools
+
+## 2026-12-05 — research 2026-12-05: bruce-stickstyle cartoon shorts kit
+- added content-cartoon-shorts-kit-bruce -> content-tools

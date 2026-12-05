@@ -9304,6 +9304,33 @@
    "verified": true,
    "asOf": "2026-12-05",
    "source": "research 2026-12-05: Scenario Pixel VFX Forge"
+  },
+  {
+   "id": "content-cartoon-shorts-kit-bruce",
+   "name": "Cartoon Shorts Kit (BRUCE)",
+   "kind": "web-tool",
+   "category": "explainer-video",
+   "url": "https://bruce-stickstyle.pages.dev/",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "A 23.6 MB ZIP 'free kit' for making cartoon shorts (2D characters in 3D scenes): character sheets, Blender scene tools, a style bible, script and hook guides, voice, word-timing, captions and render scripts (Blender, Python, Node.js, FFmpeg). Skipped because the download is gated behind following an X account and pasting a post link, the page states no licence (only '© 2026 BRUCE'), so commercial use is unclear, it has no agent or Claude support, and the code comes from an unknown source with no public repo to review. Our HyperFrames, Lemo-Opuscar, papercraft and Blender MCP stack covers the same ground with clear licences. Revisit if it is published as an open repo with a licence.",
+   "tags": [
+    "cartoon",
+    "shorts",
+    "blender",
+    "gated-download",
+    "no-licence"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-05",
+   "source": "research 2026-12-05: bruce-stickstyle cartoon shorts kit"
   }
  ]
 }
