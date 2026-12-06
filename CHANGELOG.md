@@ -1135,3 +1135,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added skill-storytelling-frameworks-6-short-form-arcs -> skills
 - added skill-renku-studio-skills-20-skill-film-crew -> skills
 - added content-free-ai-ugc-kit-heat -> content-tools
+
+## 2026-12-06 — research 2026-12-06: Magnitude SSD-offload engine
+- added tool-magnitude-local-llm-engine-with-ssd-expert-streaming -> agent-tools

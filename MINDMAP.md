@@ -125,7 +125,7 @@ mindmap
         Papermorph
       3d-generation · 2
         image-blaster
-    agent-tools[Agent tools & frameworks · 273]
+    agent-tools[Agent tools & frameworks · 274]
       tools · 11
         firecrawl
         context7

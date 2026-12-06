@@ -6686,6 +6686,33 @@
    "verified": true,
    "asOf": "2026-12-05",
    "source": "research 2026-12-05: one-person game studio (16 repos) gap check"
+  },
+  {
+   "id": "tool-magnitude-local-llm-engine-with-ssd-expert-streaming",
+   "name": "Magnitude (local LLM engine with SSD expert streaming)",
+   "kind": "tool",
+   "category": "local-llm",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Apache-2.0 local inference engine that runs sparse mixture-of-experts models bigger than your memory by keeping shared layers and hot experts in VRAM, the rest in RAM, and streaming cold experts from the NVMe SSD (read-only direct reads, so no flash wear). It auto-tunes kernels to your chip, benchmarks your machine before you download a model, serves an OpenAI-compatible API, and one-click connects Codex, OpenCode, Cline and Claude Code. Real but hyped: the viral '180B on a 64 GB Mac at 56 tok/s' is, on its own benchmarks page (v0.3.16, Dec 3 2026), a 180B model with only 6B active parameters at 2-bit (Q2) quantization on a 48 GB Mac mini M5 Pro with speculative decoding; 2-bit costs real quality, and the page shows no comparison against llama.cpp or Ollama. Speed depends on the SSD (slower drive, slower decode), and VRAM must hold at least the active experts. Worth testing on the 8 GB laptop for private, free, bulk agent work (drafts, classification, Kaizen background tasks); not a replacement for Claude on hard reasoning or coding. Install from the GitHub releases rather than piping its install script into a shell.",
+   "tags": [
+    "local-llm",
+    "moe",
+    "ssd-offload",
+    "openai-compatible",
+    "rust"
+   ],
+   "license": "Apache-2.0",
+   "stars": 10294,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-06",
+   "source": "research 2026-12-06: Magnitude SSD-offload engine"
   }
  ]
 }
