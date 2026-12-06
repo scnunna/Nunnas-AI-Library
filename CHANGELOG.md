@@ -1138,3 +1138,8 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-06 — research 2026-12-06: Magnitude SSD-offload engine
 - added tool-magnitude-local-llm-engine-with-ssd-expert-streaming -> agent-tools
+
+## 2026-12-06 — owner-shared post: 6 Grok social bots (2026-12-06)
+- added mcp-xpoz -> mcp-servers
+- added tool-warp-social-monitoring-agent -> agent-tools
+- added tool-harken -> agent-tools

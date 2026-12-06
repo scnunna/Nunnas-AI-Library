@@ -6713,6 +6713,55 @@
    "verified": true,
    "asOf": "2026-12-06",
    "source": "research 2026-12-06: Magnitude SSD-offload engine"
+  },
+  {
+   "id": "tool-warp-social-monitoring-agent",
+   "name": "Warp Social Monitoring Agent kit (Buzz)",
+   "kind": "repo",
+   "category": "agent-kit",
+   "url": "https://www.warp.dev/agent-kits/social-monitoring-agent",
+   "description": "Agent kit that watches brand mentions on X, Reddit, Bluesky, LinkedIn and Hacker News, triages each, and DRAFTS replies to a Slack channel for human review (Octolens + Slack + X API). Public repo warpdotdev/social-monitoring-agent-oss; license not stated on the page.",
+   "verdict": "reference",
+   "verdictNote": "copy the pattern, not the stack",
+   "why": "Good reference design for a human-in-the-loop community agent: triage card -> draft reply -> human sends. Matches our 'agents draft, owner approves' rule.",
+   "tags": [
+    "social-listening",
+    "community",
+    "human-in-the-loop",
+    "agent-kit"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-06",
+   "source": "owner-shared post: 6 Grok social bots (2026-12-06)"
+  },
+  {
+   "id": "tool-harken",
+   "name": "Harken",
+   "kind": "repo",
+   "category": "social-listening",
+   "url": null,
+   "description": "Self-hosted mention monitor (per third-party listings): keywords/brands across Hacker News, Reddit, Mastodon, Bluesky, Stack Overflow, RSS, X, YouTube; local SQLite, lexicon sentiment, optional LLM themes, web dashboard + CLI, Python 3.10+.",
+   "verdict": "assess",
+   "verdictNote": "find and read the repo + LICENSE before any use",
+   "why": "A $0 self-hosted alternative to paid social listening, if the repo checks out; the repo itself was not found, and listings disagree on the license.",
+   "tags": [
+    "social-listening",
+    "self-hosted",
+    "sqlite"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": "free (per listings)",
+   "relevance": [],
+   "verified": false,
+   "asOf": "2026-12-06",
+   "source": "owner-shared post: 6 Grok social bots (2026-12-06)"
   }
  ]
 }

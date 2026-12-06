@@ -64,7 +64,7 @@ mindmap
         ComfyUI-Manager
         ComfyUI-VideoHelperSuite
       comics · 7
-    mcp-servers[MCP servers · 43]
+    mcp-servers[MCP servers · 44]
       game-engine-agents · 10
       electronics · 5
       mcp-browser · 2
@@ -125,7 +125,7 @@ mindmap
         Papermorph
       3d-generation · 2
         image-blaster
-    agent-tools[Agent tools & frameworks · 274]
+    agent-tools[Agent tools & frameworks · 276]
       tools · 11
         firecrawl
         context7
