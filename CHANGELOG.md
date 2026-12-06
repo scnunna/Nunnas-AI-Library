@@ -1128,3 +1128,10 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-06 — research 2026-12-06: stickman-video-director
 - added skill-stickman-video-director -> skills
+
+## 2026-12-06 — research 2026-12-06: storytelling skills + HEAT UGC kit
+- added skill-content-skills-5-writing-skills -> skills
+- added skill-storytelling-skills-six-psychology-levers -> skills
+- added skill-storytelling-frameworks-6-short-form-arcs -> skills
+- added skill-renku-studio-skills-20-skill-film-crew -> skills
+- added content-free-ai-ugc-kit-heat -> content-tools

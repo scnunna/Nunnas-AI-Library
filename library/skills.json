@@ -2106,6 +2106,109 @@
    "verified": true,
    "asOf": "2026-12-06",
    "source": "research 2026-12-06: stickman-video-director"
+  },
+  {
+   "id": "skill-content-skills-5-writing-skills",
+   "name": "content-skills (5 writing skills)",
+   "kind": "skill",
+   "category": "writing",
+   "url": "https://github.com/artemnovitckii/content-skills",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Five MIT Claude skills that fix generic writing in one chain: dumbify (8th-grade clarity), storytelling (tension, turn, payoff instead of tip lists), viral-hooks (audits and rewrites openers), anti-ai-writing (strips AI tells) and voice-dna (learns your voice from ~20 of your own transcripts). Works by pasting into any Claude chat or uploading as skills. voice-dna is the strongest fix for 'it doesn't sound like us'. Pairs with humanizer (adopt).",
+   "tags": [
+    "writing",
+    "storytelling",
+    "hooks",
+    "voice",
+    "claude-skill"
+   ],
+   "license": "MIT",
+   "stars": 188,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-06",
+   "source": "research 2026-12-06: storytelling skills + HEAT UGC kit"
+  },
+  {
+   "id": "skill-storytelling-skills-six-psychology-levers",
+   "name": "storytelling-skills (six psychology levers)",
+   "kind": "skill",
+   "category": "writing",
+   "url": "https://github.com/yaxeen/storytelling-skills",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Nine MIT Claude Code skills built on six storytelling levers (curiosity gap, emotional mirror, conflict engine, relatability, pattern plus surprise, three-act structure), applied to shorts, long-form YouTube, titles and thumbnails, carousels, emails and landing pages, plus retention-audit (diagnose a flopped video from its retention graph) and channel-formula (winners vs flops). Fits the Sunday analytics review in the growth plan.",
+   "tags": [
+    "storytelling",
+    "short-form",
+    "retention",
+    "claude-code"
+   ],
+   "license": "MIT",
+   "stars": 44,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-06",
+   "source": "research 2026-12-06: storytelling skills + HEAT UGC kit"
+  },
+  {
+   "id": "skill-storytelling-frameworks-6-short-form-arcs",
+   "name": "storytelling-frameworks (6 short-form arcs)",
+   "kind": "skill",
+   "category": "writing",
+   "url": "https://github.com/advisorita/storytelling-frameworks",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "One Claude Code skill with six fill-in-the-blank story arcs (Big Goal, Challenge, Breakthrough, About Me, Hero's Journey, Man in a Hole) that interviews you for real specifics before writing. Good for founder and client stories; only six shapes, so on its own it would make a daily series repetitive. No licence file shown.",
+   "tags": [
+    "storytelling",
+    "personal-brand",
+    "frameworks"
+   ],
+   "license": null,
+   "stars": 9,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-06",
+   "source": "research 2026-12-06: storytelling skills + HEAT UGC kit"
+  },
+  {
+   "id": "skill-renku-studio-skills-20-skill-film-crew",
+   "name": "Renku Studio Skills (20-skill film crew)",
+   "kind": "skill",
+   "category": "video-agents",
+   "url": "https://github.com/GoRenku/studio-skills",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT set of 20 agent skills acting as a film crew (director, screenplay drafter and analyst, casting, production designer, scene-beat designer, shot planner, media producer) with providers for fal.ai, ElevenLabs, Pika and ComfyUI. Built around the Renku Studio app; the screenplay-analyst and scene-beat skills are worth borrowing for longer stories.",
+   "tags": [
+    "screenwriting",
+    "film-crew",
+    "agent-skills"
+   ],
+   "license": "MIT",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-06",
+   "source": "research 2026-12-06: storytelling skills + HEAT UGC kit"
   }
  ]
 }

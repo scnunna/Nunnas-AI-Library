@@ -9331,6 +9331,32 @@
    "verified": true,
    "asOf": "2026-12-05",
    "source": "research 2026-12-05: bruce-stickstyle cartoon shorts kit"
+  },
+  {
+   "id": "content-free-ai-ugc-kit-heat",
+   "name": "Free AI UGC Kit (HEAT)",
+   "kind": "web-tool",
+   "category": "ugc-video",
+   "url": "https://heatugckit2-0.pages.dev/",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Free web guide (not a tool) for AI 'UGC-style' talking-creator videos: copy-paste Claude prompts for scripts and hooks, a 20-second script format, and a tool list (Gemini/Leonardo/Dreamina images, ElevenLabs/TTSMaker voice, Flow/Kling/PixVerse video, Hedra/Magic Hour lip-sync, CapCut). Gated behind sharing an X post; no licence. Its own notes are the important part: label AI content, never make product claims you have not verified, and ElevenLabs' free tier is non-commercial. Never present an invented AI creator as a real customer.",
+   "tags": [
+    "ugc",
+    "ai-avatar",
+    "prompts",
+    "gated-download"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-06",
+   "source": "research 2026-12-06: storytelling skills + HEAT UGC kit"
   }
  ]
 }

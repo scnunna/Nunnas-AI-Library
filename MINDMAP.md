@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 356]
+    content-tools[AI content-creation tools · 357]
       godot-addons · 50
         Phantom Camera
         LimboAI
@@ -93,7 +93,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 85]
+    skills[Agent skills & plugins · 89]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
@@ -116,6 +116,8 @@ mindmap
         claude-seo
         video-shotcraft
         ffmpeg-skill
+      writing · 4
+        humanizer
       video · 4
       marketplace · 3
         knowledge-work-plugins
@@ -123,7 +125,6 @@ mindmap
         Papermorph
       3d-generation · 2
         image-blaster
-      video-render · 2
     agent-tools[Agent tools & frameworks · 273]
       tools · 11
         firecrawl
