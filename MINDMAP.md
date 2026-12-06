@@ -93,7 +93,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 84]
+    skills[Agent skills & plugins · 85]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
@@ -119,10 +119,10 @@ mindmap
       video · 4
       marketplace · 3
         knowledge-work-plugins
+      explainer-video · 3
+        Papermorph
       3d-generation · 2
         image-blaster
-      explainer-video · 2
-        Papermorph
       video-render · 2
     agent-tools[Agent tools & frameworks · 273]
       tools · 11

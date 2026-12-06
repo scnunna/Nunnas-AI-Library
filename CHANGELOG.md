@@ -1125,3 +1125,6 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-05 — research 2026-12-05: bruce-stickstyle cartoon shorts kit
 - added content-cartoon-shorts-kit-bruce -> content-tools
+
+## 2026-12-06 — research 2026-12-06: stickman-video-director
+- added skill-stickman-video-director -> skills

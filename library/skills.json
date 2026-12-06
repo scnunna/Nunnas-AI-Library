@@ -2078,6 +2078,34 @@
    "verified": true,
    "asOf": "2026-12-05",
    "source": "research 2026-12-05: Scenario Pixel VFX Forge"
+  },
+  {
+   "id": "skill-stickman-video-director",
+   "name": "Stickman Video Director",
+   "kind": "skill",
+   "category": "explainer-video",
+   "url": "https://github.com/kaomei/stickman-video-director",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT agent skill for Claude Code and Codex: one message (idea, article, link or script) to a finished stickman video with voiceover, captions and sound effects, in 16:9 or 9:16, after you approve the script and a 20-second sample. 18 styles (whiteboard, minimal line art, retro TV, pixel theater and more). Its 'Code Engine' mode builds layered assets and animates them in code, rendering locally with no video-model credits, which fits our budget and Claude subscription; the 'Model Engine' mode spends video credits (e.g. Google Flow). Good fit for faceless NAIC/WFF explainer shorts. Avoid the styles named after real studios (e.g. a 'Studio Ghibli' look) for commercial videos, and ignore the sponsored API partners in the README.",
+   "tags": [
+    "stickman",
+    "explainer-video",
+    "agent-skill",
+    "faceless",
+    "shorts",
+    "claude-code"
+   ],
+   "license": "MIT",
+   "stars": 10086,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-06",
+   "source": "research 2026-12-06: stickman-video-director"
   }
  ]
 }
