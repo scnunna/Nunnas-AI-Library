@@ -2209,6 +2209,83 @@
    "verified": true,
    "asOf": "2026-12-06",
    "source": "research 2026-12-06: storytelling skills + HEAT UGC kit"
+  },
+  {
+   "id": "skill-social-media-skills-charlie947-17-skills",
+   "name": "social-media-skills (charlie947, 17 skills)",
+   "kind": "skill",
+   "category": "social-content",
+   "url": "https://github.com/charlie947/social-media-skills",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "17 MIT skills for Claude and Codex: voice-builder (writes about-me.md and voice.md that every other skill reads), LinkedIn post-writer, post-scorer against your own history, reel scripts, hooks, research and analytics. The voice files are the reusable part: one per brand stops every post sounding the same. Strongest for LinkedIn (NAIC consulting).",
+   "tags": [
+    "social-media",
+    "linkedin",
+    "voice",
+    "claude-skills"
+   ],
+   "license": "MIT",
+   "stars": 4893,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-09",
+   "source": "research 2026-12-09: social listening + growth agent repos"
+  },
+  {
+   "id": "skill-xpoz-agent-skills",
+   "name": "Xpoz agent skills",
+   "kind": "skill",
+   "category": "social-listening",
+   "url": "https://github.com/XPOZpublic/xpoz-agent-skills",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT skills for Claude Code and Codex on top of the Xpoz API (X, Instagram, Reddit, TikTok): lead-gen-scan for buying-intent posts 'prioritized for human engagement', trend and competitor research, and tracing which sources AI answers cite. Free tier up to 75K results per the README. Use with the Xpoz MCP (already assess); the TypeScript SDK in the same org is for custom builds.",
+   "tags": [
+    "social-listening",
+    "lead-generation",
+    "agent-skills",
+    "api"
+   ],
+   "license": "MIT",
+   "stars": 16,
+   "cost": "freemium",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-09",
+   "source": "research 2026-12-09: social listening + growth agent repos"
+  },
+  {
+   "id": "skill-scrapeatlas-social-media-agent-skills",
+   "name": "ScrapeAtlas social media agent skills",
+   "kind": "skill",
+   "category": "social-listening",
+   "url": "https://github.com/ScrapeAtlas/social-media-agent-skills",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT skills plus a hosted MCP (outlier posts, comment mining, transcripts, ad-library teardowns, hook libraries) running on ScrapeAtlas credits after free credits. Same idea as ScrapeCreators' research skills (trial), which we already use; pick one vendor, not both.",
+   "tags": [
+    "social-research",
+    "mcp",
+    "paid-credits"
+   ],
+   "license": "MIT",
+   "stars": 84,
+   "cost": "freemium",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-09",
+   "source": "research 2026-12-09: social listening + growth agent repos"
   }
  ]
 }

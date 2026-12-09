@@ -6762,6 +6762,134 @@
    "verified": false,
    "asOf": "2026-12-06",
    "source": "owner-shared post: 6 Grok social bots (2026-12-06)"
+  },
+  {
+   "id": "tool-openmagpie-self-hosted-social-listening",
+   "name": "OpenMagpie (self-hosted social listening)",
+   "kind": "tool",
+   "category": "social-listening",
+   "url": "https://github.com/obris-dev/openmagpie",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Self-hosted listener for X, YouTube, Reddit, Hacker News and RSS: you describe in plain words what counts as relevant ('someone frustrated with manual social monitoring') and an LLM flags matching posts in the background. Bring your own OpenAI-compatible model, so it can run on Ollama or Magnitude locally at zero API cost. Good base for each brand's daily listening digest. Licence file not detected by GitHub; check before redistributing.",
+   "tags": [
+    "social-listening",
+    "self-host",
+    "local-llm",
+    "reddit",
+    "hacker-news"
+   ],
+   "license": null,
+   "stars": 125,
+   "cost": "self-host",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-09",
+   "source": "research 2026-12-09: social listening + growth agent repos"
+  },
+  {
+   "id": "tool-octosift-reddit-lead-finder",
+   "name": "OctoSift (Reddit lead finder)",
+   "kind": "tool",
+   "category": "lead-generation",
+   "url": "https://github.com/Octosift/OctoSift",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "AGPL self-hosted Reddit monitor: watches chosen subreddits, explains which posts are real leads and why, and drafts honest replies in your voice that help even without the product mention. You review and post yourself, which keeps it inside Reddit's spam rules. Bring your own AI key. Fits NAIC consulting leads and MRS playtester recruiting.",
+   "tags": [
+    "reddit",
+    "lead-generation",
+    "human-in-the-loop",
+    "self-host"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 103,
+   "cost": "self-host",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-09",
+   "source": "research 2026-12-09: social listening + growth agent repos"
+  },
+  {
+   "id": "tool-open-social-listening-socq",
+   "name": "Open Social Listening (SocQ)",
+   "kind": "tool",
+   "category": "social-listening",
+   "url": "https://github.com/SocQAPI/open-social-listening",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT self-hosted Brand24/Mention alternative with spike alerts and a monthly budget guard, data kept in SQLite. The app is free but posts are fetched through the paid SocQ API, so it is effectively a front end for that vendor; prefer OpenMagpie with free sources first.",
+   "tags": [
+    "social-listening",
+    "self-host",
+    "paid-api"
+   ],
+   "license": "MIT",
+   "stars": 3,
+   "cost": "paid",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-09",
+   "source": "research 2026-12-09: social listening + growth agent repos"
+  },
+  {
+   "id": "tool-ai-social-engagement-engine-n8n",
+   "name": "AI Social Engagement Engine (n8n)",
+   "kind": "repo",
+   "category": "social-engagement",
+   "url": "https://github.com/altansaid/ai-social-engagement-engine",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT n8n workflow that finds X conversations, drafts on-brand replies and sends them for human approval before anything posts. Brand-new with no adoption; useful as a pattern for our own n8n (already in the stack), keeping the approval step. Automated keyword-triggered replies without approval break X's automation rules.",
+   "tags": [
+    "n8n",
+    "x-twitter",
+    "human-in-the-loop"
+   ],
+   "license": "MIT",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-09",
+   "source": "research 2026-12-09: social listening + growth agent repos"
+  },
+  {
+   "id": "tool-social-radar",
+   "name": "Social Radar",
+   "kind": "repo",
+   "category": "social-listening",
+   "url": "https://github.com/PusuPav/social-radar",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Small MIT tool that alerts when a topic, person or company is mentioned on social media, with Claude filtering out noise. No adoption yet; OpenMagpie covers the same job with more features.",
+   "tags": [
+    "social-listening",
+    "alerts",
+    "claude"
+   ],
+   "license": "MIT",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-09",
+   "source": "research 2026-12-09: social listening + growth agent repos"
   }
  ]
 }

@@ -1146,3 +1146,13 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-09 — re-check 2026-12-09: VoiceStudio v0.5.10
 - updated content-voicestudio
+
+## 2026-12-09 — research 2026-12-09: social listening + growth agent repos
+- added tool-openmagpie-self-hosted-social-listening -> agent-tools
+- added tool-octosift-reddit-lead-finder -> agent-tools
+- added skill-social-media-skills-charlie947-17-skills -> skills
+- added tool-open-social-listening-socq -> agent-tools
+- added skill-xpoz-agent-skills -> skills
+- added skill-scrapeatlas-social-media-agent-skills -> skills
+- added tool-ai-social-engagement-engine-n8n -> agent-tools
+- added tool-social-radar -> agent-tools
