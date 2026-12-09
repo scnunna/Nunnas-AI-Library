@@ -12,16 +12,16 @@
    "description": "Fully local ElevenLabs alternative: voice cloning, voice design, video dubbing, dictation, transcription, audiobooks; 646 languages; Electron app for Windows/macOS/Linux/Docker; local API + MCP server; powered by k2-fsa/OmniVoice",
    "verdict": "adopt",
    "verdictNote": "adopt",
-   "why": "Our local voice stack: cloning, voice design, dubbing, dictation, transcription and audiobooks on our own GPU, with a local API and MCP server, so no per-minute ElevenLabs bill. The free AGPL-3.0 app covers commercial use under its terms (the licence covers the software, not the audio you generate); only embedding it in a hosted paid service needs a source release or the optional paid VoiceStudio Pro licence (closed-source build, 1 user, 3 devices). Neither licence covers model weights: check each speech model's own licence before commercial use. On the 8 GB card it shares the GPU with ComfyUI, so queue audio and image jobs and restart the voice model between batches (known memory growth). Clone only your own voice or with written permission. A hosted VoiceStudio Cloud API is announced but not available yet.",
+   "why": "Our local voice stack: cloning, voice design, dubbing, dictation, transcription and audiobooks on our own GPU, with a local API and MCP server, so no per-minute ElevenLabs bill. The free AGPL-3.0 app covers commercial use under its terms (the licence covers the software, not the audio you generate); only embedding it in a hosted paid service needs a source release or the optional paid VoiceStudio Pro licence (closed-source build, 1 user, 3 devices). Neither licence covers model weights: check each speech model's own licence before commercial use. On the 8 GB card it shares the GPU with ComfyUI, so queue audio and image jobs and restart the voice model between batches (known memory growth). Clone only your own voice or with written permission. v0.5.10 (Dec 8 2026) adds opt-in LAN sharing and Tailscale serve on startup (lets the laptop serve voice jobs to our tailnet, e.g. the VPS) and frees transcription-model memory on unload. A hosted VoiceStudio Cloud API is announced but not available yet.",
    "tags": [],
    "license": "AGPL-3.0",
-   "stars": 122864,
+   "stars": 124738,
    "cost": null,
    "relevance": [
     "content-studio"
    ],
    "verified": true,
-   "asOf": "2026-12-04",
+   "asOf": "2026-12-09",
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "replaces": [

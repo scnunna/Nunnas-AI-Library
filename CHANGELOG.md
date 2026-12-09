@@ -1143,3 +1143,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added mcp-xpoz -> mcp-servers
 - added tool-warp-social-monitoring-agent -> agent-tools
 - added tool-harken -> agent-tools
+
+## 2026-12-09 — re-check 2026-12-09: VoiceStudio v0.5.10
+- updated content-voicestudio
