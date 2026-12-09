@@ -93,16 +93,16 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 94]
+    skills[Agent skills & plugins · 95]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
+      game-engine-agents · 9
       engineering · 8
         graphify
         napkin
         tech-debt-audit
         Cloudflare security-audit skill
-      game-engine-agents · 8
       web-design · 6
       electronics · 6
       research · 5

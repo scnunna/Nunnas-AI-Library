@@ -2060,7 +2060,7 @@
    "description": "",
    "verdict": "assess",
    "verdictNote": null,
-   "why": "MIT agent skills (Claude Code, Codex, Cursor and others) that drive the Scenario MCP server to generate images, video, audio, textures, skyboxes and 3D, picking a model and quoting the price before spending. Plugins also exist for Blender (GPL-3.0), Unity, Godot and Photoshop. The skills are free but generation runs on Scenario's paid credits (pricing not checked here), so compare cost with local ComfyUI, TRELLIS.2 and Godogen before adopting.",
+   "why": "MIT 'game studio' skill set (art director, 2D/3D artist, environment, sound, video producer, marketing, technical director, cost manager) for Claude Code, Codex and others, driving the Scenario MCP: images (GPT Image, Gemini/Nano Banana, Seedream, Ideogram), video (Veo, Seedance, Kling, Wan, Hailuo), 3D, textures, skyboxes, consistent characters, store art and ads, plus dry-run pricing, model bake-offs with cost and team spend caps. The skills are free, but every generation spends Scenario credits (Creative Units) on a paid account, so it is a paid pipeline; compare cost with local ComfyUI, TRELLIS.2 and Godogen first. The separate 'expert tools' families in the same repo are free and listed on their own entry.",
    "tags": [
     "asset-generation",
     "agent-skills",
@@ -2069,14 +2069,14 @@
     "paid-credits"
    ],
    "license": "MIT (skills)",
-   "stars": 4810,
+   "stars": 4927,
    "cost": "paid",
    "relevance": [
     "games",
     "content-studio"
    ],
    "verified": true,
-   "asOf": "2026-12-05",
+   "asOf": "2026-12-09",
    "source": "research 2026-12-05: Scenario Pixel VFX Forge"
   },
   {
@@ -2338,6 +2338,34 @@
    "verified": false,
    "asOf": "2026-12-09",
    "source": "research 2026-12-09: free creative stack (20 repos) gap check"
+  },
+  {
+   "id": "skill-scenario-expert-skills-godot-blender-unity-unreal-zbrush-maya-roblox",
+   "name": "Scenario Expert Skills (Godot, Blender, Unity, Unreal, ZBrush, Maya, Roblox)",
+   "kind": "skill",
+   "category": "game-engine-agents",
+   "url": "https://github.com/scenario-labs/skills/tree/main/skills/game-engines/godot",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "The free half of scenario-labs/skills (MIT): skill families that drive software installed on your machine, with no Scenario MCP or credits needed. Godot 4.7 set (2D controllers that feel right, 3D worlds, AnimationTree, architecture, audio, gameplay AI with LimboAI, headless scripts, exports, GUT tests), each procedure run live in Godot 4.7.2 and graded blind against the same model without the skills. Blender 5.2 set (15 skills from about 200 expert videos: sculpting, retopology, UV baking, texturing, rigging, animation, geometry nodes, hard surface, lighting, engine-ready FBX/GLB/USD export with a re-import check). Also Unity, Unreal, ZBrush, Maya, 3ds Max and Roblox Studio. Directly useful for MRS Godot games and for the Chai Nunna avatar's retopology and rigging. Install one family at a time from its README.",
+   "tags": [
+    "godot",
+    "blender",
+    "game-engine",
+    "agent-skills",
+    "free",
+    "rigging"
+   ],
+   "license": "MIT",
+   "stars": 4927,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-09",
+   "source": "re-check 2026-12-09: Scenario skills (paid core vs free expert tools)"
   }
  ]
 }

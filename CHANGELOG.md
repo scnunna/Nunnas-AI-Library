@@ -1161,3 +1161,7 @@ Every library change is logged here by `scripts/add.mjs`.
 - added skill-impeccable-design-skills-for-coding-agents -> skills
 - added content-opencut-capcut-alternative -> content-tools
 - added skill-anidoodle-art-and-animation-as-code -> skills
+
+## 2026-12-09 — re-check 2026-12-09: Scenario skills (paid core vs free expert tools)
+- updated skill-scenario-agent-skills-mcp
+- added skill-scenario-expert-skills-godot-blender-unity-unreal-zbrush-maya-roblox -> skills
