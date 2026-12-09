@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 357]
+    content-tools[AI content-creation tools · 358]
       godot-addons · 50
         Phantom Camera
         LimboAI
@@ -93,7 +93,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 92]
+    skills[Agent skills & plugins · 94]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
@@ -103,6 +103,7 @@ mindmap
         tech-debt-audit
         Cloudflare security-audit skill
       game-engine-agents · 8
+      web-design · 6
       electronics · 6
       research · 5
         last30days
@@ -111,7 +112,6 @@ mindmap
         scroll-world
       marketing · 5
         marketingskills Corey Haines
-      web-design · 5
       grow-ship · 4
         claude-seo
         video-shotcraft
@@ -123,8 +123,7 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-      3d-generation · 2
-        image-blaster
+      motion-graphics · 3
     agent-tools[Agent tools & frameworks · 281]
       tools · 11
         firecrawl

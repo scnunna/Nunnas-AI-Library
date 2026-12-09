@@ -2286,6 +2286,58 @@
    "verified": true,
    "asOf": "2026-12-09",
    "source": "research 2026-12-09: social listening + growth agent repos"
+  },
+  {
+   "id": "skill-impeccable-design-skills-for-coding-agents",
+   "name": "Impeccable (design skills for coding agents)",
+   "kind": "skill",
+   "category": "web-design",
+   "url": "https://github.com/pbakaus/impeccable",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Apache-2.0 design vocabulary for Claude Code, Codex, Cursor and others (npx impeccable install, then /impeccable init): commands like bolder, polish and critique, an audit for accessibility, performance, theming and responsiveness, and a 62-rule 'AI slop' detector (Inter everywhere, purple gradients, cards in cards) that needs no LLM or API key. It is for websites and app interfaces, not for checking videos as some posts claim. Directly useful for the NAIC and NCG redesigns and every landing page; 124k stars and very active.",
+   "tags": [
+    "web-design",
+    "ui-quality",
+    "agent-skills",
+    "accessibility",
+    "ai-slop"
+   ],
+   "license": "Apache-2.0",
+   "stars": 124185,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-09",
+   "source": "research 2026-12-09: free creative stack (20 repos) gap check"
+  },
+  {
+   "id": "skill-anidoodle-art-and-animation-as-code",
+   "name": "anidoodle (art and animation as code)",
+   "kind": "skill",
+   "category": "motion-graphics",
+   "url": "https://github.com/alexgreensh/anidoodle",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Apache-2.0 kit for illustrations, loops, interactive web art, launch videos and scored films written as code in dozens of styles. Same family as papercraft and Lemo-Opuscar: a hand-drawn look that does not read as generic AI. Judged from the repo description; test one short before relying on it.",
+   "tags": [
+    "animation",
+    "code-art",
+    "motion-graphics"
+   ],
+   "license": "Apache-2.0",
+   "stars": 2965,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-09",
+   "source": "research 2026-12-09: free creative stack (20 repos) gap check"
   }
  ]
 }

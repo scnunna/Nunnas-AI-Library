@@ -9357,6 +9357,31 @@
    "verified": true,
    "asOf": "2026-12-06",
    "source": "research 2026-12-06: storytelling skills + HEAT UGC kit"
+  },
+  {
+   "id": "content-opencut-capcut-alternative",
+   "name": "OpenCut (CapCut alternative)",
+   "kind": "tool",
+   "category": "video-editing",
+   "url": "https://github.com/OpenCut-app/OpenCut",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT open-source CapCut alternative (100k stars). The main repo is being rewritten (Rust core, editor API, plugins, headless batch rendering and an MCP server for agents are planned); the README says to use opencut-classic today. Promising as a free editor that agents could drive once the MCP lands; until then CapCut or HyperFrames plus FFmpeg cover our needs.",
+   "tags": [
+    "video-editor",
+    "capcut-alternative",
+    "open-source"
+   ],
+   "license": "MIT",
+   "stars": 100129,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-09",
+   "source": "research 2026-12-09: free creative stack (20 repos) gap check"
   }
  ]
 }

@@ -1156,3 +1156,8 @@ Every library change is logged here by `scripts/add.mjs`.
 - added skill-scrapeatlas-social-media-agent-skills -> skills
 - added tool-ai-social-engagement-engine-n8n -> agent-tools
 - added tool-social-radar -> agent-tools
+
+## 2026-12-09 — research 2026-12-09: free creative stack (20 repos) gap check
+- added skill-impeccable-design-skills-for-coding-agents -> skills
+- added content-opencut-capcut-alternative -> content-tools
+- added skill-anidoodle-art-and-animation-as-code -> skills
