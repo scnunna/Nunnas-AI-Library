@@ -7169,6 +7169,241 @@
    "verified": false,
    "asOf": "2026-12-10",
    "source": "research 2026-12-10: security, monitoring and DR tools"
+  },
+  {
+   "id": "tool-suricata",
+   "name": "Suricata",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/OISF/suricata",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Free (GPL-2.0) network IDS/IPS and security monitoring engine from OISF: inspects traffic against rule sets (free ET Open rules), logs protocols, TLS and DNS as JSON (EVE), and can block in inline mode. Plugs straight into Wazuh, Elastic or OpenObserve dashboards. Best network-layer add-on once host monitoring is running; needs a server you control (not shared web hosting) and some RAM for rules.",
+   "tags": [
+    "ids",
+    "ips",
+    "nsm",
+    "network",
+    "self-host"
+   ],
+   "license": "GPL-2.0",
+   "stars": 7015,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: network IDS and similar"
+  },
+  {
+   "id": "tool-zeek",
+   "name": "Zeek",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/zeek/zeek",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Free (BSD-style) network analysis framework: turns traffic into rich connection, DNS, HTTP and file logs for threat hunting rather than signature alerts. Powerful but needs scripting skill and a dedicated sensor; pair with Suricata only at larger scale.",
+   "tags": [
+    "nsm",
+    "network",
+    "threat-hunting",
+    "self-host"
+   ],
+   "license": "BSD-3-Clause",
+   "stars": 8353,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: network IDS and similar"
+  },
+  {
+   "id": "tool-snort-3",
+   "name": "Snort 3",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/snort3/snort3",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Cisco's open-source (GPL-2.0) network IDS/IPS, the original signature engine. Solid, but Suricata is multi-threaded, has native JSON logs and wider dashboard integrations, so pick Suricata unless you already use Talos/Snort rules.",
+   "tags": [
+    "ids",
+    "ips",
+    "network",
+    "self-host"
+   ],
+   "license": "GPL-2.0",
+   "stars": 3504,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: network IDS and similar"
+  },
+  {
+   "id": "tool-fail2ban",
+   "name": "Fail2ban",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/fail2ban/fail2ban",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Classic free (GPL-2.0) log-watching daemon that bans IPs after repeated failed logins (SSH, web, mail). Simple and tiny, but CrowdSec does the same job with a community blocklist and better reverse-proxy support, so prefer CrowdSec for new servers.",
+   "tags": [
+    "ips",
+    "ssh",
+    "bruteforce",
+    "self-host"
+   ],
+   "license": "GPL-2.0",
+   "stars": 19227,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: network IDS and similar"
+  },
+  {
+   "id": "tool-falco",
+   "name": "Falco",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/falcosecurity/falco",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "CNCF (Apache-2.0) runtime security: watches Linux system calls in containers and Kubernetes and alerts on suspicious behaviour (shells in containers, unexpected file or network access). Worth assessing when you run many Docker containers on one host; overkill for a single plain server.",
+   "tags": [
+    "runtime-security",
+    "containers",
+    "kubernetes",
+    "ebpf",
+    "self-host"
+   ],
+   "license": "Apache-2.0",
+   "stars": 9677,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: network IDS and similar"
+  },
+  {
+   "id": "tool-ntopng",
+   "name": "ntopng",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/ntop/ntopng",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Web dashboard (GPL-3.0 community edition) for live network traffic: who talks to whom, top hosts, bandwidth and basic security alerts. Friendly visual for a home office or small network; paid Pro/Enterprise editions add more. Useful for visibility, not a full IDS.",
+   "tags": [
+    "network-monitoring",
+    "dashboard",
+    "traffic",
+    "self-host"
+   ],
+   "license": "GPL-3.0",
+   "stars": 8400,
+   "cost": "freemium",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: network IDS and similar"
+  },
+  {
+   "id": "tool-maltrail",
+   "name": "Maltrail",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/stamparm/maltrail",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Lightweight MIT-licensed malicious traffic detector: matches DNS, URLs and IPs against public blacklists and shows hits in a simple web UI. Very low resource use, so a cheap alternative to Suricata on a small server, but blocklist-only (no deep inspection).",
+   "tags": [
+    "network",
+    "threat-intel",
+    "blocklist",
+    "self-host"
+   ],
+   "license": "MIT",
+   "stars": 8687,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: network IDS and similar"
+  },
+  {
+   "id": "tool-arkime",
+   "name": "Arkime",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/arkime/arkime",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "Apache-2.0 full packet capture and search (formerly Moloch), backed by OpenSearch/Elasticsearch. Great for SOC forensics, but disk and RAM heavy; skip for small teams and keep Suricata/Zeek logs instead.",
+   "tags": [
+    "pcap",
+    "forensics",
+    "network",
+    "self-host"
+   ],
+   "license": "Apache-2.0",
+   "stars": 7616,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: network IDS and similar"
+  },
+  {
+   "id": "tool-ossec-hids",
+   "name": "OSSEC HIDS",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/ossec/ossec-hids",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "Original open-source (GPL-2.0) host intrusion detection system. Still maintained, but Wazuh forked it and adds dashboards, vulnerability detection and active development, so use Wazuh instead.",
+   "tags": [
+    "hids",
+    "fim",
+    "self-host"
+   ],
+   "license": "GPL-2.0",
+   "stars": 5081,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: network IDS and similar"
   }
  ]
 }

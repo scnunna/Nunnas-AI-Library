@@ -124,7 +124,9 @@ mindmap
       explainer-video · 3
         Papermorph
       motion-graphics · 3
-    agent-tools[Agent tools & frameworks · 292]
+    agent-tools[Agent tools & frameworks · 301]
+      security-monitoring · 13
+        CrowdSec
       tools · 11
         firecrawl
         context7
@@ -164,7 +166,6 @@ mindmap
         Tweakpane
         three-mesh-bvh
       security · 7
-      uncategorized · 7
     directories[Directories & registries · 26]
       programming · 5
         awesome-python

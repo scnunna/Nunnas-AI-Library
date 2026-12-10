@@ -1181,3 +1181,14 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-thehive-open-source-case-management -> agent-tools
 - added tool-misp-opencti-threat-intelligence-platforms -> agent-tools
 - added tool-netdata -> agent-tools
+
+## 2026-12-10 — research 2026-12-10: network IDS and similar
+- added tool-suricata -> agent-tools
+- added tool-zeek -> agent-tools
+- added tool-snort-3 -> agent-tools
+- added tool-fail2ban -> agent-tools
+- added tool-falco -> agent-tools
+- added tool-ntopng -> agent-tools
+- added tool-maltrail -> agent-tools
+- added tool-arkime -> agent-tools
+- added tool-ossec-hids -> agent-tools
