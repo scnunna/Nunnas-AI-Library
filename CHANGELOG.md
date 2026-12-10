@@ -1168,3 +1168,16 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-10 — research 2026-12-10: world-turtle-3js
 - added content-world-turtle-three-js-code-only-film -> content-tools
+
+## 2026-12-10 — research 2026-12-10: security, monitoring and DR tools
+- added tool-crowdsec -> agent-tools
+- added tool-wazuh-siem-xdr -> agent-tools
+- added tool-elastic-security-elasticsearch-kibana -> agent-tools
+- added tool-openobserve -> agent-tools
+- added tool-restic -> agent-tools
+- added tool-security-onion -> agent-tools
+- added tool-velociraptor -> agent-tools
+- added tool-shuffle-soar -> agent-tools
+- added tool-thehive-open-source-case-management -> agent-tools
+- added tool-misp-opencti-threat-intelligence-platforms -> agent-tools
+- added tool-netdata -> agent-tools

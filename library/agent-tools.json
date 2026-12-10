@@ -6890,6 +6890,285 @@
    "verified": true,
    "asOf": "2026-12-09",
    "source": "research 2026-12-09: social listening + growth agent repos"
+  },
+  {
+   "id": "tool-crowdsec",
+   "name": "CrowdSec",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/crowdsecurity/crowdsec",
+   "description": "",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "MIT, lightweight log-based intrusion prevention for a Linux server (a modern fail2ban): reads web, SSH and app logs, bans attackers through firewall or reverse-proxy 'bouncers', and shares signals with a free community blocklist. Small footprint, so it fits on a busy small VPS. The first security tool to install for a small business server. Paid extras (Platinum blocklists from $1,900/month, IP reputation API from $49/month per the pricing page) are not needed to start.",
+   "tags": [
+    "ips",
+    "firewall",
+    "blocklist",
+    "self-host",
+    "vps"
+   ],
+   "license": "MIT",
+   "stars": 16030,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: security, monitoring and DR tools"
+  },
+  {
+   "id": "tool-wazuh-siem-xdr",
+   "name": "Wazuh (SIEM / XDR)",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/wazuh/wazuh",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Free, open-source (GPLv2 and Apache-2.0) security platform: agents on servers and laptops for file-integrity monitoring, vulnerability detection, configuration (CIS) checks, malware and log-based threat detection, with alerts and dashboards. The best free fit for small-company security monitoring. The all-in-one server needs 4 vCPU, 8 GiB RAM and 50 GB for 1-25 agents (docs, v4.14), so give it its own small server rather than sharing one with production apps. Shared web hosting cannot run its agent.",
+   "tags": [
+    "siem",
+    "xdr",
+    "fim",
+    "vulnerability-detection",
+    "self-host"
+   ],
+   "license": "GPL-2.0 / Apache-2.0",
+   "stars": 18178,
+   "cost": "self-host",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: security, monitoring and DR tools"
+  },
+  {
+   "id": "tool-elastic-security-elasticsearch-kibana",
+   "name": "Elastic Security (Elasticsearch / Kibana)",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/elastic/elasticsearch",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Powerful search, logs and SIEM platform, but heavier to run and more complex to tune than Wazuh, and the pricing page does not spell out which security features the free self-managed 'Basic' tier keeps versus paid Platinum/Enterprise. For a small team Wazuh gives more security value per GB of RAM; revisit Elastic when log volume or team size outgrows it.",
+   "tags": [
+    "siem",
+    "logs",
+    "search"
+   ],
+   "license": null,
+   "stars": 79406,
+   "cost": "freemium",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: security, monitoring and DR tools"
+  },
+  {
+   "id": "tool-openobserve",
+   "name": "OpenObserve",
+   "kind": "tool",
+   "category": "observability",
+   "url": "https://github.com/openobserve/openobserve",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "AGPL single-binary logs, metrics and traces store with dashboards and alerts; much lighter than Elastic. A candidate for central logs on a small server; measure its resource use before adopting.",
+   "tags": [
+    "logs",
+    "observability",
+    "dashboards",
+    "self-host"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 23384,
+   "cost": "self-host",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: security, monitoring and DR tools"
+  },
+  {
+   "id": "tool-restic",
+   "name": "restic",
+   "kind": "tool",
+   "category": "backup",
+   "url": "https://github.com/restic/restic",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "BSD-2 encrypted, deduplicated backups to cheap off-site object storage (S3-compatible or Backblaze B2). The standard way to add an off-site copy to on-server backups; schedule it after the nightly database dump and drill a full restore every quarter.",
+   "tags": [
+    "backup",
+    "encryption",
+    "disaster-recovery",
+    "off-site"
+   ],
+   "license": "BSD-2-Clause",
+   "stars": 37867,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: security, monitoring and DR tools"
+  },
+  {
+   "id": "tool-security-onion",
+   "name": "Security Onion",
+   "kind": "tool",
+   "category": "security-monitoring",
+   "url": "https://github.com/Security-Onion-Solutions/securityonion",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "Full network security monitoring distro (Suricata, Zeek, Elastic, case management). Excellent for a SOC watching an office network, but built for dedicated, large machines and network taps; too heavy for a company with one or two servers.",
+   "tags": [
+    "nsm",
+    "ids",
+    "siem"
+   ],
+   "license": null,
+   "stars": 5052,
+   "cost": "self-host",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: security, monitoring and DR tools"
+  },
+  {
+   "id": "tool-velociraptor",
+   "name": "Velociraptor",
+   "kind": "tool",
+   "category": "incident-response",
+   "url": "https://github.com/Velocidex/velociraptor",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Open-source endpoint forensics and incident response: query and collect evidence from machines during an incident. Keep it ready for when something has happened; not something to run all the time.",
+   "tags": [
+    "dfir",
+    "forensics",
+    "incident-response"
+   ],
+   "license": null,
+   "stars": 4604,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: security, monitoring and DR tools"
+  },
+  {
+   "id": "tool-shuffle-soar",
+   "name": "Shuffle (SOAR)",
+   "kind": "tool",
+   "category": "incident-response",
+   "url": "https://github.com/Shuffle/Shuffle",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "AGPL open-source security automation (SOAR): playbooks that react to alerts. If you already run n8n, route security alerts through it first; consider Shuffle once security playbooks outgrow a general workflow tool.",
+   "tags": [
+    "soar",
+    "automation",
+    "incident-response"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 2515,
+   "cost": "self-host",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: security, monitoring and DR tools"
+  },
+  {
+   "id": "tool-thehive-open-source-case-management",
+   "name": "TheHive (open-source case management)",
+   "kind": "tool",
+   "category": "incident-response",
+   "url": "https://github.com/TheHive-Project/TheHive",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "The open-source TheHive repository is archived (last push July 2025); development continues as a commercial product. Do not start new deployments on the archived version.",
+   "tags": [
+    "case-management",
+    "archived"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 3953,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: security, monitoring and DR tools"
+  },
+  {
+   "id": "tool-misp-opencti-threat-intelligence-platforms",
+   "name": "MISP / OpenCTI (threat intelligence platforms)",
+   "kind": "tool",
+   "category": "threat-intel",
+   "url": "https://github.com/MISP/MISP",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "Threat-intelligence sharing (MISP, AGPL) and knowledge platforms (OpenCTI) for security teams that consume and share indicators at scale. Overkill for a small company; CrowdSec's community blocklist and Wazuh's built-in rules cover the threat intel most small teams need.",
+   "tags": [
+    "threat-intel",
+    "cti"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 6766,
+   "cost": "self-host",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: security, monitoring and DR tools"
+  },
+  {
+   "id": "tool-netdata",
+   "name": "Netdata",
+   "kind": "tool",
+   "category": "observability",
+   "url": "https://github.com/netdata/netdata",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Very fast per-second host and container metrics with zero-config dashboards. Add it when you need second-by-second troubleshooting beyond basic uptime and resource dashboards.",
+   "tags": [
+    "metrics",
+    "monitoring",
+    "dashboards"
+   ],
+   "license": "GPL-3.0",
+   "stars": 81855,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: security, monitoring and DR tools"
   }
  ]
 }

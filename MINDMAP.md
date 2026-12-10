@@ -124,7 +124,7 @@ mindmap
       explainer-video · 3
         Papermorph
       motion-graphics · 3
-    agent-tools[Agent tools & frameworks · 281]
+    agent-tools[Agent tools & frameworks · 292]
       tools · 11
         firecrawl
         context7
