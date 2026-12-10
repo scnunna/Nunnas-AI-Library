@@ -9382,6 +9382,35 @@
    "verified": true,
    "asOf": "2026-12-09",
    "source": "research 2026-12-09: free creative stack (20 repos) gap check"
+  },
+  {
+   "id": "content-world-turtle-three-js-code-only-film",
+   "name": "World Turtle (three.js code-only film)",
+   "kind": "repo",
+   "category": "web-3d",
+   "url": "https://github.com/crossps/world-turtle-3js",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT source for a 50-second 1080p60 looping single-shot flight over a world on a giant turtle's back into a black hole, drawn entirely in real-time three.js (WebGL2): no video model, footage or textures. Worth studying for its pipeline: Python tools bake hydraulically eroded terrain for 6 biomes, scatter 220k+ trees and rocks, sculpt an SDF turtle mesh and write a timeline (beats.json); render.py drives headless Chrome through Playwright and pipes frames into ffmpeg in resumable 2-second chunks, with sub-frame motion blur, and flashscan.py runs a photosensitivity check before release. A strong pattern for MRS trailers and code-made NAIC hero films; needs a recent GPU and is a showcase, not a reusable library. Brand new (created 2026-12-10).",
+   "tags": [
+    "three.js",
+    "procedural",
+    "webgl2",
+    "code-film",
+    "rendering-pipeline",
+    "playwright"
+   ],
+   "license": "MIT",
+   "stars": 20,
+   "cost": "free",
+   "relevance": [
+    "games",
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-10",
+   "source": "research 2026-12-10: world-turtle-3js"
   }
  ]
 }

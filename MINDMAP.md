@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 358]
+    content-tools[AI content-creation tools · 359]
       godot-addons · 50
         Phantom Camera
         LimboAI
@@ -63,7 +63,7 @@ mindmap
         ComfyUI-GGUF
         ComfyUI-Manager
         ComfyUI-VideoHelperSuite
-      comics · 7
+      web-3d · 7
     mcp-servers[MCP servers · 44]
       game-engine-agents · 10
       electronics · 5

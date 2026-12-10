@@ -1165,3 +1165,6 @@ Every library change is logged here by `scripts/add.mjs`.
 ## 2026-12-09 — re-check 2026-12-09: Scenario skills (paid core vs free expert tools)
 - updated skill-scenario-agent-skills-mcp
 - added skill-scenario-expert-skills-godot-blender-unity-unreal-zbrush-maya-roblox -> skills
+
+## 2026-12-10 — research 2026-12-10: world-turtle-3js
+- added content-world-turtle-three-js-code-only-film -> content-tools
