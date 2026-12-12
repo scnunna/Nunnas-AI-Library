@@ -1,7 +1,7 @@
 {
  "collection": "content-tools",
  "title": "AI content-creation tools",
- "description": "Video/image/voice/music/caption/publishing tools for Content Studio AI.",
+ "description": "Video/image/voice/music/caption/publishing tools for Nunna's Content Engine.",
  "items": [
   {
    "id": "content-voicestudio",
@@ -6627,8 +6627,8 @@
    "url": "https://github.com/Trenchplanet/mogfield",
    "description": "Open-source web studio (Vite + React, Hono server, Node 22+) that wraps ComfyUI workflows in a simple UI: text/frame/reference video generation with Extend, Re-shoot and Restyle; images and character reference sheets; Character Swap into phone footage; a media library that pulls TikTok/Instagram/X links with yt-dlp; a beta storyboard agent. Runs on Comfy Cloud (partner models such as Seedance, FLUX 3 and MiniMax billed to your Comfy account) or on your own ComfyUI; an ffmpeg preview mode works without a GPU. Source checked: no install hooks, ffmpeg called with argument lists; Instagram links can require browser cookies.",
    "verdict": "reference",
-   "verdictNote": "reference: borrow its UI flows for Content Studio AI; don't run it as-is",
-   "why": "Nice ideas for a creator-facing front end over ComfyUI (extend, re-shoot, restyle, character sheets), which Content Studio AI could copy. But it is a 1-star, days-old project; Character Swap into real footage needs the filmed person's consent; and re-using downloaded TikTok/Instagram clips raises copyright and platform-terms issues. Never hand it your main browser's cookies.",
+   "verdictNote": "reference: borrow its UI flows for Nunna's Content Engine; don't run it as-is",
+   "why": "Nice ideas for a creator-facing front end over ComfyUI (extend, re-shoot, restyle, character sheets), which Nunna's Content Engine could copy. But it is a 1-star, days-old project; Character Swap into real footage needs the filmed person's consent; and re-using downloaded TikTok/Instagram clips raises copyright and platform-terms issues. Never hand it your main browser's cookies.",
    "tags": [],
    "license": "MIT (bundled node pack has its own licence; model weights each their own)",
    "stars": 40,
@@ -6650,7 +6650,7 @@
    "url": "https://github.com/ArcReel/ArcReel",
    "description": "Self-hosted studio (Docker; Python + Claude Agent SDK; SQLite or Postgres; FFmpeg) that turns a novel, script or product material into characters, scenes and props, then storyboards, video clips and a finished video, with export to Jianying/CapCut drafts. Bring-your-own providers for text, image, video and voice: Claude, OpenAI, Gemini/Veo (AI Studio or Vertex), Kling, Seedance, MiniMax, Vidu. Very active (1,650+ commits, latest 2026-10-28); Chinese-first with English README and docs.",
    "verdict": "trial",
-   "verdictNote": "trial: run it as a separate tool for story-driven Shorts and trailers; don't merge its code into Content Studio AI",
+   "verdictNote": "trial: run it as a separate tool for story-driven Shorts and trailers; don't merge its code into Nunna's Content Engine",
    "why": "It keeps characters, scenes and props as reusable references across every clip, which is exactly the consistency problem in clip-by-clip AI video, and its storyboard-first pipeline is worth copying. Costs come from the video APIs you plug in. AGPL plus the attribution terms mean any modified or hosted version must be open-sourced and keep 'Powered by ArcReel', so keep it out of anything you sell. Its web UI listens on all network interfaces by default: set AUTH_PASSWORD and keep it on localhost or Tailscale.",
    "tags": [],
    "license": "AGPL-3.0 + Section 7 terms (keep 'Powered by ArcReel' and a repo link in any UI; name/logo not licensed)",

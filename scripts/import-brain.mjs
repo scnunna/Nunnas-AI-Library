@@ -151,7 +151,7 @@ const out = {
   "skills": coll("skills", "Agent skills & plugins", "Claude/agent skills, plugins and marketplaces, with verdicts.", skills),
   "skill-capabilities": coll("skill-capabilities", "Skill capabilities", "What specific skills unlock and what manual work they remove.", skillCaps),
   "agent-tools": coll("agent-tools", "Agent tools & frameworks", "Agent frameworks, coding-agent tooling, memory layers, observability, local LLM runners.", agentTools),
-  "content-tools": coll("content-tools", "AI content-creation tools", "Video/image/voice/music/caption/publishing tools for Content Studio AI.", content),
+  "content-tools": coll("content-tools", "AI content-creation tools", "Video/image/voice/music/caption/publishing tools for Nunna's Content Engine.", content),
   "web-tools": coll("web-tools", "Web research tools", "Research/scrape/archive tools with keep/avoid verdicts.", webTools),
   "design-resources": coll("design-resources", "Design resources", "Template libraries, UI kits and design references.", design),
   "assessments": coll("assessments", "Deep assessments", "Repos and models evaluated in depth, with warnings and what to steal.", assessments),
