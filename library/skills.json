@@ -2471,6 +2471,32 @@
    "verified": true,
    "asOf": "2026-12-13",
    "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "skill-unslop",
+   "name": "unslop",
+   "kind": "skill",
+   "category": "design",
+   "url": "https://github.com/heydamir/unslop",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Claude Code plugin (also Codex and Antigravity) that finds the generic 'AI look' in a UI (purple gradients, glow, card soup) and redesigns it with its own character. One-line install; pairs with Impeccable for design polish. Licence is CC-BY-4.0, so credit the author if you redistribute the skill itself.",
+   "tags": [
+    "ui",
+    "design-review",
+    "claude-code-plugin",
+    "anti-slop"
+   ],
+   "license": "CC-BY-4.0",
+   "stars": 29600,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: motion designer repos post"
   }
  ]
 }

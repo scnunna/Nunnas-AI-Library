@@ -7482,6 +7482,111 @@
    "verified": true,
    "asOf": "2026-12-13",
    "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "tool-excalidraw",
+   "name": "Excalidraw",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/excalidraw/excalidraw",
+   "description": "",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "MIT hand-drawn-style whiteboard: free at excalidraw.com with no sign-up, exports PNG/SVG, and agents can write its JSON format directly, so it is the quickest way to sketch storyboards, flows and diagrams before animating them. Excalidraw+ (paid) only adds team cloud features.",
+   "tags": [
+    "whiteboard",
+    "diagram",
+    "storyboard",
+    "no-code",
+    "sketch"
+   ],
+   "license": "MIT",
+   "stars": 137332,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: motion designer repos post"
+  },
+  {
+   "id": "tool-rough-js",
+   "name": "Rough.js",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/rough-stuff/rough",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT library that draws lines, shapes and SVG paths with a hand-sketched look (it powers Excalidraw's style). Good for agents building doodle-style explainers, but unchanged since 2024, so treat it as finished rather than active.",
+   "tags": [
+    "svg",
+    "hand-drawn",
+    "canvas",
+    "library"
+   ],
+   "license": "MIT",
+   "stars": 21609,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: motion designer repos post"
+  },
+  {
+   "id": "tool-tldraw",
+   "name": "tldraw",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/tldraw/tldraw",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Infinite-canvas whiteboard and React SDK. The tldraw.com app is free to use for planning boards, but the SDK is under tldraw's own licence: production use needs a licence key (free tier shows a 'made with tldraw' mark; commercial licence to remove it). For a free planning board, Excalidraw is simpler.",
+   "tags": [
+    "whiteboard",
+    "canvas",
+    "sdk",
+    "react"
+   ],
+   "license": "tldraw licence (source-available)",
+   "stars": 51833,
+   "cost": "freemium",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: motion designer repos post"
+  },
+  {
+   "id": "tool-opendesign",
+   "name": "OpenDesign",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/nexu-io/open-design",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Apache-2.0 local-first AI design workspace: start from a brief, then your own coding agent (or their cloud) builds prototypes, motion and pages that follow a design system, with skills, templates and plugins you can inspect. The open-source app is free with your own agent; the hosted 'Go' plan is paid ($8 first month promo). Large and fast-moving: try on one project before switching from Claude Design artifacts.",
+   "tags": [
+    "design-agent",
+    "prototype",
+    "design-system",
+    "local-first"
+   ],
+   "license": "Apache-2.0",
+   "stars": 112089,
+   "cost": "freemium",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: motion designer repos post"
   }
  ]
 }

@@ -1211,3 +1211,10 @@ Every library change is logged here by `scripts/add.mjs`.
 - added skill-varg-video-skills -> skills
 - added tool-steal-ads-nano-banana -> agent-tools
 - added tool-drawai-raster-to-editable-svg-pptx -> agent-tools
+
+## 2026-12-13 — research 2026-12-13: motion designer repos post
+- added tool-excalidraw -> agent-tools
+- added tool-rough-js -> agent-tools
+- added tool-tldraw -> agent-tools
+- added skill-unslop -> skills
+- added tool-opendesign -> agent-tools
