@@ -2366,6 +2366,111 @@
    "verified": true,
    "asOf": "2026-12-09",
    "source": "re-check 2026-12-09: Scenario skills (paid core vs free expert tools)"
+  },
+  {
+   "id": "skill-remotion-superpowers",
+   "name": "Remotion Superpowers",
+   "kind": "plugin",
+   "category": "media",
+   "url": "https://github.com/DojoCodingLabs/remotion-superpowers",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT Claude Code / Codex / Gemini plugin: one prompt to a finished MP4 with ElevenLabs voice and music, Pexels footage, Whisper captions and an AI review loop, built on Remotion. Works well, but needs Replicate/TwelveLabs/Pexels/ElevenLabs keys and inherits Remotion's company licence (free only for small teams); the HyperFrames route avoids that.",
+   "tags": [
+    "remotion",
+    "video",
+    "claude-code-plugin",
+    "elevenlabs"
+   ],
+   "license": "MIT (Remotion licence applies)",
+   "stars": 211,
+   "cost": "api",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "skill-tvc-director",
+   "name": "TVC Director",
+   "kind": "skill",
+   "category": "media",
+   "url": "https://github.com/Ethanxwang/tvc-director",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT agent skill that turns a product brief into a TV-ad creative plan with Nano Banana Pro keyframe prompts and Seedance video prompts. Good prompt template for ad storyboards; no updates since April 2026.",
+   "tags": [
+    "ads",
+    "storyboard",
+    "prompts",
+    "seedance"
+   ],
+   "license": "MIT",
+   "stars": 382,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "skill-visual-explainer-skill-ericblue",
+   "name": "visual-explainer-skill (ericblue)",
+   "kind": "skill",
+   "category": "media",
+   "url": "https://github.com/ericblue/visual-explainer-skill",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT Claude Code skill turning text or Mermaid into infographic-style visuals with Gemini images. Small and not updated since April 2026; our existing diagram and explainer tools already cover this.",
+   "tags": [
+    "infographic",
+    "diagram",
+    "skill"
+   ],
+   "license": "MIT",
+   "stars": 108,
+   "cost": "api",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "skill-varg-video-skills",
+   "name": "varg video skills",
+   "kind": "skill",
+   "category": "media",
+   "url": "https://github.com/vargHQ/skills",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT pack of 85 agent skills (Claude Code, Codex, Gemini CLI, Grok) for UGC ads, product videos, consistent characters, captions and FFmpeg edits, each with a measured price per video (e.g. about $1.20-6 per 15 s UGC ad). Paid models run through the varg key, but several skills are free and local (HyperFrames, FFmpeg cut-the-dead-air, caption styles). Install single skills, not all 85.",
+   "tags": [
+    "video",
+    "ugc-ads",
+    "captions",
+    "ffmpeg",
+    "hyperframes",
+    "skills"
+   ],
+   "license": "MIT",
+   "stars": 85,
+   "cost": "freemium",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
   }
  ]
 }

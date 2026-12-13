@@ -7404,6 +7404,84 @@
    "verified": false,
    "asOf": "2026-12-10",
    "source": "research 2026-12-10: network IDS and similar"
+  },
+  {
+   "id": "tool-ecomgen",
+   "name": "EcomGen",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/linbei0/EcomGen",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT local-first e-commerce image suite: product facts and real product photos become a storyboard, then a full set of listing images (25 templates, 1,173 suite presets), mask edits, layer and PSD export; works with Nano Banana, OpenAI-compatible and fal.ai. Strong for product stores; Chinese-first UI and marketplace templates.",
+   "tags": [
+    "ecommerce",
+    "product-images",
+    "nano-banana",
+    "psd"
+   ],
+   "license": "MIT",
+   "stars": 282,
+   "cost": "api",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "tool-steal-ads-nano-banana",
+   "name": "Steal Ads (Nano Banana)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/TheMattBerman/Steal-Ads-Nano-Banana",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "MIT workflow that remakes competitors' best ads with Nano Banana. Copying other brands' creative invites copyright and trademark trouble and ad-platform rejection; study competitor ads for angles instead (Meta Ad Library is free).",
+   "tags": [
+    "ads",
+    "nano-banana",
+    "competitor"
+   ],
+   "license": "MIT",
+   "stars": 41,
+   "cost": "api",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "tool-drawai-raster-to-editable-svg-pptx",
+   "name": "DrawAI (raster to editable SVG/PPTX)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/Renaissance-Mind/DrawAI",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Apache-2.0 tool (AAAI 2027 paper) that rebuilds an AI-generated or screenshot diagram/slide as editable SVG and PPTX, usable from Claude Code, Codex, a browser workbench or CLI. Solves the 'nice image, can't edit the text' problem for decks; setup needs Python uv and Node, docs mainly Chinese.",
+   "tags": [
+    "svg",
+    "pptx",
+    "slides",
+    "diagram",
+    "editable"
+   ],
+   "license": "Apache-2.0",
+   "stars": 208,
+   "cost": "api",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
   }
  ]
 }

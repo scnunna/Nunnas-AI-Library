@@ -1192,3 +1192,22 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-maltrail -> agent-tools
 - added tool-arkime -> agent-tools
 - added tool-ossec-hids -> agent-tools
+
+## 2026-12-13 — research 2026-12-13: Nano Banana 3 film-studio repos post
+- added content-chatcut-agent-plugin-mcp -> content-tools
+- added content-nomi-ai-video-canvas -> content-tools
+- added content-banana3-3d-poster -> content-tools
+- added content-agentic-video-editor-ave -> content-tools
+- added content-storygen-atelier -> content-tools
+- added skill-remotion-superpowers -> skills
+- added content-gpt-image-playground -> content-tools
+- added content-nano-bananary -> content-tools
+- added content-autobroll -> content-tools
+- added skill-tvc-director -> skills
+- added skill-visual-explainer-skill-ericblue -> skills
+- added tool-ecomgen -> agent-tools
+- added content-autovio -> content-tools
+- added content-nano-banana-editor -> content-tools
+- added skill-varg-video-skills -> skills
+- added tool-steal-ads-nano-banana -> agent-tools
+- added tool-drawai-raster-to-editable-svg-pptx -> agent-tools

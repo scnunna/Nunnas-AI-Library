@@ -9411,6 +9411,264 @@
    "verified": true,
    "asOf": "2026-12-10",
    "source": "research 2026-12-10: world-turtle-3js"
+  },
+  {
+   "id": "content-chatcut-agent-plugin-mcp",
+   "name": "ChatCut agent plugin (MCP)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/ChatCut-Inc/agent-plugin",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Apache-2.0 plugin/MCP server that lets Claude Code, Codex, Antigravity, Gemini CLI etc. drive the ChatCut video editor on your own footage. The plugin is open, but the editor itself is the ChatCut Desktop app or hosted ChatCut Web (an account; pricing not shown in the README). Check the free tier before relying on it; video-use (free) covers similar agent editing.",
+   "tags": [
+    "video-editing",
+    "mcp",
+    "agent",
+    "antigravity"
+   ],
+   "license": "Apache-2.0",
+   "stars": 1184,
+   "cost": "unknown",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "content-nomi-ai-video-canvas",
+   "name": "Nomi (AI video canvas)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/aqm857886159/Nomi",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Free AGPL-3.0 desktop app (Windows/macOS) for script to storyboard to shots to multi-track timeline to MP4 on one canvas, bring-your-own-key across 120+ models (Veo, Kling, Seedance, Nano Banana) or local ComfyUI, shows a cost estimate before spending, and has a local MCP server for Claude Code. Strongest no-code pick in this list for short films and ads. Only unsigned builds, so download from official links only.",
+   "tags": [
+    "video",
+    "storyboard",
+    "canvas",
+    "byok",
+    "comfyui",
+    "mcp",
+    "no-code"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 700,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "content-banana3-3d-poster",
+   "name": "banana3-3d-poster",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/maobao-ai/banana3-3d-poster",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT Antigravity workflow: one product photo or portrait is split into transparent layers by Nano Banana 3, then HyperFrames renders a 60 fps 3D typography motion poster. Nice for product promos; needs Google Antigravity, Python, Node and FFmpeg, and docs are mainly Chinese. Sister repo banana3-25d-parallax (1k stars) does 2.5D parallax reels.",
+   "tags": [
+    "nano-banana",
+    "hyperframes",
+    "product-video",
+    "antigravity"
+   ],
+   "license": "MIT",
+   "stars": 172,
+   "cost": "api",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "content-agentic-video-editor-ave",
+   "name": "Agentic Video Editor (ave)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/poseljacob/agentic-video-editor",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT command-line editor: point it at raw clips plus a creative brief, Gemini agents (Director, Trim Refiner, Reviewer) pick and cut shots and FFmpeg renders the ad, with a self-scoring retry loop. Good pattern; CLI-only (web UI unfinished) and last updated April 2026.",
+   "tags": [
+    "video-editing",
+    "gemini",
+    "agents",
+    "ffmpeg",
+    "ads"
+   ],
+   "license": "MIT",
+   "stars": 541,
+   "cost": "api",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "content-storygen-atelier",
+   "name": "StoryGen Atelier",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/0xsline/StoryGen-Atelier",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Apache-2.0 web tool: Gemini writes a storyboard and frames, then turns them into video clips. Overlaps with Nomi, which is more complete; no updates since Sept 2026.",
+   "tags": [
+    "storyboard",
+    "video",
+    "gemini"
+   ],
+   "license": "Apache-2.0",
+   "stars": 1049,
+   "cost": "api",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "content-gpt-image-playground",
+   "name": "GPT Image Playground",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/CookSleep/gpt_image_playground",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT web app and Windows client for GPT Image, Nano Banana, Grok and Seedream: text-to-image, reference editing, mask editing, sketch annotation and agent chat, history kept locally; bring your own API key. Handy free front-end for comparing image models; UI and docs mostly Chinese, README lists sponsored API resellers (use official APIs).",
+   "tags": [
+    "image-editing",
+    "nano-banana",
+    "gpt-image",
+    "byok"
+   ],
+   "license": "MIT",
+   "stars": 4236,
+   "cost": "api",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "content-nano-bananary",
+   "name": "Nano Bananary",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/ZHO-ZHO-ZHO/Nano-Bananary",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "One-click Nano Banana photo effects with no prompts, but no licence file (all rights reserved) and no updates since Sept 2025. Use GPT Image Playground instead.",
+   "tags": [
+    "nano-banana",
+    "image-effects"
+   ],
+   "license": "none",
+   "stars": 1846,
+   "cost": "api",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "content-autobroll",
+   "name": "AutoBroll",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/andriidrok1/autobroll",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT in-browser short-form editor: arranges takes, cuts silence, adds captions and B-roll. Useful idea for talking-head shorts, but tiny project (30 stars); video-use or varg's free edit-footage skill cover the same.",
+   "tags": [
+    "short-form",
+    "captions",
+    "b-roll",
+    "silence-cut"
+   ],
+   "license": "MIT",
+   "stars": 30,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "content-autovio",
+   "name": "AutoVio",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/Auto-Vio/autovio",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "Self-hosted text to scenario to images to clips to MP4 pipeline with an MCP server, but licence unclear on GitHub, 44 stars and no updates since April 2026. Nomi does this better.",
+   "tags": [
+    "video",
+    "pipeline",
+    "mcp"
+   ],
+   "license": "unclear",
+   "stars": 44,
+   "cost": "api",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
+  },
+  {
+   "id": "content-nano-banana-editor",
+   "name": "Nano Banana Editor",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/markfulton/NanoBananaEditor",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "AGPL-3.0 web editor for Nano Banana image models (generate, edit, masks, history). Works, but GPT Image Playground is MIT, multi-model and more active.",
+   "tags": [
+    "nano-banana",
+    "image-editing"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 742,
+   "cost": "api",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-13",
+   "source": "research 2026-12-13: Nano Banana 3 film-studio repos post"
   }
  ]
 }

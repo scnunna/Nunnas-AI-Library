@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 359]
+    content-tools[AI content-creation tools · 369]
       godot-addons · 50
         Phantom Camera
         LimboAI
@@ -42,6 +42,8 @@ mindmap
         Coverr
         LottieFiles free animations
         Kenney Particle Pack
+      media · 13
+        VoiceStudio
       3d-generation · 10
         TRELLIS.2
       asset-sound-effects · 9
@@ -63,7 +65,6 @@ mindmap
         ComfyUI-GGUF
         ComfyUI-Manager
         ComfyUI-VideoHelperSuite
-      web-3d · 7
     mcp-servers[MCP servers · 44]
       game-engine-agents · 10
       electronics · 5
@@ -93,7 +94,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 95]
+    skills[Agent skills & plugins · 99]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
@@ -119,12 +120,12 @@ mindmap
       writing · 4
         humanizer
       video · 4
+      media · 4
       marketplace · 3
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-      motion-graphics · 3
-    agent-tools[Agent tools & frameworks · 301]
+    agent-tools[Agent tools & frameworks · 304]
       security-monitoring · 13
         CrowdSec
       tools · 11
