@@ -1224,3 +1224,15 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-arduino-audio-tools -> agent-tools
 - added tool-esp32-usb-uac-experiments -> agent-tools
 - added tool-open-pedal -> agent-tools
+
+## 2026-12-14 — research 2026-12-14: open-source gadget repos post
+- added tool-usb-lidar-vl53l9 -> agent-tools
+- added tool-icenav-v3 -> agent-tools
+- added tool-airplay-esp32 -> agent-tools
+- added tool-logicanalyzer-gusmanb -> agent-tools
+- added tool-openglass -> agent-tools
+- added tool-hyperhdr -> agent-tools
+- added tool-esp32-cam-mjpeg2sd -> agent-tools
+- added tool-xiaozhi-esp32 -> agent-tools
+- added tool-freetouchdeck -> agent-tools
+- added tool-macless-haystack -> agent-tools

@@ -7682,6 +7682,263 @@
    "verified": false,
    "asOf": "2026-12-14",
    "source": "research 2026-12-13: DIY guitar audio hardware (ESP32-S3/RP2040)"
+  },
+  {
+   "id": "tool-usb-lidar-vl53l9",
+   "name": "USB-LiDAR-VL53L9",
+   "kind": "repo",
+   "category": "hardware",
+   "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT open hardware: a small USB-C board with ST's VL53L9 dToF LiDAR plus a 6-axis IMU, with Gerbers, BOM, firmware and a browser point-cloud viewer. It is a sensor, not a phone: the viral 'whole-room 3D scan for ~$50' demo paired it with an iPhone running ARKit. Needs PCB ordering and assembly; good for robotics or drone projects.",
+   "tags": [
+    "lidar",
+    "hardware",
+    "pcb",
+    "3d-scan",
+    "imu"
+   ],
+   "license": "MIT",
+   "stars": 1638,
+   "cost": "hardware",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-14: open-source gadget repos post"
+  },
+  {
+   "id": "tool-icenav-v3",
+   "name": "IceNav-v3",
+   "kind": "repo",
+   "category": "hardware",
+   "url": "https://github.com/jgauchia/IceNav-v3",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "GPL-3.0 ESP32 GPS navigator with offline OpenStreetMap maps and multi-GNSS. A fun DIY bike or hiking GPS, but it is a maker project (screen, GPS module, case), not a polished Garmin replacement.",
+   "tags": [
+    "gps",
+    "esp32",
+    "offline-maps",
+    "osm"
+   ],
+   "license": "GPL-3.0",
+   "stars": 512,
+   "cost": "hardware",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-14: open-source gadget repos post"
+  },
+  {
+   "id": "tool-airplay-esp32",
+   "name": "airplay-esp32",
+   "kind": "repo",
+   "category": "hardware",
+   "url": "https://github.com/rbouteiller/airplay-esp32",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "GPL-3.0 firmware that turns an ESP32 board into an AirPlay 2 (and Bluetooth) receiver for any amplifier or powered speakers. Easiest build in the list: about $10 of parts (ESP32-S3 + PCM5102A DAC, no soldering) and flashing from the browser, no command line. Great office or home audio hack; it does not do Sonos multi-room grouping.",
+   "tags": [
+    "airplay",
+    "esp32",
+    "audio",
+    "no-code-flash"
+   ],
+   "license": "GPL-3.0",
+   "stars": 777,
+   "cost": "hardware",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-14: open-source gadget repos post"
+  },
+  {
+   "id": "tool-logicanalyzer-gusmanb",
+   "name": "LogicAnalyzer (gusmanb)",
+   "kind": "repo",
+   "category": "hardware",
+   "url": "https://github.com/gusmanb/logicanalyzer",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "GPL-3.0 24-channel, 100 Msps logic analyzer built on a Raspberry Pi Pico, with desktop software. Excellent value for electronics debugging, only relevant if you build hardware.",
+   "tags": [
+    "logic-analyzer",
+    "raspberry-pi-pico",
+    "electronics"
+   ],
+   "license": "GPL-3.0",
+   "stars": 5115,
+   "cost": "hardware",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-14: open-source gadget repos post"
+  },
+  {
+   "id": "tool-openglass",
+   "name": "OpenGlass",
+   "kind": "repo",
+   "category": "hardware",
+   "url": "https://github.com/BasedHardware/OpenGlass",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "DIY AI glasses for under $25 of parts (XIAO ESP32-S3 Sense camera clipped onto glasses), but the README says the project moved into Omi and this repo is no longer supported. Not a Ray-Ban Meta replacement; see Omi instead.",
+   "tags": [
+    "smart-glasses",
+    "esp32",
+    "wearable"
+   ],
+   "license": "MIT",
+   "stars": 4265,
+   "cost": "hardware",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-14: open-source gadget repos post"
+  },
+  {
+   "id": "tool-hyperhdr",
+   "name": "HyperHDR",
+   "kind": "repo",
+   "category": "hardware",
+   "url": "https://github.com/awawa-dev/HyperHDR",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT ambient-lighting software that makes LED strips behind a TV follow the picture (HDR-aware), usually with a capture card and an ESP32 or Pi. A cheap Hue Sync Box alternative for a home or streaming setup.",
+   "tags": [
+    "ambilight",
+    "led",
+    "home"
+   ],
+   "license": "MIT",
+   "stars": 2375,
+   "cost": "hardware",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-14: open-source gadget repos post"
+  },
+  {
+   "id": "tool-esp32-cam-mjpeg2sd",
+   "name": "ESP32-CAM_MJPEG2SD",
+   "kind": "repo",
+   "category": "hardware",
+   "url": "https://github.com/s60sc/ESP32-CAM_MJPEG2SD",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "AGPL-3.0 firmware that turns a ~$10 ESP32-CAM into a motion-triggered camera recording to SD card and streaming to the browser, no subscription. Fine for a hobby camera; image quality and security are far below a commercial camera, so do not use it for business premises security.",
+   "tags": [
+    "camera",
+    "esp32",
+    "cctv",
+    "no-subscription"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 1817,
+   "cost": "hardware",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-14: open-source gadget repos post"
+  },
+  {
+   "id": "tool-xiaozhi-esp32",
+   "name": "xiaozhi-esp32",
+   "kind": "repo",
+   "category": "hardware",
+   "url": "https://github.com/78/xiaozhi-esp32",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT firmware for a cheap ESP32 voice assistant (with optional screen) that talks to an LLM and controls devices through MCP. The most interesting gadget here for agent work, e.g. a desk voice terminal for your own agents; default cloud server is Chinese, so self-host the server (xiaozhi-esp32-server) and check privacy.",
+   "tags": [
+    "voice-assistant",
+    "esp32",
+    "mcp",
+    "llm"
+   ],
+   "license": "MIT",
+   "stars": 34585,
+   "cost": "hardware",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-14: open-source gadget repos post"
+  },
+  {
+   "id": "tool-freetouchdeck",
+   "name": "FreeTouchDeck",
+   "kind": "repo",
+   "category": "hardware",
+   "url": "https://github.com/DustinWatts/FreeTouchDeck",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT ESP32 touchscreen macro pad over Bluetooth, a DIY Stream Deck. Not updated since 2024; a phone app (e.g. free Stream Deck Mobile tier) or a used Stream Deck is less work.",
+   "tags": [
+    "macro-pad",
+    "esp32",
+    "streaming"
+   ],
+   "license": "MIT",
+   "stars": 722,
+   "cost": "hardware",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-14: open-source gadget repos post"
+  },
+  {
+   "id": "tool-macless-haystack",
+   "name": "Macless-Haystack",
+   "kind": "repo",
+   "category": "hardware",
+   "url": "https://github.com/dchristl/macless-haystack",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "AGPL-3.0 DIY AirTag-style tracker (ESP32 or nRF5x) using Apple's Find My network without owning a Mac. It still needs an Apple ID with two-factor authentication and a self-hosted server, and piggybacks on Apple's network without permission. Hobby only; never use to track people.",
+   "tags": [
+    "tracker",
+    "find-my",
+    "esp32",
+    "nrf"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 2289,
+   "cost": "hardware",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-14: open-source gadget repos post"
   }
  ]
 }

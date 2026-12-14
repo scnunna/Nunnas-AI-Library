@@ -125,7 +125,7 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 312]
+    agent-tools[Agent tools & frameworks · 322]
       security-monitoring · 13
         CrowdSec
       tools · 11
@@ -135,6 +135,7 @@ mindmap
         playwright-mcp
         serena
       agent-framework · 10
+      hardware · 10
       context · 9
         planning-with-files
         graphify
@@ -164,10 +165,6 @@ mindmap
         rtk
       orchestrate · 7
         dspy
-      web-3d · 7
-        pmndrs/postprocessing
-        Tweakpane
-        three-mesh-bvh
     directories[Directories & registries · 26]
       programming · 5
         awesome-python
