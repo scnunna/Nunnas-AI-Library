@@ -1218,3 +1218,9 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-tldraw -> agent-tools
 - added skill-unslop -> skills
 - added tool-opendesign -> agent-tools
+
+## 2026-12-14 — research 2026-12-13: DIY guitar audio hardware (ESP32-S3/RP2040)
+- added tool-coyopedal -> agent-tools
+- added tool-arduino-audio-tools -> agent-tools
+- added tool-esp32-usb-uac-experiments -> agent-tools
+- added tool-open-pedal -> agent-tools

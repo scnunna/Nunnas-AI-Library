@@ -125,7 +125,7 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 308]
+    agent-tools[Agent tools & frameworks · 312]
       security-monitoring · 13
         CrowdSec
       tools · 11
@@ -141,6 +141,8 @@ mindmap
         repomix
         beads
       animation · 9
+      audio · 9
+        Oboe Android low-latency audio
       build-workflow · 8
         karpathy-skills
         superpowers
@@ -166,7 +168,6 @@ mindmap
         pmndrs/postprocessing
         Tweakpane
         three-mesh-bvh
-      security · 7
     directories[Directories & registries · 26]
       programming · 5
         awesome-python

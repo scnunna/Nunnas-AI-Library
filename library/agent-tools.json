@@ -7587,6 +7587,101 @@
    "verified": true,
    "asOf": "2026-12-13",
    "source": "research 2026-12-13: motion designer repos post"
+  },
+  {
+   "id": "tool-coyopedal",
+   "name": "coyopedal",
+   "kind": "repo",
+   "category": "audio",
+   "url": "https://github.com/dashersw/coyopedal",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "ESP32-S3 (Waveshare AMOLED 2.06) guitar pedal running full Neural Amp Modeler A2 captures at 48 kHz as a USB audio host; reference for DIY guitar DSP on cheap chips.",
+   "tags": [
+    "esp32",
+    "guitar",
+    "nam",
+    "dsp"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [],
+   "verified": false,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-13: DIY guitar audio hardware (ESP32-S3/RP2040)"
+  },
+  {
+   "id": "tool-arduino-audio-tools",
+   "name": "arduino-audio-tools",
+   "kind": "repo",
+   "category": "audio",
+   "url": "https://github.com/pschatzmann/arduino-audio-tools",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Arduino audio framework with I2S codecs, FIR filters, WAV encoding and USB Audio Class 2 on ESP32-S3/RP2040; building block for a DIY USB guitar interface.",
+   "tags": [
+    "esp32",
+    "usb-audio",
+    "uac2",
+    "i2s"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [],
+   "verified": false,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-13: DIY guitar audio hardware (ESP32-S3/RP2040)"
+  },
+  {
+   "id": "tool-esp32-usb-uac-experiments",
+   "name": "esp32-usb-uac-experiments",
+   "kind": "repo",
+   "category": "audio",
+   "url": "https://github.com/atomic14/esp32-usb-uac-experiments",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "ESP-IDF reference bridging I2S capture/playback to a USB Audio Class device on ESP32-S3.",
+   "tags": [
+    "esp32",
+    "usb-audio",
+    "esp-idf"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [],
+   "verified": false,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-13: DIY guitar audio hardware (ESP32-S3/RP2040)"
+  },
+  {
+   "id": "tool-open-pedal",
+   "name": "open-pedal",
+   "kind": "repo",
+   "category": "audio",
+   "url": "https://github.com/webprofusion/open-pedal",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Open-source RP2040 USB-C class-compliant guitar audio dock (PCM1808 + PCM5102A, KiCad, BOM ~$52); USB audio firmware still in progress per search summary.",
+   "tags": [
+    "rp2040",
+    "guitar",
+    "usb-audio",
+    "kicad"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [],
+   "verified": false,
+   "asOf": "2026-12-14",
+   "source": "research 2026-12-13: DIY guitar audio hardware (ESP32-S3/RP2040)"
   }
  ]
 }
