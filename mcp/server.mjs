@@ -91,13 +91,15 @@ if (IS_CHECKOUT) {
 }
 
 if (existsSync(PRIVATE)) {
-  extraTools.push({ name: "private_search", description: "LOCAL ONLY: search the owner's private research sections (company plans, money ideas, decisions, backlog, infrastructure). Never published.", inputSchema: { type: "object", required: ["query"], properties: { query: { type: "string" }, section: { type: "string" } } } });
+  extraTools.push({ name: "private_search", description: "LOCAL ONLY: search the owner's private research sections (company plans, money ideas, decisions, backlog, infrastructure, and the internal Sound & Animation Library: music, sounds, SFX, voices, animations). Never published.", inputSchema: { type: "object", required: ["query"], properties: { query: { type: "string" }, section: { type: "string" } } } });
   handlers.private_search = async ({ query, section }) => {
     const D = JSON.parse(readFileSync(PRIVATE, "utf8")).data, q = String(query).toLowerCase(), hits = [];
+    // every word must appear (2026-12-15: "sound animation library" found nothing because the whole phrase had to match)
+    const words = q.split(/\s+/).filter((w) => w.length > 1);
     for (const [k, v] of Object.entries(D)) {
       if (section && k !== section) continue;
       const rows = Array.isArray(v) ? v : [v];
-      rows.forEach((r, i) => { if (JSON.stringify(r).toLowerCase().includes(q)) hits.push({ section: k, index: i, item: r }); });
+      rows.forEach((r, i) => { const t = (k + " " + JSON.stringify(r)).toLowerCase(); if (t.includes(q) || (words.length > 1 && words.every((w) => t.includes(w)))) hits.push({ section: k, index: i, item: r }); });
     }
     return { sections: Object.keys(D), total: hits.length, results: hits.slice(0, 20) };
   };
