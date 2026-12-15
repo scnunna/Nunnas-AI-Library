@@ -1236,3 +1236,9 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-xiaozhi-esp32 -> agent-tools
 - added tool-freetouchdeck -> agent-tools
 - added tool-macless-haystack -> agent-tools
+
+## 2026-12-15 — research 2026-12-15: 20 game-studio repos post
+- added skill-blender-skills-el4cteo-blender-agent-skills -> skills
+- added dir-magictools -> directories
+- added dir-3d-resources-devanshutak25 -> directories
+- added dir-awesome-godot -> directories

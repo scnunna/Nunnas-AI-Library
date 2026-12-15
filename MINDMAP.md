@@ -94,7 +94,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 100]
+    skills[Agent skills & plugins · 101]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
@@ -165,13 +165,14 @@ mindmap
         rtk
       orchestrate · 7
         dspy
-    directories[Directories & registries · 26]
+    directories[Directories & registries · 29]
       programming · 5
         awesome-python
         awesome-nodejs
       gamedev · 4
       claude-skill · 3
         awesome-claude-code
+      game-dev · 3
       registry · 2
         MCP Registry
       sysadmin-security · 2
@@ -185,7 +186,6 @@ mindmap
         awesome-selfhosted
       research-papers · 1
       research · 1
-      education · 1
     web-tools[Web research tools · 68]
       API · 25
         unpaywall.org

@@ -2497,6 +2497,33 @@
    "verified": true,
    "asOf": "2026-12-13",
    "source": "research 2026-12-13: motion designer repos post"
+  },
+  {
+   "id": "skill-blender-skills-el4cteo-blender-agent-skills",
+   "name": "blender-skills (EL4CTEO, Blender agent skills)",
+   "kind": "skill",
+   "category": "game-dev",
+   "url": "https://github.com/EL4CTEO/blender-skills",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT Claude Code / Codex plugin of Blender 5.2-5.3 skills that make the agent prove its work: inspect the scene, edit a working copy, render evidence and check what survives export (rig deformation, camera framing, compositing, Gaussian splats, add-on checks). Runs on saved files in the background with no extra Python packages; works with blender-mcp for live scenes. Strongest Blender skill pack seen so far; overlaps arjun988 blender-skills, so pick one.",
+   "tags": [
+    "blender",
+    "skills",
+    "game-art",
+    "export-qa",
+    "claude-code-plugin"
+   ],
+   "license": "MIT",
+   "stars": 6304,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-15",
+   "source": "research 2026-12-15: 20 game-studio repos post"
   }
  ]
 }

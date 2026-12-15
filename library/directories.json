@@ -687,6 +687,82 @@
    "verified": true,
    "asOf": "2026-10-31",
    "source": "research 2026-10-31: Michigan robotics"
+  },
+  {
+   "id": "dir-magictools",
+   "name": "magictools",
+   "kind": "directory",
+   "category": "game-dev",
+   "url": "https://github.com/ellisonleao/magictools",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT, long-running curated list of game-development resources (engines, art, audio, level editors, tutorials). Good place to look something up; not a tool to feed whole to an agent.",
+   "tags": [
+    "awesome-list",
+    "gamedev",
+    "resources"
+   ],
+   "license": "MIT",
+   "stars": 18038,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-15",
+   "source": "research 2026-12-15: 20 game-studio repos post"
+  },
+  {
+   "id": "dir-3d-resources-devanshutak25",
+   "name": "3d-resources (devanshutak25)",
+   "kind": "directory",
+   "category": "game-dev",
+   "url": "https://github.com/devanshutak25/3d-resources",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "CC0 curated hub of 4,800+ 3D, VFX and game-dev tools, assets and tutorials in 12 sections. Useful for finding free asset sources; check each asset's own licence before shipping it in a game.",
+   "tags": [
+    "awesome-list",
+    "3d",
+    "vfx",
+    "assets"
+   ],
+   "license": "CC0-1.0",
+   "stars": 1057,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-15",
+   "source": "research 2026-12-15: 20 game-studio repos post"
+  },
+  {
+   "id": "dir-awesome-godot",
+   "name": "awesome-godot",
+   "kind": "directory",
+   "category": "game-dev",
+   "url": "https://github.com/Calinou/awesome-godot",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "The main curated list of free plugins, scripts, add-ons and demo projects for Godot, kept by a Godot core contributor. First stop before building a Godot feature from scratch.",
+   "tags": [
+    "awesome-list",
+    "godot",
+    "plugins"
+   ],
+   "license": "CC-BY-4.0",
+   "stars": 11103,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-15",
+   "source": "research 2026-12-15: 20 game-studio repos post"
   }
  ]
 }
