@@ -1245,3 +1245,19 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-19 — research 2026-12-19: free option chain sources
 - added tool-yfinance-yahoo-finance-option-chains -> agent-tools
+
+## 2026-12-19 — research 2026-12-19: robotics agent repos post
+- added tool-ros-mcp-server -> agent-tools
+- added skill-robotics-agent-skills -> skills
+- added tool-berkeley-agentic-robotics-toolkit -> agent-tools
+- added tool-lerobot -> agent-tools
+- added tool-mujoco -> agent-tools
+- added tool-mujoco-menagerie -> agent-tools
+- added tool-genesis -> agent-tools
+- added tool-isaac-lab -> agent-tools
+- added tool-robosuite -> agent-tools
+- added tool-moveit-2 -> agent-tools
+- added tool-nav2-ros-2-navigation -> agent-tools
+- added tool-pinocchio -> agent-tools
+- added tool-robotics-toolbox-for-python -> agent-tools
+- added tool-pythonrobotics -> agent-tools

@@ -94,7 +94,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 101]
+    skills[Agent skills & plugins · 102]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
@@ -125,9 +125,10 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 323]
+    agent-tools[Agent tools & frameworks · 336]
       security-monitoring · 13
         CrowdSec
+      robotics · 13
       tools · 11
         firecrawl
         context7
@@ -163,8 +164,6 @@ mindmap
         codex-plugin-cc
         claude-hud
         rtk
-      orchestrate · 7
-        dspy
     directories[Directories & registries · 29]
       programming · 5
         awesome-python

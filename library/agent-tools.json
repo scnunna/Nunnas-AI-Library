@@ -7964,6 +7964,334 @@
    "verified": true,
    "asOf": "2026-12-19",
    "source": "research 2026-12-19: free option chain sources"
+  },
+  {
+   "id": "tool-ros-mcp-server",
+   "name": "ROS MCP Server",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/robotmcp/ros-mcp-server",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 MCP server that lets Claude or other models read topics and send commands to ROS/ROS 2 robots (real or simulated). The standard bridge if you ever control a robot from an agent; keep a human on the stop button.",
+   "tags": [
+    "robotics",
+    "mcp",
+    "ros"
+   ],
+   "license": "Apache-2.0",
+   "stars": 1581,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-berkeley-agentic-robotics-toolkit",
+   "name": "Berkeley Agentic Robotics Toolkit",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "New UC Berkeley lab repo with no licence file and no description yet, so you have no right to reuse it. Revisit when it is documented and licensed.",
+   "tags": [
+    "robotics",
+    "research"
+   ],
+   "license": "none",
+   "stars": 136,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-lerobot",
+   "name": "LeRobot",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/huggingface/lerobot",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 Hugging Face library for learning robot skills from demonstrations, with datasets, pretrained policies and cheap open arms (SO-100/101 kits around $100-250 of parts). The best entry point for hobby AI robotics.",
+   "tags": [
+    "robotics",
+    "imitation-learning",
+    "datasets"
+   ],
+   "license": "Apache-2.0",
+   "stars": 29576,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-mujoco",
+   "name": "MuJoCo",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/google-deepmind/mujoco",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 physics simulator from Google DeepMind, the standard for robot and control research; runs on CPU. Use with MuJoCo Menagerie robot models.",
+   "tags": [
+    "robotics",
+    "simulation",
+    "physics"
+   ],
+   "license": "Apache-2.0",
+   "stars": 19103,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-mujoco-menagerie",
+   "name": "MuJoCo Menagerie",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/google-deepmind/mujoco_menagerie",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "DeepMind's curated, ready-to-simulate robot models (arms, hands, quadrupeds, humanoids) for MuJoCo. Each model has its own licence; check before reuse.",
+   "tags": [
+    "robotics",
+    "simulation",
+    "robot-models"
+   ],
+   "license": "mixed (per model)",
+   "stars": 4648,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-genesis",
+   "name": "Genesis",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/Genesis-Embodied-AI/genesis-world",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 fast GPU physics and simulation platform for robotics and embodied AI. Impressive speed claims; heavier setup than MuJoCo.",
+   "tags": [
+    "robotics",
+    "simulation",
+    "gpu"
+   ],
+   "license": "Apache-2.0",
+   "stars": 30474,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-isaac-lab",
+   "name": "Isaac Lab",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/isaac-sim/IsaacLab",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "NVIDIA's robot-learning framework on Isaac Sim. Needs a large RTX GPU and the Isaac Sim stack (an 8 GB laptop card is below its comfortable range); for labs, not small teams.",
+   "tags": [
+    "robotics",
+    "simulation",
+    "nvidia",
+    "reinforcement-learning"
+   ],
+   "license": "BSD-3-Clause / Apache-2.0 (Isaac Sim under NVIDIA licence)",
+   "stars": 8904,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-robosuite",
+   "name": "robosuite",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/ARISE-Initiative/robosuite",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MuJoCo-based simulation framework and benchmark for robot manipulation learning (Stanford/UT). Research tool.",
+   "tags": [
+    "robotics",
+    "simulation",
+    "manipulation"
+   ],
+   "license": "MIT",
+   "stars": 2757,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-moveit-2",
+   "name": "MoveIt 2",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/moveit/moveit2",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "BSD-3-Clause motion-planning framework for robot arms on ROS 2; the industry default for arm path planning.",
+   "tags": [
+    "robotics",
+    "ros2",
+    "motion-planning",
+    "arms"
+   ],
+   "license": "BSD-3-Clause",
+   "stars": 2158,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-nav2-ros-2-navigation",
+   "name": "Nav2 (ROS 2 Navigation)",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/ros-navigation/navigation2",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "ROS 2 navigation stack for mobile robots (mapping, path planning, obstacle avoidance). Standard for wheeled robots.",
+   "tags": [
+    "robotics",
+    "ros2",
+    "navigation",
+    "mobile-robots"
+   ],
+   "license": "Apache-2.0 / mixed",
+   "stars": 5230,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-pinocchio",
+   "name": "Pinocchio",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/stack-of-tasks/pinocchio",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "BSD-2-Clause fast rigid-body dynamics library (C++ with Python bindings) used inside many robot controllers. Specialist tool.",
+   "tags": [
+    "robotics",
+    "dynamics",
+    "kinematics"
+   ],
+   "license": "BSD-2-Clause",
+   "stars": 3922,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-robotics-toolbox-for-python",
+   "name": "Robotics Toolbox for Python",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/petercorke/robotics-toolbox-python",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT toolbox by Peter Corke for arm kinematics, dynamics and visualisation, paired with his robotics textbook. Good for learning.",
+   "tags": [
+    "robotics",
+    "kinematics",
+    "education"
+   ],
+   "license": "MIT",
+   "stars": 3635,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-pythonrobotics",
+   "name": "PythonRobotics",
+   "kind": "repo",
+   "category": "robotics",
+   "url": "https://github.com/AtsushiSakai/PythonRobotics",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Free textbook-style collection of robotics algorithms in Python (localisation, mapping, path planning, control) with animations. Best learning resource in this list.",
+   "tags": [
+    "robotics",
+    "algorithms",
+    "education",
+    "path-planning"
+   ],
+   "license": "MIT",
+   "stars": 31144,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
   }
  ]
 }

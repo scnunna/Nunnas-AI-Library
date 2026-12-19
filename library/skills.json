@@ -2524,6 +2524,31 @@
    "verified": true,
    "asOf": "2026-12-15",
    "source": "research 2026-12-15: 20 game-studio repos post"
+  },
+  {
+   "id": "skill-robotics-agent-skills",
+   "name": "robotics-agent-skills",
+   "kind": "skill",
+   "category": "robotics",
+   "url": "https://github.com/arpitg1304/robotics-agent-skills",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 agent skills that teach coding agents ROS 2, simulation and robot software best practices. Small and young; useful only for robotics coding work.",
+   "tags": [
+    "robotics",
+    "skills",
+    "ros2"
+   ],
+   "license": "Apache-2.0",
+   "stars": 471,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-19",
+   "source": "research 2026-12-19: robotics agent repos post"
   }
  ]
 }
