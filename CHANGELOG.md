@@ -1242,3 +1242,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added dir-magictools -> directories
 - added dir-3d-resources-devanshutak25 -> directories
 - added dir-awesome-godot -> directories
+
+## 2026-12-19 — research 2026-12-19: free option chain sources
+- added tool-yfinance-yahoo-finance-option-chains -> agent-tools
