@@ -2549,6 +2549,33 @@
    "verified": false,
    "asOf": "2026-12-19",
    "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "skill-virality-skills-intelfy-roblox",
+   "name": "virality-skills (Intelfy, Roblox)",
+   "kind": "skill",
+   "category": "game-dev",
+   "url": "https://github.com/Intelfy-Co/virality-skills",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT Claude Code plugin with 4 Roblox skills: thumbnails/icons from what top games in a niche do, gameplay-progression tuning from a recorded MP4, a search over ~6,100 free VFX, and UI-pack remixing into Figma (offline for now). Roblox-only, so not directly usable for Godot or web games. The valuable part is its thumbnail study (skills/roblox-thumbnails/reference/what-works.md, 7,882 games, Dec 2026): polished 3D renders beat gameplay screenshots, keep 2-3 subjects, bright colours, upload several thumbnails, never write the genre word or the game name on the art, little text. Its gameplay-video API keeps uploaded videos indefinitely for training: do not upload unreleased footage. Image generation needs a paid Gemini key or your own image tool.",
+   "tags": [
+    "roblox",
+    "thumbnails",
+    "vfx",
+    "game-marketing",
+    "claude-code-plugin"
+   ],
+   "license": "MIT",
+   "stars": 640,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-20",
+   "source": "research 2026-12-20: Intelfy virality-skills"
   }
  ]
 }

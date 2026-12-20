@@ -1261,3 +1261,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-pinocchio -> agent-tools
 - added tool-robotics-toolbox-for-python -> agent-tools
 - added tool-pythonrobotics -> agent-tools
+
+## 2026-12-20 — research 2026-12-20: Intelfy virality-skills
+- added skill-virality-skills-intelfy-roblox -> skills

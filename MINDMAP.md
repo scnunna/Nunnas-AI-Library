@@ -94,7 +94,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 102]
+    skills[Agent skills & plugins · 103]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
