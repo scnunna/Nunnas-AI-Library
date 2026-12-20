@@ -1264,3 +1264,6 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-20 — research 2026-12-20: Intelfy virality-skills
 - added skill-virality-skills-intelfy-roblox -> skills
+
+## 2026-12-20 — research 2026-12-20: brand naming domain checks
+- added api-rdap-domain-lookup-verisign-com-net-google-app-identity-digital-io -> apis

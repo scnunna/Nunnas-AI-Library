@@ -51598,6 +51598,31 @@
    "verified": false,
    "asOf": "2026-11-15",
    "source": "research 2026-11-15: SEO/AI-search tooling"
+  },
+  {
+   "id": "api-rdap-domain-lookup-verisign-com-net-google-app-identity-digital-io",
+   "name": "RDAP domain lookup (Verisign .com/.net, Google .app, Identity Digital .io)",
+   "kind": "api",
+   "category": "Development",
+   "url": "https://rdap.verisign.com/com/v1/domain/example.com",
+   "description": "Free, keyless registry RDAP endpoints (IETF RFC 9083 JSON). GET <base>/domain/<name>: HTTP 200 = registered, 404 = not in registry. Bases: rdap.verisign.com/com/v1, pubapi.registry.google/rdap (.app/.dev), rdap.identitydigital.services/rdap (.io etc.); IANA bootstrap at data.iana.org/rdap/dns.json lists the rest.",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "Zero-cost, no-key bulk check of whether brand-name domains are registered; 404 only means 'likely available' (not reserved or premium pricing).",
+   "tags": [
+    "no-key",
+    "naming",
+    "domains"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-20",
+   "source": "research 2026-12-20: brand naming domain checks"
   }
  ]
 }

@@ -132,6 +132,7 @@
 | [Qrcode Monkey](https://www.qrcode-monkey.com/qr-code-api-with-logo/) | No | yes | Unknown | Integrate custom and unique looking QR codes into your system or workflow |
 | [QuickChart](https://quickchart.io/) | No | yes | Yes | Generate chart and graph images |
 | [Random Stuff](https://api-docs.pgamerx.com/) | apiKey | yes | Yes | Can be used to get AI Response, jokes, memes, and much more at lightning-fast speed |
+| [RDAP domain lookup (Verisign .com/.net, Google .app, Identity Digital .io)](https://rdap.verisign.com/com/v1/domain/example.com) |  | no |  | Free, keyless registry RDAP endpoints (IETF RFC 9083 JSON). GET <base>/domain/<name>: HTTP 200 = registered, 404 = not in registry. Bases: rdap.verisign.com/co… |
 | [Rejax](https://rejax.io/) | apiKey | yes | No | Reverse AJAX service to notify clients |
 | [Renderwolf](https://ironfang.uk/renderwolf/docs) | apiKey | yes | No | Screenshots, PDFs, dynamic images, QR codes and video from URLs or HTML |
 | [ReqRes](https://reqres.in/ ) | No | yes | Unknown | A hosted REST-API ready to respond to your AJAX requests |
