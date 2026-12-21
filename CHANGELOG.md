@@ -1271,3 +1271,6 @@ Every library change is logged here by `scripts/add.mjs`.
 ## 2026-12-21 — research 2026-12-21: patch.gg Sierra Water
 - added tool-sierra-water-three-js-river-and-lake -> agent-tools
 - added tool-patch-patch-gg -> agent-tools
+
+## 2026-12-21 — research 2026-12-21: Sierra Water port notes
+- updated tool-sierra-water-three-js-river-and-lake
