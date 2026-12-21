@@ -1141,14 +1141,18 @@
     "no-key"
    ],
    "license": "MIT (libraries); separate model licence",
-   "stars": 5100,
+   "stars": 5534,
    "cost": "freemium",
    "relevance": [
     "general"
    ],
    "verified": true,
    "asOf": "2026-11-25",
-   "source": "research 2026-11-25: Libraries.dev + user behaviour tracking"
+   "source": "research 2026-11-25: Libraries.dev + user behaviour tracking",
+   "extra": {
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
+   }
   }
  ]
 }

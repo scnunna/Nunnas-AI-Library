@@ -18,7 +18,7 @@
     "testing"
    ],
    "license": "Apache-2.0",
-   "stars": 40355,
+   "stars": 41306,
    "cost": "free",
    "relevance": [
     "games",
@@ -29,8 +29,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/microsoft/playwright-mcp",
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -48,7 +48,7 @@
     "devtools"
    ],
    "license": "Apache-2.0",
-   "stars": 59949,
+   "stars": 64033,
    "cost": "free",
    "relevance": [
     "games",
@@ -59,8 +59,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/ChromeDevTools/chrome-devtools-mcp",
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -97,7 +97,7 @@
    "why": "Clean Markdown, site maps, structured extraction, page actions.",
    "tags": [],
    "license": "MIT",
-   "stars": 7957,
+   "stars": 8122,
    "cost": "1,000 free credits/mo, then paid",
    "relevance": [],
    "verified": false,
@@ -105,8 +105,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/firecrawl/firecrawl-mcp-server",
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -121,7 +121,7 @@
    "why": "Open-source alternative to Firecrawl; runs on your VPS.",
    "tags": [],
    "license": "Apache-2.0",
-   "stars": 88186,
+   "stars": 89263,
    "cost": "Free, self-hosted",
    "relevance": [],
    "verified": false,
@@ -129,8 +129,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/unclecode/crawl4ai",
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-18",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -145,7 +145,7 @@
    "why": "Simplest page reader.",
    "tags": [],
    "license": null,
-   "stars": 92381,
+   "stars": 93067,
    "cost": "Free",
    "relevance": [],
    "verified": false,
@@ -153,8 +153,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/modelcontextprotocol/servers",
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -169,7 +169,7 @@
    "why": "Returns full page text; replaces similarsites.",
    "tags": [],
    "license": "MIT",
-   "stars": 5283,
+   "stars": 5359,
    "cost": "Free credits, then paid",
    "relevance": [],
    "verified": false,
@@ -177,8 +177,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/exa-labs/exa-mcp-server",
-    "pushedAt": "2026-11-21",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-19",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -193,7 +193,7 @@
    "why": "Search with source citations for research agents.",
    "tags": [],
    "license": "MIT",
-   "stars": 2509,
+   "stars": 2542,
    "cost": "Free monthly credits",
    "relevance": [],
    "verified": false,
@@ -201,8 +201,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/tavily-ai/tavily-mcp",
-    "pushedAt": "2026-11-18",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-12",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -239,7 +239,7 @@
    "why": "Thousands of maintained scrapers for specific sites.",
    "tags": [],
    "license": "MIT",
-   "stars": 18597,
+   "stars": 21872,
    "cost": "$5/mo free credit",
    "relevance": [],
    "verified": false,
@@ -247,8 +247,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/apify/actors-mcp-server",
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -263,7 +263,7 @@
    "why": "PDF, Word, Excel, PowerPoint into LLM-ready text; replaces online PDF tools.",
    "tags": [],
    "license": "MIT",
-   "stars": 199141,
+   "stars": 203307,
    "cost": "Free",
    "relevance": [],
    "verified": false,
@@ -271,8 +271,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/microsoft/markitdown",
-    "pushedAt": "2026-11-07",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-14",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -289,7 +289,7 @@
     "docs"
    ],
    "license": "MIT",
-   "stars": 65699,
+   "stars": 66779,
    "cost": "freemium",
    "relevance": [
     "games",
@@ -300,8 +300,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/upstash/context7",
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -338,7 +338,7 @@
    "why": "Entity/relation memory across sessions.",
    "tags": [],
    "license": null,
-   "stars": 92381,
+   "stars": 93067,
    "cost": "Free",
    "relevance": [],
    "verified": false,
@@ -346,8 +346,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/modelcontextprotocol/servers",
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -364,7 +364,7 @@
     "github"
    ],
    "license": "MIT",
-   "stars": 34870,
+   "stars": 35450,
    "cost": "free",
    "relevance": [
     "general"
@@ -374,8 +374,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/github/github-mcp-server",
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -434,7 +434,7 @@
    "why": "Billing for anything you sell outside Whop.",
    "tags": [],
    "license": "MIT",
-   "stars": 2101,
+   "stars": 2152,
    "cost": "Pay per transaction",
    "relevance": [],
    "verified": false,
@@ -442,8 +442,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/stripe/agent-toolkit",
-    "pushedAt": "2026-11-25",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -502,7 +502,7 @@
    "why": "Accurate scheduling across market sessions.",
    "tags": [],
    "license": null,
-   "stars": 92381,
+   "stars": 93067,
    "cost": "Free",
    "relevance": [],
    "verified": false,
@@ -510,8 +510,8 @@
    "source": "money-swarm-brain-2026-09",
    "extra": {
     "src": "github.com/modelcontextprotocol/servers",
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -529,7 +529,7 @@
     "database"
    ],
    "license": "Apache-2.0",
-   "stars": 3031,
+   "stars": 3071,
    "cost": "free",
    "relevance": [
     "content-studio",
@@ -539,8 +539,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -558,7 +558,7 @@
     "ffmpeg"
    ],
    "license": "Apache-2.0",
-   "stars": 292,
+   "stars": 324,
    "cost": "free",
    "relevance": [
     "content-studio",
@@ -568,8 +568,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10-15: agent ecosystem",
    "extra": {
-    "pushedAt": "2026-11-28",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-19",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -607,7 +607,7 @@
    "why": "Needs a Meshy API key on Pro or above: $20/month (1,000 credits), Premium $40, Ultra $100 (meshy.ai, Oct 2026) Free plan outputs are CC BY 4.0 (attribution required) and have no API 24 stars, 9 commits",
    "tags": [],
    "license": "MIT (server); Meshy plan terms for outputs",
-   "stars": 98,
+   "stars": 110,
    "cost": null,
    "relevance": [
     "content-studio",
@@ -617,8 +617,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10: content, motion, 3D and game tools",
    "extra": {
-    "pushedAt": "2026-11-25",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-14",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -635,7 +635,7 @@
     "fits-8gb"
    ],
    "license": "MIT",
-   "stars": 36469,
+   "stars": 40498,
    "cost": null,
    "relevance": [
     "games"
@@ -651,8 +651,8 @@
      "at24GB": "Faster Cycles renders",
      "blockerBeyondVram": null
     },
-    "pushedAt": "2026-11-29",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -667,7 +667,7 @@
    "why": "indie web-game builds on its own web a custom web game engine, not Unity",
    "tags": [],
    "license": "MIT",
-   "stars": 16314,
+   "stars": 16869,
    "cost": null,
    "relevance": [
     "games"
@@ -676,8 +676,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10: content, motion, 3D and game tools",
    "extra": {
-    "pushedAt": "2026-11-17",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-15",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -692,7 +692,7 @@
    "why": "Telemetry ON by default (install ID, events, platform): set GODOT_AI_DISABLE_TELEMETRY=true It writes and hot-reloads GDScript, so it executes code in your project Several copy forks exist: use hi-godot only",
    "tags": [],
    "license": "MIT",
-   "stars": 3783,
+   "stars": 4237,
    "cost": null,
    "relevance": [
     "games"
@@ -701,8 +701,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10: content, motion, 3D and game tools",
    "extra": {
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -717,7 +717,7 @@
    "why": "Unreal 5 is far too heavy for web games and an 8 GB GPU Hosted tools include arbitrary Python and C++ execution",
    "tags": [],
    "license": "MIT (local server)",
-   "stars": 1120,
+   "stars": 1124,
    "cost": null,
    "relevance": [
     "games"
@@ -727,7 +727,7 @@
    "source": "research 2026-10: content, motion, 3D and game tools",
    "extra": {
     "pushedAt": "2026-06-26",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -742,7 +742,7 @@
    "why": "Needs a PlayCanvas cloud editor login (plan requirements not stated) 137 stars",
    "tags": [],
    "license": "MIT",
-   "stars": 154,
+   "stars": 156,
    "cost": null,
    "relevance": [
     "games"
@@ -751,8 +751,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10: content, motion, 3D and game tools",
    "extra": {
-    "pushedAt": "2026-11-11",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-15",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -789,7 +789,7 @@
    "why": "Authorization defaults to none on port 8080; script-execute compiles and runs C# indie web-game does not use Unity",
    "tags": [],
    "license": "Apache-2.0",
-   "stars": 4744,
+   "stars": 4882,
    "cost": null,
    "relevance": [
     "games"
@@ -798,8 +798,8 @@
    "asOf": "2026-10-15",
    "source": "research 2026-10: content, motion, 3D and game tools",
    "extra": {
-    "pushedAt": "2026-11-30",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-20",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -814,7 +814,7 @@
    "why": "Sample config auto-approves every tool: don't copy that Overlaps godot-ai (46 tools) already catalogued: pick one per project",
    "tags": [],
    "license": "MIT",
-   "stars": 6830,
+   "stars": 7226,
    "cost": null,
    "relevance": [
     "games"
@@ -824,7 +824,7 @@
    "source": "research 2026-10: content, motion, 3D and game tools",
    "extra": {
     "pushedAt": "2026-04-16",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -839,7 +839,7 @@
    "why": "Unreal 5 is too heavy for web games and for an 8 GB GPU Several can run arbitrary Python or C++ in the editor",
    "tags": [],
    "license": "All MIT",
-   "stars": 1069,
+   "stars": 1120,
    "cost": null,
    "relevance": [
     "games"
@@ -849,7 +849,7 @@
    "source": "research 2026-10: content, motion, 3D and game tools",
    "extra": {
     "pushedAt": "2026-06-26",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -866,7 +866,7 @@
     "unity"
    ],
    "license": "MIT",
-   "stars": 2021,
+   "stars": 2023,
    "cost": "free",
    "relevance": [
     "games"
@@ -876,7 +876,7 @@
    "source": "research 2026-10-19: 3D web game stack",
    "extra": {
     "pushedAt": "2026-10-11",
-    "checkedAt": "2026-11-30"
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -929,15 +929,15 @@
    "why": "Lets Claude design boards from the same chat as the firmware, but it is new and likely tied to a heypcb account and plan. Prove the web app on one board first.",
    "tags": [],
    "license": "MIT",
-   "stars": 82,
+   "stars": 124,
    "cost": null,
    "relevance": [],
    "verified": true,
    "asOf": "2026-11-03",
    "source": "research 2026-11-03: heypcb",
    "extra": {
-    "pushedAt": "2026-11-28",
-    "checkedAt": "2026-11-30"
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
    }
   },
   {
@@ -977,14 +977,18 @@
     "claude-desktop"
    ],
    "license": "MIT",
-   "stars": 125,
+   "stars": 154,
    "cost": "free",
    "relevance": [
     "general"
    ],
    "verified": true,
    "asOf": "2026-12-02",
-   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)",
+   "extra": {
+    "pushedAt": "2026-12-04",
+    "checkedAt": "2026-12-21"
+   }
   },
   {
    "id": "mcp-copperpour",
@@ -1003,14 +1007,18 @@
     "rust"
    ],
    "license": "AGPL-3.0",
-   "stars": 54,
+   "stars": 80,
    "cost": "free",
    "relevance": [
     "general"
    ],
    "verified": true,
    "asOf": "2026-12-02",
-   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)",
+   "extra": {
+    "pushedAt": "2026-12-21",
+    "checkedAt": "2026-12-21"
+   }
   },
   {
    "id": "mcp-kicad-copilot",
@@ -1029,14 +1037,18 @@
     "npx"
    ],
    "license": "MIT",
-   "stars": 41,
+   "stars": 54,
    "cost": "free",
    "relevance": [
     "general"
    ],
    "verified": true,
    "asOf": "2026-12-02",
-   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)",
+   "extra": {
+    "pushedAt": "2026-12-02",
+    "checkedAt": "2026-12-21"
+   }
   },
   {
    "id": "mcp-lamina",
@@ -1055,14 +1067,18 @@
     "viewer"
    ],
    "license": "Apache-2.0",
-   "stars": 6,
+   "stars": 17,
    "cost": "free",
    "relevance": [
     "general"
    ],
    "verified": true,
    "asOf": "2026-12-02",
-   "source": "research 2026-12-02: AI PCB design stack (17 repos)"
+   "source": "research 2026-12-02: AI PCB design stack (17 repos)",
+   "extra": {
+    "pushedAt": "2026-11-19",
+    "checkedAt": "2026-12-21"
+   }
   },
   {
    "id": "mcp-xpoz",
