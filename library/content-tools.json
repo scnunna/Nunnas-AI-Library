@@ -9813,6 +9813,33 @@
    "verified": false,
    "asOf": "2026-12-21",
    "source": "research 2026-12-21: pure-Rust 3D/VFX repos post"
+  },
+  {
+   "id": "content-anime-art-style-prompt-suffixes-33-styles-kling",
+   "name": "Anime art-style prompt suffixes (33 styles, Kling)",
+   "kind": "prompt-pack",
+   "category": "media",
+   "url": "https://x.com/dogukanbuilds/status/2135044439319965724",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "X thread (Dec 21 2026) testing 33 anime art styles on Kling 4.5: write the scene, then append one style block. 10 in the main post (Modern TV, 90s Cel, Soft Shoujo, Shounen Action, Dark Seinen, Painted Film, 80s Sci-Fi, Mecha Pilot, Super Chibi, Indie Short), 23 more in the replies. Each block names line weight, shading, palette, eye style, background treatment AND motion behaviour (e.g. 'hair and cloth settling a beat late', 'held poses with moving mouth'), which is the transferable trick. They describe eras and techniques rather than naming studios or shows, which keeps prompts IP-safe. Model-agnostic: try them on free local Wan 2.2 before paying for Kling. Results not independently checked; 'Kling 4.5' not verified on Kling's own site.",
+   "tags": [
+    "prompts",
+    "anime",
+    "video-generation",
+    "style",
+    "kling"
+   ],
+   "license": "n/a (public post)",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: anime style prompts thread"
   }
  ]
 }

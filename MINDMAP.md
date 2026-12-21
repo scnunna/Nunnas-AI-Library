@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 370]
+    content-tools[AI content-creation tools · 371]
       godot-addons · 50
         Phantom Camera
         LimboAI
@@ -36,14 +36,14 @@ mindmap
       video-gen · 19
         Wan2GP WanGP
         Wan 2.2 TI2V-5B / A14B GGUF
+      media · 14
+        VoiceStudio
       asset-vfx · 14
         Pixabay Videos incl. VFX/overlay clips
         Pexels Videos
         Coverr
         LottieFiles free animations
         Kenney Particle Pack
-      media · 13
-        VoiceStudio
       3d-generation · 10
         TRELLIS.2
       asset-sound-effects · 9

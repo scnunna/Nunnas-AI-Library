@@ -1285,3 +1285,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-openvdb -> agent-tools
 - added content-blender-flip-fluids -> content-tools
 - added tool-splishsplash -> agent-tools
+
+## 2026-12-21 — research 2026-12-21: anime style prompts thread
+- added content-anime-art-style-prompt-suffixes-33-styles-kling -> content-tools
