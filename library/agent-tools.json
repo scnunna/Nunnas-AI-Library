@@ -8967,6 +8967,59 @@
    "verified": false,
    "asOf": "2026-12-21",
    "source": "research 2026-12-21: pure-Rust 3D/VFX repos post"
+  },
+  {
+   "id": "tool-00gamedevs-vfx-library-100-procedural-three-js-effects",
+   "name": "00GameDevs VFX Library (100+ procedural Three.js effects)",
+   "kind": "repo",
+   "category": "game-dev",
+   "url": "https://github.com/00vchannel/00GameDevs-VFX-Library",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT library of 100 procedural Three.js VFX (projectiles, beams, 45 area spells, explosions, vortices, smoke/fog, shields, portal, painterly grass, impact frames) with no textures or GLB files, TypeScript types and a GPU load rating per effect; live gallery at 00gamedevs.com. Install with npm from GitHub, then createEffect(opts), scene.add(fx.group), fx.update(dt). Commercial games OK. Very new and small (17 stars, created 2026-11-03), so check each effect's load rating on a phone and run the trailer comfort check on bright ones (the 'impact frame' screen effects can flash).",
+   "tags": [
+    "threejs",
+    "vfx",
+    "procedural",
+    "shaders",
+    "game-dev"
+   ],
+   "license": "MIT",
+   "stars": 17,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: motion-studio repos post + 00GameDevs VFX"
+  },
+  {
+   "id": "tool-lygia-shader-library",
+   "name": "LYGIA (shader library)",
+   "kind": "repo",
+   "category": "game-dev",
+   "url": "https://github.com/patriciogonzalezvivo/lygia",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "Large, well-made multi-language shader library (GLSL, HLSL, Metal, WGSL, CUDA) for water, fog, light, noise and colour. Licence trap: the repo uses the Prosperity Public License 3.0.0, free only for noncommercial use with a 30-day commercial trial; commercial games need a paid licence from the author. Skip for anything we sell unless a commercial licence is bought; use as study material otherwise.",
+   "tags": [
+    "shaders",
+    "glsl",
+    "wgsl",
+    "licence-trap"
+   ],
+   "license": "Prosperity Public License 3.0.0 (noncommercial; paid commercial licence)",
+   "stars": 3612,
+   "cost": "paid",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: motion-studio repos post + 00GameDevs VFX"
   }
  ]
 }

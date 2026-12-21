@@ -1288,3 +1288,8 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-21 — research 2026-12-21: anime style prompts thread
 - added content-anime-art-style-prompt-suffixes-33-styles-kling -> content-tools
+
+## 2026-12-21 — research 2026-12-21: motion-studio repos post + 00GameDevs VFX
+- added tool-00gamedevs-vfx-library-100-procedural-three-js-effects -> agent-tools
+- added tool-lygia-shader-library -> agent-tools
+- added skill-motion-skills-iart-56-motion-graphics-skills -> skills

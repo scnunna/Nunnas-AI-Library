@@ -2712,6 +2712,32 @@
     "pushedAt": "2026-12-19",
     "checkedAt": "2026-12-21"
    }
+  },
+  {
+   "id": "skill-motion-skills-iart-56-motion-graphics-skills",
+   "name": "motion-skills (iArt, 56 motion-graphics skills)",
+   "kind": "skill",
+   "category": "media",
+   "url": "https://github.com/iart-ai/motion-skills",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT pack of agent skills (10 core in the repo, 56+ across 19 packs) for explainers, animated charts, kinetic type, Reels/Shorts, b-roll over talking heads and repo launch videos; installs in Claude Code via its plugin marketplace, plus a local preview studio (npx iart-motion). Different repo from iart-ai/motion-design-skills (skip). The README pushes iArt's paid online app; the local skills are free. Overlaps HyperFrames + LottieFiles motion-design-skill, which we already use, so test one skill (repo-launch-video) before adding it.",
+   "tags": [
+    "motion-graphics",
+    "skills",
+    "explainers",
+    "claude-code-plugin"
+   ],
+   "license": "MIT",
+   "stars": 3495,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: motion-studio repos post + 00GameDevs VFX"
   }
  ]
 }

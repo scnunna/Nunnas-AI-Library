@@ -94,7 +94,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 103]
+    skills[Agent skills & plugins · 104]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
@@ -113,6 +113,7 @@ mindmap
         scroll-world
       marketing · 5
         marketingskills Corey Haines
+      media · 5
       grow-ship · 4
         claude-seo
         video-shotcraft
@@ -120,12 +121,11 @@ mindmap
       writing · 4
         humanizer
       video · 4
-      media · 4
       marketplace · 3
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 345]
+    agent-tools[Agent tools & frameworks · 347]
       security-monitoring · 13
         CrowdSec
       robotics · 13
@@ -135,6 +135,7 @@ mindmap
         github-mcp
         playwright-mcp
         serena
+      game-dev · 11
       agent-framework · 10
       hardware · 10
       context · 9
@@ -143,7 +144,6 @@ mindmap
         repomix
         beads
       animation · 9
-      game-dev · 9
       audio · 9
         Oboe Android low-latency audio
       build-workflow · 8
