@@ -1267,3 +1267,7 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-20 — research 2026-12-20: brand naming domain checks
 - added api-rdap-domain-lookup-verisign-com-net-google-app-identity-digital-io -> apis
+
+## 2026-12-21 — research 2026-12-21: patch.gg Sierra Water
+- added tool-sierra-water-three-js-river-and-lake -> agent-tools
+- added tool-patch-patch-gg -> agent-tools

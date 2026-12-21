@@ -8292,6 +8292,61 @@
    "verified": false,
    "asOf": "2026-12-19",
    "source": "research 2026-12-19: robotics agent repos post"
+  },
+  {
+   "id": "tool-sierra-water-three-js-river-and-lake",
+   "name": "Sierra Water (Three.js river and lake)",
+   "kind": "repo",
+   "category": "game-dev",
+   "url": "https://patch.gg/rehan/sierra-water",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Real-time river and lake for Three.js games (r180 + Vite, WebGL 2): a depth-averaged river solver plus wind waves, moving sediment, shore refraction, caustics, boat wakes, kayak and boat controls, whirlpool/drain sequence, stereo water audio and a 2D fallback for slow devices, with tests and asset tools. Code is MIT; the artwork, foliage atlas, boat designs, data textures and sounds are CC BY 4.0 (credit 'Sierra Water by Rehan', link the block and the licence, describe changes); terrain textures are CC0 Poly Haven; Patch's block helper is excluded. Large (~36k lines of JS, 22 MB repo), so lift the water field and shaders rather than the whole scene. Clone: git.patch.gg/rehan/sierra-water.git. Best water reference seen for web games; overlaps Ultra-Water (ocean).",
+   "tags": [
+    "threejs",
+    "water",
+    "simulation",
+    "shaders",
+    "boats",
+    "webgl2"
+   ],
+   "license": "MIT (code) + CC BY 4.0 (art, audio)",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: patch.gg Sierra Water"
+  },
+  {
+   "id": "tool-patch-patch-gg",
+   "name": "Patch (patch.gg)",
+   "kind": "platform",
+   "category": "game-dev",
+   "url": "https://patch.gg",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Web platform for small playable 'blocks' and games: each project has a public git repo (git.patch.gg), readme, releases, remixes and an 'For your agent' panel, plus a Patch MCP endpoint (patch.gg/api/mcp), Blender and analytics tools. Projects carry their own licences (e.g. MIT + CC BY). Worth assessing as a free showcase and remix channel for small web game demos; terms, revenue options and audience size not checked yet.",
+   "tags": [
+    "web-games",
+    "remix",
+    "git",
+    "mcp",
+    "showcase"
+   ],
+   "license": "proprietary platform",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: patch.gg Sierra Water"
   }
  ]
 }
