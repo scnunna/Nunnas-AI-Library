@@ -1274,3 +1274,14 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-21 — research 2026-12-21: Sierra Water port notes
 - updated tool-sierra-water-three-js-river-and-lake
+
+## 2026-12-21 — research 2026-12-21: pure-Rust 3D/VFX repos post
+- updated tool-vork-agent-3d-engine
+- added tool-fyrox -> agent-tools
+- added tool-rust-gpu -> agent-tools
+- added tool-avian-bevy-physics -> agent-tools
+- added tool-salva-fluid-simulation -> agent-tools
+- added tool-splashsurf -> agent-tools
+- added tool-openvdb -> agent-tools
+- added content-blender-flip-fluids -> content-tools
+- added tool-splishsplash -> agent-tools

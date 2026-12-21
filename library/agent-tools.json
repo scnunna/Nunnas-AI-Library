@@ -4566,16 +4566,25 @@
    "category": "3d",
    "url": "https://github.com/voyager-so/vork",
    "description": "Headless GPU renderer (Rust + Slang, Vulkan/Metal; Linux, Windows, macOS) where an agent writes the whole scene as JSON, TypeScript or Python, including its own shaders, cameras, simulations and compositing, renders a preview, looks at it and revises. Core API ~2,500 tokens; examples include a million-bird flock, liquid simulation, VFX composited onto real footage, a black hole and product shots; claims 1.1-2.3x faster than Blender EEVEE. Needs an NVIDIA GPU with Vulkan ray queries or Apple Silicon; optional paid vork cloud. One commit, no release yet (2026-11-11).",
-   "verdict": "assess",
-   "verdictNote": "assess: offline cinematic renderer for trailers and VFX, not an in-game tool",
-   "why": "Lets Claude make trailer shots, cinematic cutscene clips and VFX on real footage entirely from code, which suits Moonlit Ronin trailers and channel b-roll. It does not run inside Godot, it is a very early preview with no release, and the free terms cover this version only, so test it on one trailer shot before relying on it.",
-   "tags": [],
-   "license": "vork Preview License: source-available, free during research preview incl. commercial work; you own outputs; no reselling, redistributing modified versions or offering it as a hosted render service; later versions may be paid. Blender bridge GPL-3.0",
-   "stars": 2762,
-   "cost": null,
-   "relevance": [],
+   "verdict": "trial",
+   "verdictNote": "trial: now open source; test on one trailer shot",
+   "why": "Re-checked 2026-12-21: the licence is now open source, MIT OR Apache-2.0 (was a preview licence on 11-11), with releases on GitHub and an installer. Headless Rust renderer on Vulkan/Metal where Claude writes the scene as code, renders on the GPU, inspects the frame and patches only what changed (deterministic, versioned). Vendor benchmarks on an NVIDIA L4 (not independent): 1.1-2.3x faster than Blender EEVEE on seven 1080p movies, 2.4-14.8x faster than Remotion and 3.2-13.3x faster than HyperFrames on twelve 2D clips. Needs Apple Silicon or a recent NVIDIA/AMD GPU with Vulkan ray queries (an RTX 40-series laptop qualifies); optional paid vork cloud. Best use: code-built trailer shots and VFX b-roll, not in-game rendering. Example assets keep their own licences.",
+   "tags": [
+    "rust",
+    "renderer",
+    "vfx",
+    "motion-graphics",
+    "agent-native",
+    "trailers"
+   ],
+   "license": "MIT OR Apache-2.0 (example assets separate)",
+   "stars": 2763,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
    "verified": true,
-   "asOf": "2026-11-14",
+   "asOf": "2026-12-21",
    "source": "research 2026-11-14: vork",
    "extra": {
     "pushedAt": "2026-12-19",
@@ -8777,6 +8786,187 @@
    "verified": false,
    "asOf": "2026-12-21",
    "source": "research 2026-12-21: patch.gg Sierra Water"
+  },
+  {
+   "id": "tool-fyrox",
+   "name": "Fyrox",
+   "kind": "repo",
+   "category": "game-dev",
+   "url": "https://github.com/FyroxEngine/Fyrox",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT Rust 2D/3D game engine with a scene editor, skeletal animation and lighting tools; mature (since 2019). Only relevant if a project chooses Rust; Godot stays the default for our games.",
+   "tags": [
+    "rust",
+    "game-engine",
+    "editor"
+   ],
+   "license": "MIT",
+   "stars": 9800,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: pure-Rust 3D/VFX repos post"
+  },
+  {
+   "id": "tool-rust-gpu",
+   "name": "Rust-GPU",
+   "kind": "repo",
+   "category": "game-dev",
+   "url": "https://github.com/Rust-GPU/rust-gpu",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 compiler for writing GPU shaders in Rust (SPIR-V). Still marked work-in-progress by its authors; specialist tool for Rust/Vulkan projects.",
+   "tags": [
+    "rust",
+    "shaders",
+    "spirv",
+    "gpu"
+   ],
+   "license": "Apache-2.0",
+   "stars": 3485,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: pure-Rust 3D/VFX repos post"
+  },
+  {
+   "id": "tool-avian-bevy-physics",
+   "name": "Avian (Bevy physics)",
+   "kind": "repo",
+   "category": "game-dev",
+   "url": "https://github.com/avianphysics/avian",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 ECS-native 2D/3D physics for Bevy. Only useful inside a Bevy project; Rapier is the engine-agnostic choice.",
+   "tags": [
+    "rust",
+    "physics",
+    "bevy",
+    "ecs"
+   ],
+   "license": "Apache-2.0",
+   "stars": 3344,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: pure-Rust 3D/VFX repos post"
+  },
+  {
+   "id": "tool-salva-fluid-simulation",
+   "name": "Salva (fluid simulation)",
+   "kind": "repo",
+   "category": "game-dev",
+   "url": "https://github.com/dimforge/salva",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 2D/3D particle fluid simulation in Rust that pairs with Rapier. Small and slow-moving; a research building block, not a ready VFX tool.",
+   "tags": [
+    "rust",
+    "fluids",
+    "sph",
+    "simulation"
+   ],
+   "license": "Apache-2.0",
+   "stars": 722,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: pure-Rust 3D/VFX repos post"
+  },
+  {
+   "id": "tool-splashsurf",
+   "name": "splashsurf",
+   "kind": "repo",
+   "category": "3d",
+   "url": "https://github.com/InteractiveComputerGraphics/splashsurf",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT Rust CLI and library that turns SPH fluid particles into clean surface meshes for rendering. Useful only in a particle-fluid VFX pipeline (with SPlisHSPlasH or Salva).",
+   "tags": [
+    "rust",
+    "fluids",
+    "meshing",
+    "vfx"
+   ],
+   "license": "MIT",
+   "stars": 322,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: pure-Rust 3D/VFX repos post"
+  },
+  {
+   "id": "tool-openvdb",
+   "name": "OpenVDB",
+   "kind": "repo",
+   "category": "3d",
+   "url": "https://github.com/AcademySoftwareFoundation/openvdb",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 Academy Software Foundation sparse volume format and tools behind studio smoke, fire and clouds; Blender already reads and writes VDB, so you use it through Blender rather than directly.",
+   "tags": [
+    "vfx",
+    "volumes",
+    "smoke",
+    "industry-standard"
+   ],
+   "license": "Apache-2.0",
+   "stars": 3606,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: pure-Rust 3D/VFX repos post"
+  },
+  {
+   "id": "tool-splishsplash",
+   "name": "SPlisHSPlasH",
+   "kind": "repo",
+   "category": "3d",
+   "url": "https://github.com/InteractiveComputerGraphics/SPlisHSPlasH",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT C++ library for physically based SPH fluid simulation with many solver options; a research-grade tool, not an artist workflow.",
+   "tags": [
+    "fluids",
+    "sph",
+    "simulation",
+    "research"
+   ],
+   "license": "MIT",
+   "stars": 1997,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: pure-Rust 3D/VFX repos post"
   }
  ]
 }

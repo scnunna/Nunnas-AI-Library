@@ -9787,6 +9787,32 @@
     "pushedAt": "2026-10-07",
     "checkedAt": "2026-12-21"
    }
+  },
+  {
+   "id": "content-blender-flip-fluids",
+   "name": "Blender FLIP Fluids",
+   "kind": "repo",
+   "category": "3d",
+   "url": "https://github.com/rlguy/Blender-FLIP-Fluids",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "GPL-3.0 Blender add-on for high-quality liquid simulation (splashes, whitewater, foam). The source is free on GitHub; the ready-built add-on with support is sold on Superhive (Blender Market). Good for trailer and cinematic water shots rendered in Blender; heavy CPU sims, so not for real-time games.",
+   "tags": [
+    "blender",
+    "fluids",
+    "vfx",
+    "liquid"
+   ],
+   "license": "GPL-3.0",
+   "stars": 2011,
+   "cost": "freemium",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-21",
+   "source": "research 2026-12-21: pure-Rust 3D/VFX repos post"
   }
  ]
 }

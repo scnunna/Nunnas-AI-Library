@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 369]
+    content-tools[AI content-creation tools · 370]
       godot-addons · 50
         Phantom Camera
         LimboAI
@@ -125,7 +125,7 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 338]
+    agent-tools[Agent tools & frameworks · 345]
       security-monitoring · 13
         CrowdSec
       robotics · 13
@@ -143,6 +143,7 @@ mindmap
         repomix
         beads
       animation · 9
+      game-dev · 9
       audio · 9
         Oboe Android low-latency audio
       build-workflow · 8
@@ -159,11 +160,6 @@ mindmap
         Freerouting
         kicad-jlcpcb-tools
       speech · 8
-      prompts-usage · 7
-        best-practice
-        codex-plugin-cc
-        claude-hud
-        rtk
     directories[Directories & registries · 29]
       programming · 5
         awesome-python
