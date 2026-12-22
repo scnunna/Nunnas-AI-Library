@@ -8388,21 +8388,24 @@
    "category": "robotics",
    "url": "https://github.com/BerkeleyAutomation/Berkeley-Agentic-Robotics-Toolkit",
    "description": "",
-   "verdict": "skip",
+   "verdict": "reference",
    "verdictNote": null,
-   "why": "New UC Berkeley lab repo with no licence file and no description yet, so you have no right to reuse it. Revisit when it is documented and licensed.",
+   "why": "Re-checked 2026-12-22 (was skip for no licence or docs): BART from UC Berkeley AUTOLab is now documented. It is a hub that a coding agent such as Claude Code sets up from one pasted prompt, linking modules for real-to-sim (RoboSimStudio: video to physics sim), code generation (Graph-as-Policy: prompt to a robot policy built from a graph of skills), self-improvement in simulation, data curation, agentic gripper design and benchmarking (VABAR). Headline demo: two real arms stacking cards, 48 of 50 (96%), 15 s per cycle. There is no licence at the repo root; each module carries its own licence (Apache-2.0 or MIT), and simulators, models and weights keep theirs. Beta and under construction. Needs Linux plus an NVIDIA GPU (Turing or newer, CUDA 13 driver), so not a Windows laptop. Best example yet of a Claude Code-driven robotics workflow; no current venture uses robotics.",
    "tags": [
     "robotics",
-    "research"
+    "agents",
+    "simulation",
+    "claude-code",
+    "berkeley"
    ],
-   "license": "none",
-   "stars": 181,
+   "license": "per module: Apache-2.0 or MIT (no root licence)",
+   "stars": 185,
    "cost": "free",
    "relevance": [
     "general"
    ],
-   "verified": false,
-   "asOf": "2026-12-19",
+   "verified": true,
+   "asOf": "2026-12-22",
    "source": "research 2026-12-19: robotics agent repos post",
    "extra": {
     "pushedAt": "2026-12-18",

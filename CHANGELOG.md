@@ -1293,3 +1293,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-00gamedevs-vfx-library-100-procedural-three-js-effects -> agent-tools
 - added tool-lygia-shader-library -> agent-tools
 - added skill-motion-skills-iart-56-motion-graphics-skills -> skills
+
+## 2026-12-22 — re-check 2026-12-22: Berkeley Agentic Robotics Toolkit
+- updated tool-berkeley-agentic-robotics-toolkit
