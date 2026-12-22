@@ -1322,3 +1322,17 @@ Every library change is logged here by `scripts/add.mjs`.
 - added skill-video-motion-craft -> skills
 - added content-motion-lab-berlinify -> content-tools
 - added content-escapement-claude-code-blender-short-film -> content-tools
+
+## 2026-12-22 — research 2026-12-23: 17 anime pipeline repos post
+- added content-tooncrafter -> content-tools
+- added content-animatediff -> content-tools
+- added content-tahoma2d -> content-tools
+- added content-controlnet -> content-tools
+- added content-style2paints -> content-tools
+- added content-ic-light -> content-tools
+- added content-liveportrait -> content-tools
+- added content-talking-head-anime-3 -> content-tools
+- added content-anime4k -> content-tools
+- added content-rife-frame-interpolation -> content-tools
+- added content-mmaudio -> content-tools
+- added content-style-bert-vits2 -> content-tools

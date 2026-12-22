@@ -5,14 +5,14 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 388]
+    content-tools[AI content-creation tools · 400]
       godot-addons · 50
         Phantom Camera
         LimboAI
         Dialogue Manager
         ProtonScatter
         Sky3D
-      media · 31
+      media · 43
         VoiceStudio
       game-engines · 30
         Godot Engine

@@ -10279,6 +10279,308 @@
    "verified": true,
    "asOf": "2026-12-22",
    "source": "research 2026-12-22: 8 code-video repos post"
+  },
+  {
+   "id": "content-tooncrafter",
+   "name": "ToonCrafter",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/Doubiiu/ToonCrafter",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Apache-2.0 code: give two keyframes (start and end drawings) plus a motion prompt and it generates the in-between cartoon frames (512x320). The best open answer to 'no keyframes, no in-betweens'. Research release ('not a commercial product'), quiet since March 2025; needs ~24 GB VRAM as shipped, ~10 GB with community optimisations (ComfyUI wrappers), so an 8 GB laptop card is borderline. The model card states no licence: confirm weights terms before commercial use.",
+   "tags": [
+    "anime",
+    "interpolation",
+    "keyframes",
+    "video-diffusion"
+   ],
+   "license": "Apache-2.0 (code); weights licence not stated",
+   "stars": 6157,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 17 anime pipeline repos post"
+  },
+  {
+   "id": "content-animatediff",
+   "name": "AnimateDiff",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/guoyww/AnimateDiff",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 motion module that turns Stable Diffusion 1.5/SDXL image models into short animations. Historic and unmaintained since mid-2024; use it through ComfyUI-AnimateDiff-Evolved (already listed) or newer video models (Wan 2.2, AniSora, FramePack).",
+   "tags": [
+    "animation",
+    "stable-diffusion",
+    "motion-module"
+   ],
+   "license": "Apache-2.0",
+   "stars": 12351,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 17 anime pipeline repos post"
+  },
+  {
+   "id": "content-tahoma2d",
+   "name": "Tahoma2D",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/tahoma2d/tahoma2d",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Free 2D animation app (fork of OpenToonz, the studio tool used on TV anime): frame-by-frame drawing, xsheet timing, onion skin, cut-out rigs, effects and camera; Windows, macOS and Linux. Modified BSD for its own files (third-party parts keep theirs), so commercial use is fine. The human-in-the-loop app for timing and cleaning AI-made frames.",
+   "tags": [
+    "2d-animation",
+    "opentoonz",
+    "frame-by-frame",
+    "no-code"
+   ],
+   "license": "Modified BSD (third-party parts separate)",
+   "stars": 735,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 17 anime pipeline repos post"
+  },
+  {
+   "id": "content-controlnet",
+   "name": "ControlNet",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/lllyasviel/ControlNet",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 method for steering image generation with poses, edges, depth or line art, the basis of 'keep the character in this pose'. The original repo is from 2023-24; use the ControlNet nodes and newer union models built into ComfyUI and Flux tooling.",
+   "tags": [
+    "controlnet",
+    "pose",
+    "image-generation"
+   ],
+   "license": "Apache-2.0",
+   "stars": 34206,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 17 anime pipeline repos post"
+  },
+  {
+   "id": "content-style2paints",
+   "name": "Style2Paints",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/lllyasviel/style2paints",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 line-art colourisation research by the ControlNet author; inactive since 2023 and superseded by ControlNet line-art models and AniDoc-style reference colouring.",
+   "tags": [
+    "colorization",
+    "line-art",
+    "anime"
+   ],
+   "license": "Apache-2.0",
+   "stars": 18162,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 17 anime pipeline repos post"
+  },
+  {
+   "id": "content-ic-light",
+   "name": "IC-Light",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/lllyasviel/IC-Light",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Apache-2.0 relighting: change the lighting on a character or product image from a text prompt or a background, so a sprite or key art matches the scene's light (moonlight, rim light, sunset). Runs in ComfyUI and on modest GPUs. Useful for covers and key art; check each model variant's notes before commercial use.",
+   "tags": [
+    "relighting",
+    "key-art",
+    "comfyui"
+   ],
+   "license": "Apache-2.0",
+   "stars": 8615,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 17 anime pipeline repos post"
+  },
+  {
+   "id": "content-liveportrait",
+   "name": "LivePortrait",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/KlingAIResearch/LivePortrait",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT code from Kling: animates a face from one image using a driving video (expressions, head motion), works on anime faces too, and is fast. Licence trap: it depends on InsightFace face-detection models, which are for non-commercial research only, so commercial videos need a replacement detector or a commercial InsightFace licence.",
+   "tags": [
+    "face-animation",
+    "portrait",
+    "licence-trap"
+   ],
+   "license": "MIT (code); InsightFace models non-commercial",
+   "stars": 19853,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 17 anime pipeline repos post"
+  },
+  {
+   "id": "content-talking-head-anime-3",
+   "name": "Talking Head Anime 3",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/pkhungurn/talking-head-anime-3-demo",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT code; one anime character image is posed and made to talk (eyes, mouth, head) live or from a script. The model weights are CC BY 4.0, so commercial use is allowed with credit. Inactive since 2023; the engine under EasyVtuber. Mesh Avatar Studio is the easier path today.",
+   "tags": [
+    "talking-head",
+    "anime",
+    "avatar"
+   ],
+   "license": "MIT (code), CC BY 4.0 (weights)",
+   "stars": 1056,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 17 anime pipeline repos post"
+  },
+  {
+   "id": "content-anime4k",
+   "name": "Anime4K",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/bloc97/Anime4K",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT real-time anime upscaling and denoising shaders (GLSL, used in mpv and Video2X). Good for playback or quick upscales; finished project, unchanged since 2024.",
+   "tags": [
+    "upscaling",
+    "shaders",
+    "anime"
+   ],
+   "license": "MIT",
+   "stars": 21902,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 17 anime pipeline repos post"
+  },
+  {
+   "id": "content-rife-frame-interpolation",
+   "name": "RIFE (frame interpolation)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/hzwer/ECCV2022-RIFE",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT real-time frame interpolation: adds in-between frames to smooth motion (e.g. 12 to 24 or 60 fps) and is built into ComfyUI-Frame-Interpolation and Video2X. Use sparingly on anime: interpolating held drawings makes them look floaty; good for camera moves and effects.",
+   "tags": [
+    "interpolation",
+    "frame-rate",
+    "smoothing"
+   ],
+   "license": "MIT",
+   "stars": 5808,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 17 anime pipeline repos post"
+  },
+  {
+   "id": "content-mmaudio",
+   "name": "MMAudio",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/hkchengrex/MMAudio",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Generates sound effects that match a video's action (footsteps, hits, whooshes) from the video plus an optional prompt. Licence trap: the code is MIT, but the checkpoints are CC BY-NC 4.0 (non-commercial), so it cannot be used for monetised videos or games. Use for internal tests; for shipped work use our own SFX tools or CC0 libraries.",
+   "tags": [
+    "sfx",
+    "video-to-audio",
+    "licence-trap"
+   ],
+   "license": "MIT (code); CC BY-NC 4.0 (weights)",
+   "stars": 2450,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 17 anime pipeline repos post"
+  },
+  {
+   "id": "content-style-bert-vits2",
+   "name": "Style-Bert-VITS2",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/litagin02/Style-Bert-VITS2",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "AGPL-3.0 Japanese text-to-speech with style and emotion control (fine-tunable voices for anime acting). AGPL applies if hosted; the default voice models have their own terms-of-use document; Japanese-first. Only relevant for Japanese-language voice work; CosyVoice and VoiceStudio cover English and multilingual voices.",
+   "tags": [
+    "tts",
+    "japanese",
+    "voice-acting"
+   ],
+   "license": "AGPL-3.0 (default voice models have own terms)",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 17 anime pipeline repos post"
   }
  ]
 }
