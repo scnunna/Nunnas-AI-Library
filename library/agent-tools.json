@@ -9023,6 +9023,58 @@
    "verified": true,
    "asOf": "2026-12-21",
    "source": "research 2026-12-21: motion-studio repos post + 00GameDevs VFX"
+  },
+  {
+   "id": "tool-three-vrm",
+   "name": "three-vrm",
+   "kind": "repo",
+   "category": "game-dev",
+   "url": "https://github.com/pixiv/three-vrm",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT pixiv library to load VRM 3D anime avatars in Three.js (expressions, look-at, spring bones). Useful if a web game or page shows a VRM character; each VRM model has its own usage licence embedded.",
+   "tags": [
+    "threejs",
+    "vrm",
+    "avatar",
+    "3d"
+   ],
+   "license": "MIT",
+   "stars": 2387,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "tool-open-llm-vtuber",
+   "name": "Open-LLM-VTuber",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/Open-LLM-VTuber/Open-LLM-VTuber",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT: a talking Live2D character you speak to hands-free (voice interruption, local or cloud LLM, ASR and TTS, desktop pet mode). Interesting for a voice front-end on an assistant; Live2D sample models and Cubism SDK carry their own terms, and the main repo has been quiet since May 2026.",
+   "tags": [
+    "vtuber",
+    "voice-assistant",
+    "live2d",
+    "llm"
+   ],
+   "license": "MIT (Live2D models/SDK separate)",
+   "stars": 15389,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
   }
  ]
 }

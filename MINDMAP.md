@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 371]
+    content-tools[AI content-creation tools · 384]
       godot-addons · 50
         Phantom Camera
         LimboAI
@@ -15,6 +15,8 @@ mindmap
       game-engines · 30
         Godot Engine
         Jolt Physics
+      media · 27
+        VoiceStudio
       asset-3d-models · 26
         BlenderKit now Blendkit
         Kenney
@@ -36,8 +38,6 @@ mindmap
       video-gen · 19
         Wan2GP WanGP
         Wan 2.2 TI2V-5B / A14B GGUF
-      media · 14
-        VoiceStudio
       asset-vfx · 14
         Pixabay Videos incl. VFX/overlay clips
         Pexels Videos
@@ -125,17 +125,17 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 347]
+    agent-tools[Agent tools & frameworks · 349]
       security-monitoring · 13
         CrowdSec
       robotics · 13
+      game-dev · 12
       tools · 11
         firecrawl
         context7
         github-mcp
         playwright-mcp
         serena
-      game-dev · 11
       agent-framework · 10
       hardware · 10
       context · 9

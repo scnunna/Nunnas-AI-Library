@@ -9840,6 +9840,341 @@
    "verified": true,
    "asOf": "2026-12-21",
    "source": "research 2026-12-21: anime style prompts thread"
+  },
+  {
+   "id": "content-claude-animation-base",
+   "name": "Claude Animation Base",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT starter kit for animating a hand-painted cartoon with Claude in p5.js + p5.brush: Claude reads ANIMATION_GUIDE.md, storyboards, builds shot by shot, checks its own contact sheets and renders out/video.mp4 (Node, Chrome, ffmpeg). The guide and workflow are the valuable part. The bundled character is Clawd, Anthropic's mascot: build your own characters from the kit and never publish Clawd in our videos. Watercolour fills are slow without a GPU. Last updated Sept 2026.",
+   "tags": [
+    "animation",
+    "p5js",
+    "claude-code",
+    "2d",
+    "cartoon"
+   ],
+   "license": "MIT (bundled character is Anthropic's mascot)",
+   "stars": 3752,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-p5-js",
+   "name": "p5.js",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/processing/p5.js",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "LGPL-2.1 creative-coding library for drawing and animation in the browser; the base of Claude Animation Base. Fine to use in web pages and videos (LGPL is about modifying the library itself).",
+   "tags": [
+    "creative-coding",
+    "canvas",
+    "animation"
+   ],
+   "license": "LGPL-2.1",
+   "stars": 24577,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-anidoc-sketch-colouring",
+   "name": "AniDoc (sketch colouring)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/robbyant-research/AniDoc",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 CVPR 2025 research code that colours line-art sketches from a reference character so the hero stays on model. Research quality, not updated since April 2025; check the model weights' terms before commercial use.",
+   "tags": [
+    "anime",
+    "colorization",
+    "research"
+   ],
+   "license": "Apache-2.0 (code)",
+   "stars": 585,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-see-through-anime-layer-decomposition",
+   "name": "See-through (anime layer decomposition)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/shitagaki-lab/see-through",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Apache-2.0 SIGGRAPH 2026 code that splits one anime illustration into up to ~23 inpainted, semantic layers (hair, eyes, mouth, body parts) with depth, ready for 2.5D rigging (Live2D, Inochi2D, Mesh Avatar Studio). Free online demos (Hugging Face ZeroGPU, 1-2 per day; ModelScope). Models are SDXL-based fine-tunes hosted on Hugging Face: check each model card's licence before commercial use, and expect it to need more than an 8 GB GPU locally (use the demo first).",
+   "tags": [
+    "anime",
+    "layers",
+    "psd",
+    "live2d",
+    "2.5d"
+   ],
+   "license": "Apache-2.0 (code); model weights per card",
+   "stars": 6357,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-mesh-avatar-studio",
+   "name": "Mesh Avatar Studio",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/shinshin86/mesh-avatar-studio",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT: turn one illustration into an animated 2D mesh avatar that blinks, talks, turns its head, breathes and sways its hair. A coding agent prepares the avatar by following skills/create-avatar/SKILL.md, then you fine-tune it in a local editor with live preview; a browser Player drives it with your face and voice. Node 22.17+. The easiest 'drawing to talking character' path in this list; good for a channel host or an assistant avatar.",
+   "tags": [
+    "avatar",
+    "2d",
+    "lip-sync",
+    "agent-skill",
+    "vtuber"
+   ],
+   "license": "MIT",
+   "stars": 2736,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-langcore-live2d-studio",
+   "name": "LangCore Live2D Studio",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "AGPL-3.0 WebGL2 workbench for Live2D-style characters: poses, outfits, expressions and local face capture in the browser. Very new (created Dec 9 2026), Chinese-first; AGPL means any hosted version must publish its source, and Live2D Cubism models carry their own licence.",
+   "tags": [
+    "live2d",
+    "webgl",
+    "face-capture"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 3884,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-inochi2d",
+   "name": "Inochi2D",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/Inochi2D/inochi2d",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "BSD-2-Clause open alternative to Live2D for rigging 2D puppets that move live (SDK plus Inochi Creator and Session apps). The licence-clean choice if we ever rig 2D characters for streams or games.",
+   "tags": [
+    "2d-rigging",
+    "puppet",
+    "vtuber",
+    "open-standard"
+   ],
+   "license": "BSD-2-Clause",
+   "stars": 1919,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-kalidokit",
+   "name": "Kalidokit",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/yeemachine/kalidokit",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT: turns MediaPipe face, eye, pose and hand tracking into rig values for Live2D or VRM, so a webcam drives a character. Stable but inactive (last push Aug 2025).",
+   "tags": [
+    "mocap",
+    "webcam",
+    "mediapipe",
+    "vtuber"
+   ],
+   "license": "MIT",
+   "stars": 5743,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-easyvtuber",
+   "name": "EasyVtuber",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/yuyuyzl/EasyVtuber",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT wrapper (Windows) around Talking Head Anime 3/4: one picture in, a VTuber that follows your head and face. The code is MIT but it downloads the THA model weights from the original author: check that model licence before commercial streaming. Mesh Avatar Studio is the simpler, cleaner path.",
+   "tags": [
+    "vtuber",
+    "talking-head",
+    "face-tracking"
+   ],
+   "license": "MIT (code); THA model weights separate",
+   "stars": 3104,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-anisora-index-anisora",
+   "name": "AniSora (Index-anisora)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/bilibili/Index-anisora",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Bilibili's anime image-to-video model: one still in, a moving anime shot out. Weights V2/V3 are Apache-2.0 (from Aug 2025); V3.2 builds on Wan 2.2 with 8-step inference, and a 12 GB VRAM build of V3.1 exists. An 8 GB laptop card is likely below the comfortable range (test the 12 GB build with offloading, or a cloud GPU). Best open model for anime motion; pairs with the anime style prompt blocks.",
+   "tags": [
+    "anime",
+    "image-to-video",
+    "wan2.2",
+    "video-model"
+   ],
+   "license": "Apache-2.0 (V2/V3 weights)",
+   "stars": 2566,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-framepack",
+   "name": "FramePack",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/lllyasviel/FramePack",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Apache-2.0 image-to-video method that makes long shots (up to minutes) from one image with about 6 GB of VRAM, so it fits an 8 GB laptop GPU; by the ControlNet author. Quiet since Oct 2025 but widely used, including ComfyUI wrappers.",
+   "tags": [
+    "image-to-video",
+    "low-vram",
+    "long-video"
+   ],
+   "license": "Apache-2.0",
+   "stars": 17525,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-layerdiffuse-forge",
+   "name": "LayerDiffuse (Forge)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/lllyasviel/sd-forge-layerdiffuse",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Apache-2.0 transparent-background image generation (characters and effects with alpha) for SD WebUI Forge. Marked WIP and unmaintained since Aug 2024; ComfyUI ports exist, and See-through covers layered anime art better.",
+   "tags": [
+    "transparency",
+    "sdxl",
+    "layers"
+   ],
+   "license": "Apache-2.0",
+   "stars": 4099,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-video2x",
+   "name": "Video2X",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/k4yt3x/video2x",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "AGPL-3.0 local video upscaling (Real-ESRGAN, Real-CUGAN, Anime4K) and frame interpolation (RIFE), GUI on Windows. Fine for upscaling our own clips locally (AGPL only bites if we host it as a service). Upscaled detail is invented, so keep real gameplay at native resolution.",
+   "tags": [
+    "upscaling",
+    "interpolation",
+    "anime4k",
+    "rife"
+   ],
+   "license": "AGPL-3.0",
+   "stars": 23217,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 20-repo anime studio post"
   }
  ]
 }

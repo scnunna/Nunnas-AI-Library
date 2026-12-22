@@ -1296,3 +1296,20 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-22 — re-check 2026-12-22: Berkeley Agentic Robotics Toolkit
 - updated tool-berkeley-agentic-robotics-toolkit
+
+## 2026-12-22 — research 2026-12-22: 20-repo anime studio post
+- added content-claude-animation-base -> content-tools
+- added content-p5-js -> content-tools
+- added content-anidoc-sketch-colouring -> content-tools
+- added content-see-through-anime-layer-decomposition -> content-tools
+- added content-mesh-avatar-studio -> content-tools
+- added content-langcore-live2d-studio -> content-tools
+- added content-inochi2d -> content-tools
+- added tool-three-vrm -> agent-tools
+- added content-kalidokit -> content-tools
+- added content-easyvtuber -> content-tools
+- added tool-open-llm-vtuber -> agent-tools
+- added content-anisora-index-anisora -> content-tools
+- added content-framepack -> content-tools
+- added content-layerdiffuse-forge -> content-tools
+- added content-video2x -> content-tools
