@@ -125,10 +125,13 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 350]
+    agent-tools[Agent tools & frameworks · 359]
       game-dev · 13
       security-monitoring · 13
         CrowdSec
+      design · 13
+        Excalidraw
+        svg-spinners
       robotics · 13
       tools · 11
         firecrawl
@@ -159,7 +162,6 @@ mindmap
       electronics · 8
         Freerouting
         kicad-jlcpcb-tools
-      speech · 8
     directories[Directories & registries · 29]
       programming · 5
         awesome-python

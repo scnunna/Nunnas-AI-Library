@@ -1,6 +1,6 @@
 # Nunna's AI Library
 
-> Curated catalog of public APIs, MCP servers, Claude skills, agent frameworks and AI content tools. Every curated entry has a verdict (adopt | have | trial | assess | reference | skip) and a one-line why. Version 2026.12.22+d727267d08cf, 3119 items, updated 2026-12-22.
+> Curated catalog of public APIs, MCP servers, Claude skills, agent frameworks and AI content tools. Every curated entry has a verdict (adopt | have | trial | assess | reference | skip) and a one-line why. Version 2026.12.22+3191903b40df, 3128 items, updated 2026-12-22.
 
 How to use this repo as an AI assistant:
 - Before recommending or researching a tool, look it up here first (MCP tool `why`, or search dist/library.json).
@@ -22,7 +22,7 @@ How to use this repo as an AI assistant:
 - content-tools: AI content-creation tools (400) — Video/image/voice/music/caption/publishing tools for Nunna's Content Engine.
 - mcp-servers: MCP servers (44) — Model Context Protocol servers worth connecting to Claude.
 - skills: Agent skills & plugins (107) — Claude/agent skills, plugins and marketplaces, with verdicts.
-- agent-tools: Agent tools & frameworks (350) — Agent frameworks, coding-agent tooling, memory layers, observability, local LLM runners.
+- agent-tools: Agent tools & frameworks (359) — Agent frameworks, coding-agent tooling, memory layers, observability, local LLM runners.
 - directories: Directories & registries (29) — Where to discover more: MCP registries, awesome-lists, skill and plugin marketplaces.
 - web-tools: Web research tools (68) — Research/scrape/archive tools with keep/avoid verdicts.
 - design-resources: Design resources (40) — Template libraries, UI kits and design references.
@@ -210,6 +210,7 @@ How to use this repo as an AI assistant:
 - kicad-jlcpcb-tools [agent-tools/electronics] https://github.com/Bouni/kicad-jlcpcb-tools
 - CrowdSec [agent-tools/security-monitoring] https://github.com/crowdsecurity/crowdsec
 - Excalidraw [agent-tools/design] https://github.com/excalidraw/excalidraw
+- svg-spinners [agent-tools/design] https://github.com/n3r4zzurr0/svg-spinners
 - awesome-claude-code [directories/claude-skill] https://github.com/hesreallyhim/awesome-claude-code
 - MCP Registry [directories/registry] https://github.com/modelcontextprotocol/registry
 - punkpeye/awesome-mcp-servers [directories/mcp-list] https://github.com/punkpeye/awesome-mcp-servers

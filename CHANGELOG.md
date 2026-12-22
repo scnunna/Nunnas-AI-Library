@@ -1339,3 +1339,14 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-22 — research 2026-12-23: Eteru VFX
 - added tool-eteru-three-js-vfx-studio -> agent-tools
+
+## 2026-12-22 — research 2026-12-23: 9 design repos post
+- added tool-affectui-ui-for-ai-agents -> agent-tools
+- added tool-svg-spinners -> agent-tools
+- added tool-react-loading-skeleton -> agent-tools
+- added tool-loaders-css -> agent-tools
+- added tool-ldrs-uiball-loaders -> agent-tools
+- added tool-spinkit -> agent-tools
+- added tool-react-spinners -> agent-tools
+- added tool-css-loaders -> agent-tools
+- added tool-svg-loaders -> agent-tools

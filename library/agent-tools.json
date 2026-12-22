@@ -9103,6 +9103,228 @@
    "verified": true,
    "asOf": "2026-12-22",
    "source": "research 2026-12-23: Eteru VFX"
+  },
+  {
+   "id": "tool-affectui-ui-for-ai-agents",
+   "name": "affectUI (UI for AI agents)",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/flohoeller/affectui",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT React component library for what agents do: agent trees (who started whom), tool-call cards, trace waterfalls (time and cost per step), handoffs, approvals and context, plus general app parts (inputs, menus, charts). Directly useful for agent dashboards and approval screens (agent runs, tool calls, owner approvals). Some showcased components are affectUI Pro (paid) and not in the repo; use only the open ones.",
+   "tags": [
+    "react",
+    "agent-ui",
+    "traces",
+    "approvals",
+    "components"
+   ],
+   "license": "MIT (Pro components paid, not in repo)",
+   "stars": 2107,
+   "cost": "freemium",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 9 design repos post"
+  },
+  {
+   "id": "tool-svg-spinners",
+   "name": "svg-spinners",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/n3r4zzurr0/svg-spinners",
+   "description": "",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "MIT set of tiny 24x24 SVG spinners (CSS and SMIL), copy-paste with no library. The lightest option for loading states in any site or web game; finished project.",
+   "tags": [
+    "loaders",
+    "svg",
+    "spinners"
+   ],
+   "license": "MIT",
+   "stars": 7047,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 9 design repos post"
+  },
+  {
+   "id": "tool-react-loading-skeleton",
+   "name": "react-loading-skeleton",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/dvtng/react-loading-skeleton",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT skeleton screens for React that size themselves to the content they replace, so pages feel faster while data loads (lists, cards, dashboards). Mature and maintained.",
+   "tags": [
+    "react",
+    "skeleton",
+    "loading"
+   ],
+   "license": "MIT",
+   "stars": 4219,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 9 design repos post"
+  },
+  {
+   "id": "tool-loaders-css",
+   "name": "loaders.css",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/ConnorAtherton/loaders.css",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Pure-CSS loading animations. No LICENSE file on GitHub (package.json says MIT); inactive since 2023. svg-spinners or ldrs cover this.",
+   "tags": [
+    "loaders",
+    "css"
+   ],
+   "license": "MIT (package.json only)",
+   "stars": 10213,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 9 design repos post"
+  },
+  {
+   "id": "tool-ldrs-uiball-loaders",
+   "name": "ldrs (uiball loaders)",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/GriffinJohnston/ldrs",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT modern, minimal loaders as web components (CSS/SVG) that work in any framework, with a picker at uiball.com/ldrs. The best-looking maintained loader set in this list.",
+   "tags": [
+    "loaders",
+    "web-components",
+    "svg"
+   ],
+   "license": "MIT",
+   "stars": 2246,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 9 design repos post"
+  },
+  {
+   "id": "tool-spinkit",
+   "name": "SpinKit",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/tobiasahlin/SpinKit",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT classic pure-CSS loading indicators; unchanged since 2020 but still fine to copy.",
+   "tags": [
+    "loaders",
+    "css"
+   ],
+   "license": "MIT",
+   "stars": 19307,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 9 design repos post"
+  },
+  {
+   "id": "tool-react-spinners",
+   "name": "react-spinners",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/davidhu2000/react-spinners",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT React spinner components, maintained. Only worth it inside a React app that wants props-driven spinners; svg-spinners needs no dependency.",
+   "tags": [
+    "react",
+    "loaders"
+   ],
+   "license": "MIT",
+   "stars": 3360,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 9 design repos post"
+  },
+  {
+   "id": "tool-css-loaders",
+   "name": "css-loaders",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/lukehaas/css-loaders",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT single-element CSS loaders; small and stable.",
+   "tags": [
+    "loaders",
+    "css"
+   ],
+   "license": "MIT",
+   "stars": 7048,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 9 design repos post"
+  },
+  {
+   "id": "tool-svg-loaders",
+   "name": "SVG-Loaders",
+   "kind": "repo",
+   "category": "design",
+   "url": "https://github.com/SamHerbert/SVG-Loaders",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT pure-SVG loading icons and small animations; stable since 2025.",
+   "tags": [
+    "loaders",
+    "svg"
+   ],
+   "license": "MIT",
+   "stars": 7035,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: 9 design repos post"
   }
  ]
 }
