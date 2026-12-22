@@ -125,11 +125,11 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 349]
+    agent-tools[Agent tools & frameworks · 350]
+      game-dev · 13
       security-monitoring · 13
         CrowdSec
       robotics · 13
-      game-dev · 12
       tools · 11
         firecrawl
         context7

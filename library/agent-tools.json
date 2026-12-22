@@ -9075,6 +9075,34 @@
    "verified": false,
    "asOf": "2026-12-22",
    "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "tool-eteru-three-js-vfx-studio",
+   "name": "Eteru Three.js VFX studio",
+   "kind": "repo",
+   "category": "game-dev",
+   "url": "https://github.com/SunneV/Eteru-ThreeJS-VFX",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Apache-2.0 browser VFX studio for Three.js / WebGL 2 with ~4,900 procedural presets (spells, attacks, minis, volumetric atlas, surface reactions, combat duels) and seeds to replay a variation. Exports live 3D modules, shader atlases, images or video, so it serves both game VFX and trailer/cover art; live demo at sunnev.github.io/Eteru-ThreeJS-VFX, plus a small mobile survival game built from it, 16 UI languages. Very new (created 2026-12-17, 213 stars) and updated daily, so pin a version. Bigger and more editable than the 00GameDevs VFX library; run bright effects through the trailer comfort check.",
+   "tags": [
+    "threejs",
+    "vfx",
+    "procedural",
+    "shaders",
+    "webgl2",
+    "presets"
+   ],
+   "license": "Apache-2.0",
+   "stars": 213,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-23: Eteru VFX"
   }
  ]
 }

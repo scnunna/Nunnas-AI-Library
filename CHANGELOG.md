@@ -1336,3 +1336,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added content-rife-frame-interpolation -> content-tools
 - added content-mmaudio -> content-tools
 - added content-style-bert-vits2 -> content-tools
+
+## 2026-12-22 — research 2026-12-23: Eteru VFX
+- added tool-eteru-three-js-vfx-studio -> agent-tools
