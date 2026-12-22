@@ -10175,6 +10175,110 @@
    "verified": false,
    "asOf": "2026-12-22",
    "source": "research 2026-12-22: 20-repo anime studio post"
+  },
+  {
+   "id": "content-cinecode-films-made-with-code",
+   "name": "CineCode (films made with code)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/sarpstar/cinecode",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT agent workflow (best in Claude Code) for short films, 10+ minute YouTube documentaries, ads, social explainers and music videos where every frame is built in code: the agent pitches ideas seeded from a random real-world subject and checks them against your past films so it does not repeat itself, writes sourced scripts, builds the look (3D, 2D, paint, ink, paper, clay, pixel), designs sound, cuts to measured beats and masters to -14 LUFS. Main README is Turkish (Turkish and English narration voices). Directly addresses our 'generic, repetitive story' problem; test one Short.",
+   "tags": [
+    "code-video",
+    "claude-code",
+    "storytelling",
+    "threejs",
+    "documentary"
+   ],
+   "license": "MIT",
+   "stars": 3577,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 8 code-video repos post"
+  },
+  {
+   "id": "content-marketing-videos-sub-level",
+   "name": "marketing-videos (sub-level)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/sub-level/marketing-videos",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT Remotion scaffold + Claude Code skills for launch films: composition grammar, deriving motion from a reference film, a real 3D device on screen, sound design, plus documented gotchas and case studies. Its AI-footage step uses Higgsfield (paid, via MCP) and its music came from Epidemic Sound (paid); Remotion needs a company licence above its free tier. Learn the method, swap in free local footage.",
+   "tags": [
+    "remotion",
+    "launch-video",
+    "skills"
+   ],
+   "license": "MIT (Remotion licence applies)",
+   "stars": 104,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 8 code-video repos post"
+  },
+  {
+   "id": "content-motion-lab-berlinify",
+   "name": "motion-lab (berlinify)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/berlinify/motion-lab",
+   "description": "",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "Three video-in-code pipelines (Remotion, Three.js + GSAP, Motion Canvas) sharing one package.json. No licence file, so no right to reuse; 47 stars, quiet since Oct 2026. Use as reading only.",
+   "tags": [
+    "remotion",
+    "motion-canvas",
+    "threejs"
+   ],
+   "license": "none",
+   "stars": 47,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 8 code-video repos post"
+  },
+  {
+   "id": "content-escapement-claude-code-blender-short-film",
+   "name": "ESCAPEMENT (Claude Code + Blender short film)",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/Leonxlnx/escapement",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT, full source of a 36 s cinematic car film made by Claude Code driving Blender 5.2 headless from Python on a laptop with an integrated GPU: every model, material, light and camera move is generated code (no downloaded assets). Worth studying for its production method: BRIEF.md bible + shotlist.json, five builder agents (one per act) plus a director agent that critiques, a global GPU lock (parallel EEVEE renders once crashed the laptop), an exposure checker scoring clipped highlights and lifted blacks on every still, and edit/grade/mix as code (numpy + ffmpeg). Maps closely onto an agent-run Blender asset pipeline.",
+   "tags": [
+    "blender",
+    "claude-code",
+    "short-film",
+    "procedural",
+    "pipeline"
+   ],
+   "license": "MIT",
+   "stars": 280,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": true,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 8 code-video repos post"
   }
  ]
 }

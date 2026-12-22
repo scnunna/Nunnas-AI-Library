@@ -5,18 +5,18 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 384]
+    content-tools[AI content-creation tools · 388]
       godot-addons · 50
         Phantom Camera
         LimboAI
         Dialogue Manager
         ProtonScatter
         Sky3D
+      media · 31
+        VoiceStudio
       game-engines · 30
         Godot Engine
         Jolt Physics
-      media · 27
-        VoiceStudio
       asset-3d-models · 26
         BlenderKit now Blendkit
         Kenney
@@ -94,7 +94,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 104]
+    skills[Agent skills & plugins · 107]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
@@ -104,6 +104,7 @@ mindmap
         napkin
         tech-debt-audit
         Cloudflare security-audit skill
+      media · 8
       web-design · 6
       electronics · 6
       research · 5
@@ -113,7 +114,6 @@ mindmap
         scroll-world
       marketing · 5
         marketingskills Corey Haines
-      media · 5
       grow-ship · 4
         claude-seo
         video-shotcraft

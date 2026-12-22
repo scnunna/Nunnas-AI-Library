@@ -1313,3 +1313,12 @@ Every library change is logged here by `scripts/add.mjs`.
 - added content-framepack -> content-tools
 - added content-layerdiffuse-forge -> content-tools
 - added content-video2x -> content-tools
+
+## 2026-12-22 — research 2026-12-22: 8 code-video repos post
+- added content-cinecode-films-made-with-code -> content-tools
+- added skill-every-frame-is-code-agent-skill -> skills
+- added content-marketing-videos-sub-level -> content-tools
+- added skill-cinematic-video-skill-mylxsw -> skills
+- added skill-video-motion-craft -> skills
+- added content-motion-lab-berlinify -> content-tools
+- added content-escapement-claude-code-blender-short-film -> content-tools

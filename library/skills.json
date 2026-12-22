@@ -2738,6 +2738,82 @@
    "verified": true,
    "asOf": "2026-12-21",
    "source": "research 2026-12-21: motion-studio repos post + 00GameDevs VFX"
+  },
+  {
+   "id": "skill-every-frame-is-code-agent-skill",
+   "name": "every-frame-is-code (agent skill)",
+   "kind": "skill",
+   "category": "media",
+   "url": "https://github.com/kiselas/every-frame-is-code",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "MIT agent skill for Claude Code / Codex / ChatGPT that makes motion graphics, 3D scenes and particle effects where every frame is Canvas, WebGL, Three.js or GLSL code, exported to MP4. Small (150 stars); overlaps HyperFrames and CineCode.",
+   "tags": [
+    "code-video",
+    "webgl",
+    "glsl",
+    "skill"
+   ],
+   "license": "MIT",
+   "stars": 150,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 8 code-video repos post"
+  },
+  {
+   "id": "skill-cinematic-video-skill-mylxsw",
+   "name": "cinematic-video-skill (mylxsw)",
+   "kind": "skill",
+   "category": "media",
+   "url": "https://github.com/mylxsw/cinematic-video-skill",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT Claude Code skill: a one-line brief becomes a fact-checked, documentary-style motion-graphics film in Remotion with music. One commit (Sept 2026); Remotion licence applies.",
+   "tags": [
+    "remotion",
+    "documentary",
+    "skill"
+   ],
+   "license": "MIT",
+   "stars": 60,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 8 code-video repos post"
+  },
+  {
+   "id": "skill-video-motion-craft",
+   "name": "video-motion-craft",
+   "kind": "skill",
+   "category": "media",
+   "url": "https://github.com/vibegameengine/video-motion-craft",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT Claude Code skill combining Remotion and FFmpeg for transitions, motion design, editing and rendering. One commit (Sept 2026), small; video-shotcraft (adopt) covers this better.",
+   "tags": [
+    "remotion",
+    "ffmpeg",
+    "skill"
+   ],
+   "license": "MIT",
+   "stars": 62,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-22",
+   "source": "research 2026-12-22: 8 code-video repos post"
   }
  ]
 }
