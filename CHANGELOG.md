@@ -1350,3 +1350,8 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-react-spinners -> agent-tools
 - added tool-css-loaders -> agent-tools
 - added tool-svg-loaders -> agent-tools
+
+## 2026-12-24 — research 2026-12-24: open anatomy models
+- added content-z-anatomy-human-model -> content-tools
+- added content-bodyparts3d-dbcls -> content-tools
+- added content-hra-3d-reference-organ-library-hubmap -> content-tools

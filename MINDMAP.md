@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 400]
+    content-tools[AI content-creation tools · 403]
       godot-addons · 50
         Phantom Camera
         LimboAI

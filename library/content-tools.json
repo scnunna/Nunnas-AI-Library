@@ -10581,6 +10581,78 @@
    "verified": false,
    "asOf": "2026-12-22",
    "source": "research 2026-12-23: 17 anime pipeline repos post"
+  },
+  {
+   "id": "content-z-anatomy-human-model",
+   "name": "Z-Anatomy (human model)",
+   "kind": "model",
+   "category": "3d-assets",
+   "url": "https://github.com/Z-Anatomy/Models-of-human-anatomy",
+   "description": "",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "Open layered male anatomy atlas in Blender: ~400 muscles, 298 ligaments, 32 joint capsules, fascia, bursae, tendons and 705 origin/insertion patches; no rig. Inner ear and kidney are NC; licence turns NC for 2027+ releases.",
+   "tags": [
+    "anatomy",
+    "blender",
+    "3d",
+    "medical"
+   ],
+   "license": "CC BY-SA 4.0 for content shared before 2027; CC BY-NC-SA 4.0 from 2027 (per Z-LICENSE)",
+   "stars": null,
+   "cost": "free",
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-12-24",
+   "source": "research 2026-12-24: open anatomy models"
+  },
+  {
+   "id": "content-bodyparts3d-dbcls",
+   "name": "BodyParts3D (DBCLS)",
+   "kind": "model",
+   "category": "3d-assets",
+   "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html",
+   "description": "",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "Adult male whole-body anatomy as ~2,200 OBJ parts with FMA ids (mm units); great skeleton, muscles and skin under CC BY, but almost no joint ligaments, bursae or capsules.",
+   "tags": [
+    "anatomy",
+    "obj",
+    "fma",
+    "3d"
+   ],
+   "license": "CC BY 4.0",
+   "stars": null,
+   "cost": "free",
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-12-24",
+   "source": "research 2026-12-24: open anatomy models"
+  },
+  {
+   "id": "content-hra-3d-reference-organ-library-hubmap",
+   "name": "HRA 3D Reference Organ Library (HuBMAP)",
+   "kind": "model",
+   "category": "3d-assets",
+   "url": "https://lod.humanatlas.io/ref-organ/",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Visible Human male/female reference organs as GLB (skin, pelvis, organs), the only open female body geometry found; no rig or muscles.",
+   "tags": [
+    "anatomy",
+    "glb",
+    "female",
+    "3d"
+   ],
+   "license": "CC BY 4.0",
+   "stars": null,
+   "cost": "free",
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-12-24",
+   "source": "research 2026-12-24: open anatomy models"
   }
  ]
 }
