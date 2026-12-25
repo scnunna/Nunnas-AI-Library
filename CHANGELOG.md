@@ -1355,3 +1355,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added content-z-anatomy-human-model -> content-tools
 - added content-bodyparts3d-dbcls -> content-tools
 - added content-hra-3d-reference-organ-library-hubmap -> content-tools
+
+## 2026-12-25 — research 2026-12-25: character editor study
+- added tool-humanoit -> agent-tools

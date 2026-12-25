@@ -9325,6 +9325,33 @@
    "verified": false,
    "asOf": "2026-12-22",
    "source": "research 2026-12-23: 9 design repos post"
+  },
+  {
+   "id": "tool-humanoit",
+   "name": "Humanoit",
+   "kind": "repo",
+   "category": "asset-rigging-animation",
+   "url": "https://github.com/azakhary/humanoit",
+   "description": "Browser 3D character editor combining MetaHuman-style body/face controls, Ornatrix-style strand grooming and Marvelous-style pattern clothing; exports GLB (posed or neutral rig + clips), OBJ, measurements CSV. Desktop Chrome/Edge; native cloth via a Companion app.",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Open-source browser (Three.js) character editor: body/face sculpt, strand hair with game-LOD hair export (shell + cards), pattern garments, separable SSS, eye saccade/blink model. Code and 3 Soft Porcelain skin maps are MIT, but character models/rig data/textures fall under MetaHuman/Unreal terms and SAFE-Hair is noncommercial only, so it is a technique reference, not an asset source.",
+   "tags": [
+    "three.js",
+    "character-creator",
+    "hair-cards",
+    "subsurface-scattering",
+    "cloth",
+    "arkit-blendshapes",
+    "glb"
+   ],
+   "license": "MIT code; assets mixed (see LICENSES.md)",
+   "stars": 7767,
+   "cost": "free",
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-12-25",
+   "source": "research 2026-12-25: character editor study"
   }
  ]
 }

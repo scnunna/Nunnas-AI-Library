@@ -125,7 +125,7 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 359]
+    agent-tools[Agent tools & frameworks · 360]
       game-dev · 13
       security-monitoring · 13
         CrowdSec
