@@ -1107,6 +1107,25 @@
    "verified": true,
    "asOf": "2026-12-06",
    "source": "owner-shared post: 6 Grok social bots (2026-12-06)"
+  },
+  {
+   "id": "mcp-enginewire-unreal-mcp",
+   "name": "EngineWire (Unreal_mcp)",
+   "kind": "mcp",
+   "category": "game-engine-agents",
+   "url": "https://github.com/ChiR24/Unreal_mcp",
+   "description": "MCP server + Unreal Editor plugin (UE 5.0-5.9) letting AI assistants build levels, Blueprints, UI and materials; includes rule-based biome scattering (what may stand on which slope, how close).",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Only for Unreal projects; the rule-based scatter idea (slope + spacing rules per species) is worth copying as a technique in any engine.",
+   "tags": [],
+   "license": "MIT",
+   "stars": 1141,
+   "cost": null,
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-12-26",
+   "source": "research 2026-12-26: AI game-studio repo list (X post)"
   }
  ]
 }

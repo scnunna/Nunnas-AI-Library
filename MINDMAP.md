@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 403]
+    content-tools[AI content-creation tools · 405]
       godot-addons · 50
         Phantom Camera
         LimboAI
@@ -23,7 +23,7 @@ mindmap
         KayKit Kay Lousberg
         NASA 3D Resources
         Polyfork
-      asset-rigging-animation · 23
+      asset-rigging-animation · 25
         CMU Graphics Lab Motion Capture Database
         Reallusion AccuRIG
         Blender Rigify
@@ -65,8 +65,8 @@ mindmap
         ComfyUI-GGUF
         ComfyUI-Manager
         ComfyUI-VideoHelperSuite
-    mcp-servers[MCP servers · 44]
-      game-engine-agents · 10
+    mcp-servers[MCP servers · 45]
+      game-engine-agents · 11
       electronics · 5
       mcp-browser · 2
         microsoft/playwright-mcp
@@ -125,7 +125,7 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 365]
+    agent-tools[Agent tools & frameworks · 368]
       audio · 14
         Oboe Android low-latency audio
       game-dev · 13

@@ -3859,23 +3859,23 @@
   {
    "id": "asset-material-maker",
    "name": "Material Maker",
-   "kind": "web-tool",
+   "kind": "tool",
    "category": "asset-textures-lighting",
-   "url": "https://www.materialmaker.org",
-   "description": "Open-source node-based procedural material and texture authoring tool, built on Godot and similar to Substance Designer. Exports to Godot, Unity, Unreal and PNG maps. Repo confirmed MIT and active (last commit 2026-10-24).",
-   "verdict": "adopt",
+   "url": "https://github.com/RodZill4/material-maker",
+   "description": "Godot-based node-graph tool for authoring procedural PBR textures and painting 3D models; exports texture sets for Godot, Unity, Unreal and others.",
+   "verdict": "trial",
    "verdictNote": "adopt: MIT (tool); your outputs are yours",
-   "why": "Free and commercial-safe, with no attribution needed for the materials you make. Smaller node library and community than Substance.",
+   "why": "Free Substance Designer-style procedural materials (albedo/normal/ORM sets) for small teams; the textures you author are your own work.",
    "tags": [
     "assets",
     "free-assets"
    ],
    "license": "MIT",
-   "stars": null,
+   "stars": 6711,
    "cost": "free",
    "relevance": [],
    "verified": true,
-   "asOf": "2026-10-29",
+   "asOf": "2026-12-26",
    "source": "research 2026-10-24: free asset sources",
    "extra": {
     "licenceEvidence": "https://github.com/RodZill4/material-maker"
@@ -10653,6 +10653,44 @@
    "verified": true,
    "asOf": "2026-12-24",
    "source": "research 2026-12-24: open anatomy models"
+  },
+  {
+   "id": "content-unirig",
+   "name": "UniRig",
+   "kind": "model",
+   "category": "asset-rigging-animation",
+   "url": "https://github.com/VAST-AI-Research/UniRig",
+   "description": "SIGGRAPH 2025 automatic rigging: transformer predicts a skeleton tree, then per-vertex skinning weights, for humans, animals and objects; successor SkinTokens announced in the README.",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Could auto-rig generated or hand-made meshes for a Blender pipeline; research code with progressive release, VRAM need not stated in the README, so test before relying on it.",
+   "tags": [],
+   "license": "MIT (code); check weight and dataset terms",
+   "stars": 2859,
+   "cost": null,
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-12-26",
+   "source": "research 2026-12-26: AI game-studio repo list (X post)"
+  },
+  {
+   "id": "content-hy-motion-1-0",
+   "name": "HY-Motion 1.0",
+   "kind": "model",
+   "category": "asset-rigging-animation",
+   "url": "https://github.com/Tencent-Hunyuan/HY-Motion-1.0",
+   "description": "Text-to-3D human motion (DiT + flow matching, 1.0B and 0.46B Lite), skeleton-based clips; README lists 24-26 GB minimum VRAM.",
+   "verdict": "skip",
+   "verdictNote": null,
+   "why": "Licence excludes the EU, UK and South Korea and adds terms above 1M MAU, and it needs 24 GB+ VRAM: use CC0 mocap/animation libraries for shipped games instead.",
+   "tags": [],
+   "license": "Tencent HY-Motion 1.0 Community License",
+   "stars": 2858,
+   "cost": null,
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-12-26",
+   "source": "research 2026-12-26: AI game-studio repo list (X post)"
   }
  ]
 }

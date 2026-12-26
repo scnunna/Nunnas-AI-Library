@@ -1365,3 +1365,12 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-guitarml-funbox -> agent-tools
 - added tool-guitarml-seed -> agent-tools
 - added tool-aida-x -> agent-tools
+
+## 2026-12-26 — research 2026-12-26: AI game-studio repo list (X post)
+- added tool-jsfxr -> agent-tools
+- added tool-rigby2d -> agent-tools
+- updated asset-material-maker
+- added content-unirig -> content-tools
+- added content-hy-motion-1-0 -> content-tools
+- added mcp-enginewire-unreal-mcp -> mcp-servers
+- added tool-genex-desktop -> agent-tools

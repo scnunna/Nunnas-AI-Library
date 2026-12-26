@@ -9467,6 +9467,73 @@
    "verified": false,
    "asOf": "2026-12-26",
    "source": "research 2026-12-26: embedded neural amp modelling"
+  },
+  {
+   "id": "tool-jsfxr",
+   "name": "jsfxr",
+   "kind": "repo",
+   "category": "asset-sound-effects",
+   "url": "https://github.com/chr15m/jsfxr",
+   "description": "JavaScript port of sfxr: generates retro game sound effects in the browser from a small parameter set (presets: pickupCoin, laserShoot, explosion, powerUp, hitHurt, jump, blipSelect); npm package plus the sfxr.me editor.",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Public-domain, tiny procedural SFX for web games: tune a sound in the editor, store a few numbers instead of an audio file; best as a placeholder or UI-blip layer, not a replacement for recorded or designed audio.",
+   "tags": [
+    "sfx",
+    "procedural-audio",
+    "webaudio",
+    "javascript"
+   ],
+   "license": "Unlicense",
+   "stars": 550,
+   "cost": null,
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-12-26",
+   "source": "research 2026-12-26: AI game-studio repo list (X post)"
+  },
+  {
+   "id": "tool-rigby2d",
+   "name": "Rigby2D",
+   "kind": "tool",
+   "category": "asset-rigging-animation",
+   "url": "https://github.com/jaisurya-dev-art/rigby2d",
+   "description": "Open-source 2D skeletal animation editor (desktop and browser): AutoRig from layered PSD/SVG/Aseprite, weighted meshes, IK, physics and path constraints, 2.5D turn/warp deformers, lip-sync; runtimes for Godot, Unity, Defold, Cocos, Phaser, PixiJS, Ren'Py, plain JS and Rust; MCP server.",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "A free Spine-style pipeline with a plain-JS runtime, so Canvas2D games can get mesh-deformed, IK-driven 2D characters; dual MIT/Apache code, but check the licence of any bundled demo art separately.",
+   "tags": [
+    "2d-animation",
+    "skeletal",
+    "spine-alternative",
+    "mcp"
+   ],
+   "license": "MIT OR Apache-2.0",
+   "stars": 732,
+   "cost": null,
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-12-26",
+   "source": "research 2026-12-26: AI game-studio repo list (X post)"
+  },
+  {
+   "id": "tool-genex-desktop",
+   "name": "Genex Desktop",
+   "kind": "tool",
+   "category": "game-engine-agents",
+   "url": "https://github.com/genex-games/genex-desktop",
+   "description": "Desktop app for AI-native game dev across Unreal, Unity, Godot, Roblox and Three.js with any coding agent or local model; agents set up the engine, build and play-test; paid asset tools routed through one credit balance.",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Early (Windows build unsigned); useful as a reference for agent self-playtesting loops, but its asset tools route to paid third-party services.",
+   "tags": [],
+   "license": "MIT",
+   "stars": 991,
+   "cost": null,
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-12-26",
+   "source": "research 2026-12-26: AI game-studio repo list (X post)"
   }
  ]
 }
