@@ -9352,6 +9352,121 @@
    "verified": true,
    "asOf": "2026-12-25",
    "source": "research 2026-12-25: character editor study"
+  },
+  {
+   "id": "tool-tone3000-diy-pedal-t3k-diy-pedal",
+   "name": "TONE3000 DIY Pedal (t3k-diy-pedal)",
+   "kind": "repo",
+   "category": "audio",
+   "url": "https://github.com/tone-3000/t3k-diy-pedal",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Open-source Daisy Seed3 pedal running NAM A2-Lite captures (~40% CPU each); firmware, KiCad PCB, companion flasher app; reference design for embedded neural amp modelling.",
+   "tags": [
+    "nam",
+    "daisy-seed",
+    "embedded",
+    "guitar"
+   ],
+   "license": "MIT",
+   "stars": null,
+   "cost": null,
+   "relevance": [],
+   "verified": false,
+   "asOf": "2026-12-26",
+   "source": "research 2026-12-26: embedded neural amp modelling"
+  },
+  {
+   "id": "tool-neural-amp-modeler-a2-neuralampmodelercore",
+   "name": "Neural Amp Modeler A2 (NeuralAmpModelerCore)",
+   "kind": "framework",
+   "category": "audio",
+   "url": "https://github.com/sdatkinson/NeuralAmpModelerCore",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "NAM Architecture 2 (June 2026): WaveNet-style amp captures with Full and embedded Lite sizes; the open standard for neural amp modelling.",
+   "tags": [
+    "nam",
+    "amp-modelling",
+    "guitar"
+   ],
+   "license": "MIT",
+   "stars": null,
+   "cost": null,
+   "relevance": [],
+   "verified": false,
+   "asOf": "2026-12-26",
+   "source": "research 2026-12-26: embedded neural amp modelling"
+  },
+  {
+   "id": "tool-guitarml-funbox",
+   "name": "GuitarML FunBox",
+   "kind": "repo",
+   "category": "audio",
+   "url": "https://github.com/GuitarML/FunBox",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT stereo Daisy Seed pedal platform with KiCad PCB; Mercury NAM amp, looper, reverbs and synth modules.",
+   "tags": [
+    "daisy-seed",
+    "guitar",
+    "pedal"
+   ],
+   "license": "MIT",
+   "stars": null,
+   "cost": null,
+   "relevance": [],
+   "verified": false,
+   "asOf": "2026-12-26",
+   "source": "research 2026-12-26: embedded neural amp modelling"
+  },
+  {
+   "id": "tool-guitarml-seed",
+   "name": "GuitarML Seed",
+   "kind": "repo",
+   "category": "audio",
+   "url": "https://github.com/GuitarML/Seed",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Daisy Seed multi-effect pedal on Terrarium: RTNeural amp models, reverb, delay, 5-minute looper; GPL so study only for closed products.",
+   "tags": [
+    "daisy-seed",
+    "rtneural",
+    "guitar"
+   ],
+   "license": "GPL-3.0",
+   "stars": null,
+   "cost": null,
+   "relevance": [],
+   "verified": false,
+   "asOf": "2026-12-26",
+   "source": "research 2026-12-26: embedded neural amp modelling"
+  },
+  {
+   "id": "tool-aida-x",
+   "name": "AIDA-X",
+   "kind": "repo",
+   "category": "audio",
+   "url": "https://github.com/AidaDSP/AIDA-X",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "RTNeural-based amp model player (LV2/VST) aimed at embedded Linux like MOD Dwarf and Raspberry Pi.",
+   "tags": [
+    "rtneural",
+    "amp-modelling"
+   ],
+   "license": "GPL-3.0-or-later",
+   "stars": null,
+   "cost": null,
+   "relevance": [],
+   "verified": false,
+   "asOf": "2026-12-26",
+   "source": "research 2026-12-26: embedded neural amp modelling"
   }
  ]
 }

@@ -125,7 +125,9 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 360]
+    agent-tools[Agent tools & frameworks · 365]
+      audio · 14
+        Oboe Android low-latency audio
       game-dev · 13
       security-monitoring · 13
         CrowdSec
@@ -147,8 +149,6 @@ mindmap
         repomix
         beads
       animation · 9
-      audio · 9
-        Oboe Android low-latency audio
       build-workflow · 8
         karpathy-skills
         superpowers

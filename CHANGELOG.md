@@ -1358,3 +1358,10 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-25 — research 2026-12-25: character editor study
 - added tool-humanoit -> agent-tools
+
+## 2026-12-26 — research 2026-12-26: embedded neural amp modelling
+- added tool-tone3000-diy-pedal-t3k-diy-pedal -> agent-tools
+- added tool-neural-amp-modeler-a2-neuralampmodelercore -> agent-tools
+- added tool-guitarml-funbox -> agent-tools
+- added tool-guitarml-seed -> agent-tools
+- added tool-aida-x -> agent-tools
