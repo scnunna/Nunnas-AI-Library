@@ -1381,3 +1381,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added content-openai-whisper -> content-tools
 - added skill-book-to-skill -> skills
 - added tool-career-ops -> agent-tools
+
+## 2026-12-30 — research 2026-12-30: Anatomy Studio
+- added tool-anatomy-studio-3d-anatomy-atlas -> agent-tools
