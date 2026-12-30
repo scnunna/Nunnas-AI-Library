@@ -9597,7 +9597,7 @@
    "description": "",
    "verdict": "reference",
    "verdictNote": null,
-   "why": "Free browser 3D anatomy atlas and course (anatomystudio.org): male and female models you can dissect and explode, cross sections paired with CT, naming quizzes and spaced review, 16+ languages, offline mode, no account. Code is MIT (based on Human Atlas); the 3D anatomy comes from BodyParts3D and Z-Anatomy, which are share-alike (CC BY-SA) data, so reusing the meshes in a product means crediting and sharing alike. Volunteer-run, not faculty-reviewed, educational only. Useful as a proportions and muscle reference for character modelling and rigging, and as a well-built example of a Three.js learning app (search, quizzes, progress saved in the browser); no direct venture use.",
+   "why": "Free browser 3D anatomy atlas and course (anatomystudio.org): male and female models you can dissect and explode, cross sections paired with CT, naming quizzes and spaced review, 16+ languages, offline mode, no account. Code is MIT (based on Human Atlas); the 3D anatomy comes from BodyParts3D (CC BY 4.0: credit) and Z-Anatomy (CC BY-SA 4.0 for content shared before 2027, non-commercial CC BY-NC-SA from 2027), so prefer BodyParts3D for anything reused in a product. Volunteer-run, not faculty-reviewed, educational only. Useful as a proportions and muscle reference for character modelling and rigging, and as a well-built example of a Three.js learning app (search, quizzes, progress saved in the browser); no direct venture use.",
    "tags": [
     "anatomy",
     "threejs",
@@ -9605,7 +9605,7 @@
     "3d-reference",
     "open-data"
    ],
-   "license": "MIT (code); anatomy meshes CC BY-SA (BodyParts3D, Z-Anatomy)",
+   "license": "MIT (code); meshes from BodyParts3D (CC BY 4.0) and Z-Anatomy (CC BY-SA 4.0, CC BY-NC-SA from 2027)",
    "stars": 215,
    "cost": "free",
    "relevance": [
