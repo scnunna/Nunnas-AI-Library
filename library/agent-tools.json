@@ -9534,6 +9534,59 @@
    "verified": true,
    "asOf": "2026-12-26",
    "source": "research 2026-12-26: AI game-studio repo list (X post)"
+  },
+  {
+   "id": "tool-gws-google-workspace-cli-community",
+   "name": "gws (Google Workspace CLI, community)",
+   "kind": "tool",
+   "category": "agent-tools",
+   "url": "https://github.com/googleworkspace/cli",
+   "description": "",
+   "verdict": "assess",
+   "verdictNote": null,
+   "why": "Apache-2.0 CLI for Drive, Gmail, Calendar, Docs, Sheets and every Workspace API, built from Google's Discovery Service at runtime, JSON output and 40+ agent skills. Its README now points to Google's officially supported successor, gwscli (npm @googleworkspace/gwscli): start there instead. Useful for server-side automations; in Claude chat sessions the Google connectors already cover Gmail, Calendar, Drive, Docs and Sheets. Needs an OAuth app and careful scopes.",
+   "tags": [
+    "google-workspace",
+    "cli",
+    "gmail",
+    "drive",
+    "sheets"
+   ],
+   "license": "Apache-2.0",
+   "stars": 32977,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-30",
+   "source": "research 2026-12-30: think-build-work-earn repos post"
+  },
+  {
+   "id": "tool-career-ops",
+   "name": "career-ops",
+   "kind": "repo",
+   "category": "agent-tools",
+   "url": "https://github.com/career-ops-hq/career-ops",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "MIT local-first AI job-search agent that runs in your AI CLI: scores postings against your profile, flags 'do not apply', and writes an evaluation and plan; a human always decides; free and local models supported. The '740 jobs, 68 applications, 12 interviews, 1 offer' figures are the author's own. Personal-career tool, not a company tool; the scoring-and-gate pattern is a good model for lead triage.",
+   "tags": [
+    "job-search",
+    "agent",
+    "scoring",
+    "local-first"
+   ],
+   "license": "MIT",
+   "stars": 91738,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-30",
+   "source": "research 2026-12-30: think-build-work-earn repos post"
   }
  ]
 }

@@ -10691,6 +10691,31 @@
    "verified": true,
    "asOf": "2026-12-26",
    "source": "research 2026-12-26: AI game-studio repo list (X post)"
+  },
+  {
+   "id": "content-openai-whisper",
+   "name": "openai/whisper",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/openai/whisper",
+   "description": "",
+   "verdict": "have",
+   "verdictNote": null,
+   "why": "MIT original Whisper speech-to-text. We already run it through faster-whisper and WhisperX (adopt), which are faster on the same models and add word timestamps and speaker labels; use the original only as the reference implementation.",
+   "tags": [
+    "speech-to-text",
+    "transcription",
+    "local"
+   ],
+   "license": "MIT",
+   "stars": 116986,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-30",
+   "source": "research 2026-12-30: think-build-work-earn repos post"
   }
  ]
 }

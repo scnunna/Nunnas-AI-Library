@@ -5,15 +5,16 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 405]
+    content-tools[AI content-creation tools · 406]
       godot-addons · 50
         Phantom Camera
         LimboAI
         Dialogue Manager
         ProtonScatter
         Sky3D
-      media · 43
+      media · 44
         VoiceStudio
+        openai/whisper
       game-engines · 30
         Godot Engine
         Jolt Physics
@@ -94,7 +95,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 107]
+    skills[Agent skills & plugins · 108]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
@@ -125,7 +126,7 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 368]
+    agent-tools[Agent tools & frameworks · 370]
       audio · 14
         Oboe Android low-latency audio
       game-dev · 13
@@ -162,7 +163,7 @@ mindmap
       electronics · 8
         Freerouting
         kicad-jlcpcb-tools
-    directories[Directories & registries · 29]
+    directories[Directories & registries · 30]
       programming · 5
         awesome-python
         awesome-nodejs

@@ -2814,6 +2814,32 @@
    "verified": false,
    "asOf": "2026-12-22",
    "source": "research 2026-12-22: 8 code-video repos post"
+  },
+  {
+   "id": "skill-book-to-skill",
+   "name": "book-to-skill",
+   "kind": "skill",
+   "category": "agent-tools",
+   "url": "https://github.com/virgiliojr94/book-to-skill",
+   "description": "",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "MIT tool that compiles a book, PDF or folder of documents into an agent skill: SKILL.md with core mental models and a chapter index, one file per chapter loaded on demand, glossary, patterns and a cheatsheet of decision tables; works in Claude Code and other Agent Skills hosts; 1,200+ tests. Good for training CEO and specialist agents on the books and playbooks the company owns. The author says answer accuracy is not measured yet. Copyright: only convert books you own and keep the generated skills private (never commit them to a public repo).",
+   "tags": [
+    "skills",
+    "knowledge",
+    "books",
+    "agent-training"
+   ],
+   "license": "MIT",
+   "stars": 41343,
+   "cost": "free",
+   "relevance": [
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-30",
+   "source": "research 2026-12-30: think-build-work-earn repos post"
   }
  ]
 }

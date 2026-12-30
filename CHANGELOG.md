@@ -1374,3 +1374,10 @@ Every library change is logged here by `scripts/add.mjs`.
 - added content-hy-motion-1-0 -> content-tools
 - added mcp-enginewire-unreal-mcp -> mcp-servers
 - added tool-genex-desktop -> agent-tools
+
+## 2026-12-30 — research 2026-12-30: think-build-work-earn repos post
+- added dir-cursor-plugins-official -> directories
+- added tool-gws-google-workspace-cli-community -> agent-tools
+- added content-openai-whisper -> content-tools
+- added skill-book-to-skill -> skills
+- added tool-career-ops -> agent-tools
