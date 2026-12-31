@@ -5,7 +5,7 @@
 ```mermaid
 mindmap
   root((Nunna's AI Library))
-    content-tools[AI content-creation tools · 406]
+    content-tools[AI content-creation tools · 407]
       godot-addons · 50
         Phantom Camera
         LimboAI
@@ -126,7 +126,7 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 375]
+    agent-tools[Agent tools & frameworks · 376]
       audio · 14
         Oboe Android low-latency audio
       game-dev · 13

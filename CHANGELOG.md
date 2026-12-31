@@ -1395,3 +1395,7 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-31 — research 2026-12-30: 3D guitar fingerings
 - added tool-jam-js -> agent-tools
+
+## 2026-12-31 — research 2026-12-30: 3D hands and interactive book
+- added tool-easy-guitar-tuner-workshop-and-guitar-book -> agent-tools
+- added content-webxr-input-profiles-generic-hand -> content-tools

@@ -9697,6 +9697,32 @@
    "verified": true,
    "asOf": "2026-12-31",
    "source": "research 2026-12-30: 3D guitar fingerings"
+  },
+  {
+   "id": "tool-easy-guitar-tuner-workshop-and-guitar-book",
+   "name": "Easy Guitar Tuner workshop and guitar book",
+   "kind": "web-tool",
+   "category": "music-education",
+   "url": "https://www.easyguitartuner.com/learn",
+   "description": "Free web guitar tools: an interactive book with one idea and one playable toy per spread, question search that opens the right page, and a 3D workshop where translucent hands play a guitar.",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Best-in-class UX reference for interactive learning pages and 3D hands; study only, not open source.",
+   "tags": [
+    "threejs",
+    "guitar",
+    "learning-ux"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "games",
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-31",
+   "source": "research 2026-12-30: 3D hands and interactive book"
   }
  ]
 }

@@ -10716,6 +10716,31 @@
    "verified": false,
    "asOf": "2026-12-30",
    "source": "research 2026-12-30: think-build-work-earn repos post"
+  },
+  {
+   "id": "content-webxr-input-profiles-generic-hand",
+   "name": "WebXR Input Profiles generic-hand",
+   "kind": "model",
+   "category": "3d-assets",
+   "url": "https://github.com/immersive-web/webxr-input-profiles",
+   "description": "Rigged left and right hand GLB models with the 25 WebXR joints, about 94 KB each.",
+   "verdict": "adopt",
+   "verdictNote": null,
+   "why": "Small, cleanly rigged, MIT-licensed hands that pose well with a simple finger solver in three.js.",
+   "tags": [
+    "threejs",
+    "glb",
+    "hands"
+   ],
+   "license": "MIT",
+   "stars": null,
+   "cost": "free",
+   "relevance": [
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2026-12-31",
+   "source": "research 2026-12-30: 3D hands and interactive book"
   }
  ]
 }
