@@ -9671,6 +9671,32 @@
    "verified": true,
    "asOf": "2026-12-31",
    "source": "research 2026-12-30: trading agent repos"
+  },
+  {
+   "id": "tool-jam-js",
+   "name": "JAM.js",
+   "kind": "web-tool",
+   "category": "music-education",
+   "url": "https://jamjs.netlify.app/",
+   "description": "Browser 3D guitar neck with a posable blocky hand for six beginner chords; fingers colour-coded, open strings green, muted red. Built with Spline and three.js.",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Good UX reference for showing chord fingerings with a 3D hand; no licence or source stated, so study only.",
+   "tags": [
+    "threejs",
+    "guitar",
+    "3d"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": null,
+   "relevance": [
+    "games",
+    "general"
+   ],
+   "verified": true,
+   "asOf": "2026-12-31",
+   "source": "research 2026-12-30: 3D guitar fingerings"
   }
  ]
 }

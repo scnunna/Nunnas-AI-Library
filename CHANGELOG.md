@@ -1392,3 +1392,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added tool-claude-trading-skills-tradermonty -> agent-tools
 - added tool-cloddsbot -> agent-tools
 - added tool-tradememory-protocol-mnemox -> agent-tools
+
+## 2026-12-31 — research 2026-12-30: 3D guitar fingerings
+- added tool-jam-js -> agent-tools
