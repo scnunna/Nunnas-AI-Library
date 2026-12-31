@@ -1,6 +1,6 @@
 # Nunna's AI Library
 
-> Curated catalog of public APIs, MCP servers, Claude skills, agent frameworks and AI content tools. Every curated entry has a verdict (adopt | have | trial | assess | reference | skip) and a one-line why. Version 2026.12.30+a98038f098c4, 3149 items, updated 2026-12-30.
+> Curated catalog of public APIs, MCP servers, Claude skills, agent frameworks and AI content tools. Every curated entry has a verdict (adopt | have | trial | assess | reference | skip) and a one-line why. Version 2026.12.31+b0fd81523779, 3152 items, updated 2026-12-31.
 
 How to use this repo as an AI assistant:
 - Before recommending or researching a tool, look it up here first (MCP tool `why`, or search dist/library.json).
@@ -22,7 +22,7 @@ How to use this repo as an AI assistant:
 - content-tools: AI content-creation tools (406) — Video/image/voice/music/caption/publishing tools for Nunna's Content Engine.
 - mcp-servers: MCP servers (45) — Model Context Protocol servers worth connecting to Claude.
 - skills: Agent skills & plugins (108) — Claude/agent skills, plugins and marketplaces, with verdicts.
-- agent-tools: Agent tools & frameworks (371) — Agent frameworks, coding-agent tooling, memory layers, observability, local LLM runners.
+- agent-tools: Agent tools & frameworks (374) — Agent frameworks, coding-agent tooling, memory layers, observability, local LLM runners.
 - directories: Directories & registries (30) — Where to discover more: MCP registries, awesome-lists, skill and plugin marketplaces.
 - web-tools: Web research tools (68) — Research/scrape/archive tools with keep/avoid verdicts.
 - design-resources: Design resources (40) — Template libraries, UI kits and design references.

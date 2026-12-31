@@ -1387,3 +1387,8 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-30 — fix 2026-12-30: Anatomy Studio licence detail
 - updated tool-anatomy-studio-3d-anatomy-atlas
+
+## 2026-12-31 — research 2026-12-30: trading agent repos
+- added tool-claude-trading-skills-tradermonty -> agent-tools
+- added tool-cloddsbot -> agent-tools
+- added tool-tradememory-protocol-mnemox -> agent-tools

@@ -126,7 +126,7 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 371]
+    agent-tools[Agent tools & frameworks · 374]
       audio · 14
         Oboe Android low-latency audio
       game-dev · 13
