@@ -2840,6 +2840,25 @@
    "verified": true,
    "asOf": "2026-12-30",
    "source": "research 2026-12-30: think-build-work-earn repos post"
+  },
+  {
+   "id": "skill-anthropic-financial-services",
+   "name": "Anthropic financial-services",
+   "kind": "plugin",
+   "category": "finance",
+   "url": "https://github.com/anthropics/financial-services",
+   "description": "Claude skills for equity research, financial modelling, investment banking, private equity and fund administration.",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Good for valuation and research documents, not for intraday trading; some partner plugins target paid data providers.",
+   "tags": [],
+   "license": "Apache-2.0",
+   "stars": 42602,
+   "cost": "free",
+   "relevance": [],
+   "verified": true,
+   "asOf": "2026-12-31",
+   "source": "research 2026-12-31: finance repos from X post"
   }
  ]
 }

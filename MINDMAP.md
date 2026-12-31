@@ -95,7 +95,7 @@ mindmap
         upstash/context7
       Database + storage · 1
         Supabase MCP
-    skills[Agent skills & plugins · 108]
+    skills[Agent skills & plugins · 109]
       motion-graphics-skills · 10
         product-launch-motion
         LottieFiles motion-design-skill
@@ -126,7 +126,7 @@ mindmap
         knowledge-work-plugins
       explainer-video · 3
         Papermorph
-    agent-tools[Agent tools & frameworks · 376]
+    agent-tools[Agent tools & frameworks · 380]
       audio · 14
         Oboe Android low-latency audio
       game-dev · 13

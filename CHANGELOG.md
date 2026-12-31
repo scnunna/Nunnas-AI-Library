@@ -1399,3 +1399,10 @@ Every library change is logged here by `scripts/add.mjs`.
 ## 2026-12-31 — research 2026-12-30: 3D hands and interactive book
 - added tool-easy-guitar-tuner-workshop-and-guitar-book -> agent-tools
 - added content-webxr-input-profiles-generic-hand -> content-tools
+
+## 2026-12-31 — research 2026-12-31: finance repos from X post
+- added tool-vibe-trading -> agent-tools
+- added tool-edgartools -> agent-tools
+- added skill-anthropic-financial-services -> skills
+- added tool-gs-quant -> agent-tools
+- added tool-akshare -> agent-tools
