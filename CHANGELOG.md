@@ -1406,3 +1406,6 @@ Every library change is logged here by `scripts/add.mjs`.
 - added skill-anthropic-financial-services -> skills
 - added tool-gs-quant -> agent-tools
 - added tool-akshare -> agent-tools
+
+## 2026-12-31 — research 2026-12-31: 20-repo anime list
+- added content-opentoonz -> content-tools

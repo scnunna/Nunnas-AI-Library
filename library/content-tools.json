@@ -10741,6 +10741,32 @@
    "verified": true,
    "asOf": "2026-12-31",
    "source": "research 2026-12-30: 3D hands and interactive book"
+  },
+  {
+   "id": "content-opentoonz",
+   "name": "OpenToonz",
+   "kind": "repo",
+   "category": "media",
+   "url": "https://github.com/opentoonz/opentoonz",
+   "description": "",
+   "verdict": "reference",
+   "verdictNote": null,
+   "why": "Free 2D animation suite (modified BSD for its own code) released in 2016 from 'Toonz Ghibli Edition', the version of Toonz that Studio Ghibli customised and used: xsheet timing, frame-by-frame drawing, scanned-paper clean-up, cut-out rigs and effects. Professional but dated UI; Tahoma2D (trial) is the friendlier fork of the same code, so start there and keep OpenToonz as the reference/stable base.",
+   "tags": [
+    "2d-animation",
+    "frame-by-frame",
+    "anime",
+    "no-code"
+   ],
+   "license": "Modified BSD (third-party parts separate)",
+   "stars": 8686,
+   "cost": "free",
+   "relevance": [
+    "content-studio"
+   ],
+   "verified": false,
+   "asOf": "2026-12-31",
+   "source": "research 2026-12-31: 20-repo anime list"
   }
  ]
 }
