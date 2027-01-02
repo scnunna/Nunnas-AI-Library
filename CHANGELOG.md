@@ -1409,3 +1409,6 @@ Every library change is logged here by `scripts/add.mjs`.
 
 ## 2026-12-31 — research 2026-12-31: 20-repo anime list
 - added content-opentoonz -> content-tools
+
+## 2027-01-02 — research 2027-01-02: Pomelli
+- added content-google-pomelli -> content-tools

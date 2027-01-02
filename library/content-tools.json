@@ -10767,6 +10767,32 @@
    "verified": false,
    "asOf": "2026-12-31",
    "source": "research 2026-12-31: 20-repo anime list"
+  },
+  {
+   "id": "content-google-pomelli",
+   "name": "Google Pomelli",
+   "kind": "web-tool",
+   "category": "marketing",
+   "url": "https://labs.google.com/pomelli/about/",
+   "description": "Google Labs beta: reads a website into a brand profile, then makes on-brand social posts, 9:16 promo videos and product shots. Posts to professional Instagram accounts, shares to Google Ads and Drive, otherwise download.",
+   "verdict": "trial",
+   "verdictNote": null,
+   "why": "Free and quick for post and ad variations, but English only, 18+, no API found, a beta, and it can change fine product details, so a person must check every image.",
+   "tags": [
+    "marketing",
+    "social",
+    "no-api"
+   ],
+   "license": null,
+   "stars": null,
+   "cost": "free (beta, several hundred generations)",
+   "relevance": [
+    "content-studio",
+    "games"
+   ],
+   "verified": true,
+   "asOf": "2027-01-02",
+   "source": "research 2027-01-02: Pomelli"
   }
  ]
 }
